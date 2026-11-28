@@ -17,10 +17,11 @@ Phase 01 adds editable design illustrations, wireframes and diagrams. The portfo
 
 | ID | Resource and source | License or rights | Intended use and attribution | Verification and status |
 | --- | --- | --- | --- | --- |
-| AS-09 | [Original line illustration and controls](../design/concepts/desktop.svg), with a [mobile example](../design/concepts/mobile.svg) | Created for this project. No third-party asset source or project license assumed. | Decorative concept art and simple theme icon. Preserve project ownership and confirm reuse in the site during Phase 02. | Used in design SVGs. Production usage pending. |
+| AS-09 | [Original line illustration and controls](../design/concepts/desktop.svg), with a [mobile example](../design/concepts/mobile.svg) | Created for this project. No third-party asset source or project license assumed. | Decorative concept art and simple theme icon. Preserve project ownership and confirm reuse in the site during Phase 02. | Used in design SVGs. Phase 02 adapted the linework and icons into original React SVGs. |
 | AS-10 | [Mermaid](https://github.com/mermaid-js/mermaid/blob/develop/LICENSE) and [PlantUML](https://plantuml.com/license) | Mermaid MIT. Preinstalled PlantUML 1.2026.3 build identifies itself as the GPL source distribution. | Render project-authored diagram sources. Retain notices if redistributing tool code. Only diagram source and output are included here. | Mermaid 11.12.2 browser bundle used from a temporary directory. PlantUML available locally. No site dependency. |
+| AS-11 | [Original favicon](../../public/favicon.svg) | Created for this project | Local site icon using the original wordmark mark. No third-party source or credit. | Implemented in Phase 02. |
 
-The upstream license files below were reviewed for the principal planned packages. Nothing in the table is a Phase 01 project installation. Review the selected version, distribution and transitive dependencies during implementation. Retain required notices for redistributed files and include actual license information in the source hand-in.
+The upstream license files below were reviewed for the principal planned packages. Phase 02 versions and usage are recorded in the [implementation overview](../implementation/IMPLEMENTATION_OVERVIEW.md). Review the selected distribution and transitive dependencies before release. Retain required notices for redistributed files and include actual license information in the source hand-in.
 
 | Package and upstream source | License | Use and intended attribution | Status |
 | --- | --- | --- | --- |

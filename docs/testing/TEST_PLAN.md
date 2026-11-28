@@ -35,3 +35,7 @@ Run local checks on the tagged or identifiable production candidate. Record the 
 The PDF lists forms among the test areas (pp. 28, 32) and allows contact or professional links for the site (p. 35). The approved scope for planning uses outbound links, so form submission and form validation are out of scope. Review existing control inputs and fallbacks in TC-15 and contact destinations in TC-06 and TC-21. Authentication is optional under pp. 11 and 29, and this site has no accounts, sessions or restricted content. Form and authentication coverage are marked inapplicable, subject to the teacher’s interpretation at CP-01.
 
 The planned private evidence root is `.private/test-evidence/`. Each test gets a directory by phase and test ID. Keep content with participant details private. Link sanitized logs or screenshots only after review. A result record should give the test ID, requirements, commit, environment, expected and actual result, status, defects, corrections, retest and evidence path.
+
+## Prototype checks
+
+Phase 02 smoke tests use a local review build and neutral fixtures. Their results are recorded separately, and all 23 acceptance entries remain `NOT_RUN` until their complete criteria are verified. [Phase 02 verification](../phase-02/VERIFICATION_RESULTS.md)
