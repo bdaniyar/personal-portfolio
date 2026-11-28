@@ -1,0 +1,13 @@
+# Development roadmap
+
+| Phase | Iteration | Deliverable | Status |
+| --- | --- | --- | --- |
+| 00 · Requirements, Planning & Privacy | 1 | Requirements, stories, content, privacy, backlog, tests planned and evidence registers | Ready for owner and teacher review |
+| 01 · Architecture, UI/UX Design & UML | 1 | Sitemap, desktop and mobile wireframes, editable UML, architecture and design trade-offs | Planned |
+| 02 · Frontend Implementation | 1 | Original static prototype, essential sections and localization foundation, plus initial prompt and first usable output | Planned |
+| 03 · Localization & UI Polish | 2 | Reviewed translations, metadata, layout and accessibility polish | Planned |
+| 04 · Testing, Security & Agentic Review | 2 | Test and defect evidence, peer usability session, security checks, verified review decisions | Planned |
+| 05 · Deployment & Production Verification | 2 | HTTPS InfinityFree deployment, hosted tests, tagged or archived release and launch evidence | Planned |
+| 06 · Final Documentation & Submission | 2 | Report, source, AI evidence, demo instructions, slides and 400–600 word reflection | Planned |
+
+See the [iteration schedule](planning/ITERATION_PLAN.md), [teacher checkpoints](planning/TEACHER_CHECKPOINTS.md) and [assignment evidence map](phase-00/ASSIGNMENT_COMPLIANCE.md).

@@ -1,0 +1,32 @@
+# Credentials and local settings
+.env
+.env.*
+*.local
+*.pem
+*.key
+*.p12
+*.pfx
+*.kdbx
+.npmrc
+credentials.json
+secrets.json
+/.vscode/
+/.idea/
+.DS_Store
+
+# Generated files and temporary artifacts
+node_modules/
+dist/
+coverage/
+playwright-report/
+test-results/
+tmp/
+*.log
+*.swp
+*.tmp
+
+# Owner data and raw AI or supervision evidence
+/.private/
+/private/
+/docs/ai-evidence/private/
+/docs/planning/private/
