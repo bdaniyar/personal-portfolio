@@ -1,0 +1,47 @@
+@startuml
+title Static portfolio component architecture
+skinparam shadowing false
+skinparam defaultFontName Arial
+skinparam componentStyle rectangle
+skinparam ArrowColor #53675F
+skinparam ComponentBackgroundColor #F5F4EF
+skinparam ComponentBorderColor #677870
+skinparam PackageBackgroundColor #FFFEFA
+skinparam PackageBorderColor #677870
+
+actor Visitor
+
+rectangle "InfinityFree HTTPS host" {
+  artifact "index.html" as Index
+  artifact "Static assets\nJS, CSS, approved media" as Assets
+  Index ..> Assets : references
+}
+
+rectangle "Browser · one document and stable anchors" {
+  component "App shell" as App
+  component "Header and section navigation" as Nav
+  component "Portfolio sections" as Sections
+  component "Reusable UI\nCards, timeline, safe links" as UI
+  component "Locale and document metadata" as I18n
+  component "Theme and preference handling" as Pref
+  folder "Bundled locale resources\nen, ru, kk" as Locales
+  file "Typed approved content" as Content
+  database "Browser LocalStorage" as Storage
+
+  App --> Nav : navigation and controls
+  App --> Sections : ordered sections
+  App --> I18n : active locale
+  App --> Pref : read and apply preferences
+  Nav --> Sections : section anchors
+  Sections --> UI : render entries
+  Sections --> Content : stable IDs and fields
+  I18n --> Locales : resolve text and metadata
+  Pref --> Storage : validate and store two values
+}
+
+cloud "Approved external\nprofessional destinations" as External
+Visitor --> App : opens and interacts
+Index ..> App : mounts
+Assets ..> App : supplies bundles and media
+UI ..> External : links, via the browser
+@enduml

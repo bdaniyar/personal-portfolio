@@ -1,0 +1,36 @@
+---
+title: Portfolio sitemap
+---
+flowchart TB
+    Home["/ · Home (#home)"]
+    Anchors["Section navigation · same document"]
+    Language["Language · EN / RU / KK"]
+    Theme["Theme · light / dark"]
+
+    Work["Selected projects · #projects<br/>Technical skills · #skills"]
+    Study["Education · #education<br/>Learning portfolio · #learning"]
+    Profile["About · #about<br/>Achievements and activities · #achievements<br/>Interests and future plans · #interests"]
+    Connect["Contact · #contact<br/>Privacy statement · #privacy"]
+    Footer["Footer · Home and Privacy links"]
+
+    Repositories["Approved project repository or demo"]
+    Professional["Approved professional destination"]
+
+    Home --> Anchors
+    Home -.-> Language
+    Home -.-> Theme
+    Anchors --> Profile
+    Anchors --> Work
+    Anchors --> Study
+    Anchors --> Connect
+    Home --- Footer
+    Footer -->|Privacy| Connect
+    Work -->|Project link| Repositories
+    Connect -->|Contact link| Professional
+
+    classDef homeNode fill:#236047,color:#ffffff,stroke:#194d38
+    classDef controlNode fill:#eeeDE6,color:#182521,stroke:#677870,stroke-dasharray: 2 2
+    classDef outboundNode fill:#fffefa,color:#182521,stroke:#677870,stroke-dasharray: 5 3
+    class Home homeNode
+    class Language,Theme controlNode
+    class Repositories,Professional outboundNode

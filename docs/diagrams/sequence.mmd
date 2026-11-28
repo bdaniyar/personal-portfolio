@@ -1,0 +1,52 @@
+---
+title: Visitor navigation and preferences
+---
+sequenceDiagram
+    actor Visitor
+    participant Browser
+    participant Host as InfinityFree static host
+    participant App as Portfolio app
+    participant Store as Browser LocalStorage
+    participant Locale as Bundled locale resources
+    participant External as Professional site
+
+    Visitor->>Browser: Open / or a known fragment
+    Browser->>Host: Load static HTML and assets
+    Host-->>Browser: Static files over HTTPS
+    Browser->>App: Mount the portfolio
+    App->>Store: Read locale and theme safely
+    alt Saved preference is supported
+        Store-->>App: Use the saved value
+    else Missing, invalid or storage blocked
+        Note over App,Store: Default the affected field to English or system theme
+    end
+    App->>Locale: Resolve a complete locale
+    Locale-->>App: Labels, content and metadata
+    App-->>Visitor: Render portfolio and resolve initial section
+
+    Visitor->>App: Activate an anchor link
+    App-->>Visitor: Move to and focus the section heading
+    Visitor->>App: Select a language
+    App->>Locale: Validate requested bundle
+    alt Complete bundle
+        Locale-->>App: Text and metadata
+        App-->>Visitor: Update locale, title, description and HTML lang
+        Note over Visitor,App: Keep the section, fragment and control focus
+        App->>Store: Try to save locale
+        opt Write unavailable
+            App-->>Visitor: Keep locale in memory and show localized status
+        end
+    else Requested bundle incomplete
+        App-->>Visitor: Keep current language and show localized status
+    end
+
+    Visitor->>App: Activate the theme button
+    App-->>Visitor: Apply selected theme and update pressed state
+    App->>Store: Try to save theme
+    opt Write unavailable
+        App-->>Visitor: Keep theme in memory and show localized status
+    end
+
+    Visitor->>App: Activate an approved professional link
+    App-->>Browser: Follow the anchor in the same tab
+    Browser->>External: Open the professional destination
