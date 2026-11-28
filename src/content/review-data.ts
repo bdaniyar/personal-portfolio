@@ -1,8 +1,8 @@
 import type { Catalogs, PortfolioContent, Skill } from './model'
-import { catalogs as base } from './public-data'
-import en from './review/en.json'
-import ru from './review/ru.json'
-import kk from './review/kk.json'
+import { catalogs as base } from './public-data.ts'
+import en from './review/en.json' with { type: 'json' }
+import ru from './review/ru.json' with { type: 'json' }
+import kk from './review/kk.json' with { type: 'json' }
 
 const pending = 'pending' as const
 const contributionKey = 'review.projects.pendingContribution'
@@ -21,7 +21,12 @@ export const catalogs: Catalogs = {
 
 // Neutral layout data for the review build. Public README summaries are presented as candidates.
 export const portfolio: PortfolioContent = {
-  previewNoticeKey: 'review.notice',
+  preview: {
+    noticeKey: 'review.notice',
+    activitiesKey: 'review.activities.pending',
+    hobbiesKey: 'review.hobbies.pending',
+    contactKey: 'review.contact.pending',
+  },
   approvedLocales: [],
   profile: {
     id: 'review-profile',

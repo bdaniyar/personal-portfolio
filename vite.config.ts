@@ -1,15 +1,24 @@
 import { fileURLToPath } from 'node:url'
-import { existsSync } from 'node:fs'
+import { existsSync, readdirSync } from 'node:fs'
+import { join } from 'node:path'
 import { defineConfig } from 'vite'
 import tailwindcss from '@tailwindcss/vite'
-import * as publicData from './src/content/public-data'
-import * as reviewData from './src/content/review-data'
-import { validateContent } from './src/content/validation'
+import * as publicData from './src/content/public-data.ts'
+import * as reviewData from './src/content/review-data.ts'
+import { validateContent } from './src/content/validation.ts'
+
+function staticAssetPaths(directory: string, prefix = ''): string[] {
+  return readdirSync(directory, { withFileTypes: true }).flatMap((entry) => {
+    const publicPath = `${prefix}/${entry.name}`
+    return entry.isDirectory() ? staticAssetPaths(join(directory, entry.name), publicPath) : [publicPath]
+  })
+}
 
 export default defineConfig(({ command, mode }) => {
-  const isReview = command === 'serve' || mode === 'review'
+  const isReview = mode === 'review' || (command === 'serve' && mode !== 'content')
+  const isRelease = command === 'build' && !isReview
   const { portfolio, catalogs } = isReview ? reviewData : publicData
-  const issues = validateContent(portfolio, catalogs, !isReview)
+  const issues = validateContent(portfolio, catalogs, isRelease)
   const name = isReview ? 'review-data' : 'public-data'
 
   for (const media of portfolio.media) {
@@ -18,8 +27,16 @@ export default defineConfig(({ command, mode }) => {
     }
   }
 
+  if (isRelease) {
+    const publicDir = fileURLToPath(new URL('./public', import.meta.url))
+    const approvedFiles = new Set(['/favicon.svg', ...portfolio.media.map((asset) => asset.src)])
+    for (const path of staticAssetPaths(publicDir)) {
+      if (!approvedFiles.has(path)) issues.push(`Unregistered public asset: ${path}.`)
+    }
+  }
+
   if (issues.length) {
-    throw new Error(`${isReview ? 'Review content check' : 'Release content gate'} failed:\n- ${issues.join('\n- ')}`)
+    throw new Error(`${isRelease ? 'Release content gate' : 'Local content check'} failed:\n- ${issues.join('\n- ')}`)
   }
 
   return {
@@ -33,7 +50,7 @@ export default defineConfig(({ command, mode }) => {
       {
         name: 'portfolio-document-metadata',
         transformIndexHtml() {
-          return isReview ? [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex, nofollow' }, injectTo: 'head' }] : []
+          return !isRelease ? [{ tag: 'meta', attrs: { name: 'robots', content: 'noindex, nofollow' }, injectTo: 'head' }] : []
         },
       },
     ],

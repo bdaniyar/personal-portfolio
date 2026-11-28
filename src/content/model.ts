@@ -123,5 +123,5 @@ export interface PortfolioContent {
   contactLinkIds: string[]
   media: MediaAsset[]
   approvedLocales: Language[]
-  previewNoticeKey?: TextKey
+  preview?: { noticeKey: TextKey; activitiesKey: TextKey; hobbiesKey: TextKey; contactKey: TextKey }
 }

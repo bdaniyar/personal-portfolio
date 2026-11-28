@@ -97,9 +97,9 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
             <Icon name={theme === 'dark' ? 'moon' : 'sun'} />
           </button>
           <nav className="compact-nav" aria-label={ui('nav.label')}>
-            <button className="control disclosure-button" type="button" ref={compactTrigger} aria-expanded={menu === 'compact'} aria-controls="compact-sections"
+            <button className="control disclosure-button" type="button" ref={compactTrigger} aria-expanded={menu === 'compact'} aria-controls="compact-sections" aria-label={ui('nav.menu')}
               onClick={() => setMenu(menu === 'compact' ? null : 'compact')}>
-              <Icon name={menu === 'compact' ? 'close' : 'menu'} size={17} /><span>{ui('nav.menu')}</span>
+              <Icon name={menu === 'compact' ? 'close' : 'menu'} size={18} /><span className="compact-menu-label">{ui('nav.menu')}</span>
             </button>
             <ul className="nav-panel compact-panel" id="compact-sections" hidden={menu !== 'compact'}>{links(sectionIds)}</ul>
           </nav>

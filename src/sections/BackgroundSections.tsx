@@ -73,6 +73,7 @@ function ActivityEntry({ item, locale }: { item: Achievement | Activity; locale:
 
 export function Achievements({ locale }: { locale: Language }) {
   const { ui, text } = useCopy()
+  const preview = portfolio.preview
   const groups = [
     { label: ui('sections.achievements.awards'), items: portfolio.achievements },
     { label: ui('sections.achievements.hackathons'), items: portfolio.activities.filter((entry) => entry.kind === 'hackathon') },
@@ -81,11 +82,11 @@ export function Achievements({ locale }: { locale: Language }) {
   return (
     <Section id="achievements" title={ui('sections.achievements.heading')}>
       <div className="activity-grid">
-        {groups.filter(({ items }) => items.length || portfolio.previewNoticeKey).map(({ label, items }) => (
+        {groups.filter(({ items }) => items.length || preview).map(({ label, items }) => (
           <div className="activity-card" key={label}>
             <h3>{label}</h3>
             {items.length > 0 ? <ul>{items.map((item) => <ActivityEntry key={item.id} item={item} locale={locale} />)}</ul>
-              : <p>{text('review.activities.pending')}</p>}
+              : preview && <p>{text(preview.activitiesKey)}</p>}
           </div>
         ))}
       </div>
@@ -104,7 +105,7 @@ export function Interests() {
           <h3>{ui('sections.interests.personal')}</h3>
           {personal.length > 0 ? (
             <ul>{personal.map((entry) => <li key={entry.id}>{text(entry.titleKey)}{entry.descriptionKey && <p>{text(entry.descriptionKey)}</p>}</li>)}</ul>
-          ) : portfolio.previewNoticeKey && <p>{text('review.hobbies.pending')}</p>}
+          ) : portfolio.preview && <p>{text(portfolio.preview.hobbiesKey)}</p>}
         </article>
         {professional.length > 0 && <article>
           <h3>{ui('sections.interests.professional')}</h3>
@@ -129,7 +130,7 @@ export function Contact({ navigate }: { navigate: AnchorHandler }) {
       <div className="contact-actions">
         {portfolio.contactLinkIds.map((id) => <PublicLink key={id} link={portfolio.links.find((link) => link.id === id)} button />)}
       </div>
-      {portfolio.previewNoticeKey && !portfolio.contactLinkIds.length && <p>{text('review.contact.pending')}</p>}
+      {portfolio.preview && !portfolio.contactLinkIds.length && <p>{text(portfolio.preview.contactKey)}</p>}
       <a className="text-link" href="#privacy" onClick={(event) => navigate(event, 'privacy')}>
         {ui('nav.privacy')}<Icon name="right" size={16} />
       </a>

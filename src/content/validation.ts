@@ -1,6 +1,6 @@
-import type { Catalogs, Language, PortfolioContent } from './model'
-import { languages } from './model'
-import { localImagePath, safeDestination } from '../lib/destinations'
+import type { Catalogs, Language, PortfolioContent } from './model.ts'
+import { languages } from './model.ts'
+import { localImagePath, safeDestination } from '../lib/destinations.ts'
 
 type Catalog = Catalogs['en']
 
@@ -38,7 +38,7 @@ export function validateContent(data: PortfolioContent, catalogs: Catalogs, rele
       }
     }
   }
-  if (data.previewNoticeKey) textKeys.add(data.previewNoticeKey)
+  if (data.preview) Object.values(data.preview).forEach((key) => textKeys.add(key))
 
   for (const key of textKeys) {
     if (!key.trim() || languages.some((language) => !catalogs[language][key]?.trim())) {
@@ -86,7 +86,7 @@ export function validateContent(data: PortfolioContent, catalogs: Catalogs, rele
   }
 
   if (release) {
-    if (data.previewNoticeKey) issues.push('Review fixtures cannot enter a release.')
+    if (data.preview) issues.push('Review fixtures cannot enter a release.')
     for (const record of records) {
       if (record.approval !== 'approved') issues.push(`Approval pending: ${record.id}.`)
     }

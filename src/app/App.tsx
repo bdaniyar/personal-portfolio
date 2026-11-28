@@ -106,15 +106,22 @@ export function App() {
 
   const navigate: AnchorHandler = (event, id) => {
     if (event.defaultPrevented || event.button !== 0 || event.metaKey || event.ctrlKey || event.altKey || event.shiftKey) return
+    setStatus(undefined)
     const section = sectionForAnchor(id)
     if (section) {
       currentRef.current = section
       setCurrent(section)
     }
+    const target = document.getElementById(id)
+    if (id === 'main') {
+      target?.focus({ preventScroll: true })
+      return
+    }
+    const previousFocus = document.activeElement
     requestAnimationFrame(() => {
-      const target = document.getElementById(id)
-      const heading = target?.querySelector<HTMLElement>('[data-section-heading]') ?? target
-      heading?.focus({ preventScroll: true })
+      const active = document.activeElement
+      if (active !== previousFocus && active !== target && active !== document.body) return
+      target?.querySelector<HTMLElement>('[data-section-heading]')?.focus({ preventScroll: true })
     })
   }
 
@@ -128,7 +135,7 @@ export function App() {
       <div className="preference-status" role="status">{status && ui(status)}</div>
       <main id="main" tabIndex={-1}>
         <div className="shell">
-          {portfolio.previewNoticeKey && <div className="preview-note">{text(portfolio.previewNoticeKey)}</div>}
+          {portfolio.preview && <div className="preview-note">{text(portfolio.preview.noticeKey)}</div>}
           <Hero navigate={navigate} />
           <About />
           <Projects />

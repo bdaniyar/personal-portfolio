@@ -1,6 +1,6 @@
-import en from '../i18n/locales/en.json'
-import ru from '../i18n/locales/ru.json'
-import kk from '../i18n/locales/kk.json'
+import en from '../i18n/locales/en.json' with { type: 'json' }
+import ru from '../i18n/locales/ru.json' with { type: 'json' }
+import kk from '../i18n/locales/kk.json' with { type: 'json' }
 import type { Catalogs, PortfolioContent } from './model'
 
 // Add only verified public records that the owner has approved.

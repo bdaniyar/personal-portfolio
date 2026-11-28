@@ -5,6 +5,13 @@ export type SectionId = (typeof sectionIds)[number]
 export type AnchorHandler = (event: MouseEvent<HTMLAnchorElement>, id: string) => void
 
 export function displayedSection(headerHeight: number): SectionId {
+  const atBottom = window.scrollY + window.innerHeight >= document.documentElement.scrollHeight - 2
+  const requested = atBottom ? fragmentTarget() : null
+  const position = requested?.getBoundingClientRect()
+  if (requested && position && position.bottom > headerHeight && position.top < window.innerHeight) {
+    return sectionForAnchor(requested.id) ?? 'home'
+  }
+
   let active: SectionId = 'home'
   for (const id of sectionIds) {
     const section = document.getElementById(id)

@@ -180,7 +180,7 @@ svg { flex: none; }
 .language-control select {
   appearance: none;
   display: block;
-  inline-size: 7.25rem;
+  inline-size: 8rem;
   padding: .4rem 1.5rem .4rem .6rem;
   font-size: .825rem;
 }
@@ -237,11 +237,16 @@ svg { flex: none; }
 .preference-status:not(:empty) {
   background: var(--surface);
   color: var(--text);
-  padding: .65rem var(--gutter);
+  position: fixed;
+  inset: calc(var(--header-height) + .75rem) var(--gutter) auto auto;
+  z-index: 15;
+  width: max-content;
+  max-width: min(22rem, calc(100% - 2 * var(--gutter)));
+  padding: .75rem 1rem;
+  border: 1px solid var(--control-border);
+  border-radius: 8px;
   font-size: .875rem;
-  border-block-end: 1px solid var(--border);
-  margin-inline: auto;
-  text-align: center;
+  pointer-events: none;
 }
 
 .hero {
@@ -369,6 +374,14 @@ svg { flex: none; }
 .site-footer { display: flex; flex-wrap: wrap; justify-content: space-between; gap: .1rem 1.25rem; align-items: center; padding-block: 1rem; }
 .site-footer nav { gap: .1rem 1.15rem; }
 .site-footer p { font-size: .9rem; font-weight: 650; }
+
+@media (max-width: 28rem) {
+  .compact-menu-label { display: none; }
+  .compact-nav .disclosure-button { justify-content: center; }
+  .wordmark { gap: .4rem; }
+  .wordmark-icon { inline-size: 1.875rem; block-size: 1.875rem; }
+  .wordmark-name { font-size: .875rem; overflow-wrap: normal; }
+}
 
 @media (max-width: 24rem) {
   .wordmark-name { display: none; }
