@@ -4,7 +4,7 @@
 
 This is an individual KBTU assignment and a professional Python backend portfolio. Read the [scope](docs/PROJECT_OVERVIEW.md), [roadmap](docs/ROADMAP.md), [requirements](docs/requirements/REQUIREMENTS.md), [backlog](docs/planning/PRODUCT_BACKLOG.md), [test plan](docs/testing/TEST_PLAN.md), [assignment compliance](docs/phase-00/ASSIGNMENT_COMPLIANCE.md) and relevant content and privacy documents before changing a feature or baseline.
 
-Phase 00 covers requirements, planning and privacy. Phase 01 covers design and UML. Phase 02 covers frontend implementation. Phase 03 covers localization and polish. Phase 04 covers testing, security and agentic review. Phase 05 covers deployment and hosted verification. Phase 06 covers documentation and submission. Work only within the requested phase. Record real teacher feedback in the [checkpoint register](docs/planning/TEACHER_CHECKPOINTS.md) and resulting changes in the [change log](docs/planning/CHANGE_LOG.md).
+Phase 00 covers requirements, planning and privacy. Phase 01 covers design and UML. Phase 02 covers frontend implementation. Phase 03 covers localization and polish. Phase 04 covers testing, security and agentic review. Phase 05 covers deployment and hosted verification. Phase 06 covers documentation and submission. Work only within the requested phase. Before frontend work, read the [design review packet](docs/phase-01/DESIGN_REVIEW_PACKET.md), [architecture](docs/design/ARCHITECTURE.md), [content model](docs/design/CONTENT_MODEL.md) and [design traceability matrix](docs/design/DESIGN_TRACEABILITY.md). Record real teacher feedback in the [checkpoint register](docs/planning/TEACHER_CHECKPOINTS.md) and resulting changes in the [change log](docs/planning/CHANGE_LOG.md).
 
 ## Architecture and conventions
 

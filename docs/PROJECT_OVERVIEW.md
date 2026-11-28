@@ -14,7 +14,7 @@ The portfolio serves two purposes. It demonstrates an individual software engine
 
 The public site covers home, KBTU and previous education, completed learning, skills, projects, achievements, extracurricular activities, hobbies, future plans, professional links and a privacy statement. English, Russian and Kazakh have equal coverage. Responsive layouts, semantic navigation and accurate titles and image alternatives support access on desktop and mobile. The [requirements](requirements/REQUIREMENTS.md) identify the assignment baseline and product additions.
 
-The delivery model is an original static frontend, a GitHub source repository and a free HTTPS InfinityFree deployment. The owner is responsible for all claims, code and evidence. A minimalist layout, strong typography, a project-card grid, an education timeline, two themes and restrained motion are design candidates. Phase 01 will decide the layout and storage design. The hosting plan offers a free subdomain and file uploads. [InfinityFree hosting](https://www.infinityfree.com/)
+The delivery model is an original static frontend, a GitHub source repository and a free HTTPS InfinityFree deployment. The owner is responsible for all claims, code and evidence. A minimalist layout, strong typography, a project-card grid, an education timeline, two themes and restrained motion are design candidates. The Phase 01 proposal uses section anchors, a compact mobile menu and browser storage for language and theme. The hosting plan offers a free subdomain and file uploads. [Design review packet](phase-01/DESIGN_REVIEW_PACKET.md) · [InfinityFree hosting](https://www.infinityfree.com/)
 
 ## Constraints and exclusions
 

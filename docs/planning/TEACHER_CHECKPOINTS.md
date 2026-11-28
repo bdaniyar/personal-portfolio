@@ -10,4 +10,6 @@ The PDF specifies five checkpoints (p. 49). The dates in the [iteration plan](IT
 | CP-04 Quality review | Traceability, executed tests, peer testing, defects, agentic review and corrections | Results can be traced to requirements, important findings were independently verified, and release blockers are resolved | 04 | — | — | — | — | PENDING |
 | CP-05 Launch review | HTTPS URL, release ID, hosted checks, package, reflection and brief demo | Site works publicly, evidence is traceable and the demonstration and hand-in are ready | 06 | — | — | — | — | PENDING |
 
+On November 28, 2026 the owner authorized Phase 01 design while CP-01 and CP-02 were pending. The owner authorization is recorded separately from teacher feedback. [CP-01 and CP-02 review packet](../phase-01/DESIGN_REVIEW_PACKET.md)
+
 Record each requested change in the [change log](CHANGE_LOG.md). Keep raw evidence and identifying details in ignored private storage, such as `.private/teacher-evidence/`.

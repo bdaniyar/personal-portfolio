@@ -1,0 +1,39 @@
+# Component specification
+
+A small set of React components will render the sections from approved typed data. The tree is a plan for Phase 02.
+
+```text
+index.html
+src/
+  main.tsx
+  app/                 # App, document metadata and initial preferences
+  components/
+    layout/            # SiteHeader and SiteFooter
+    navigation/        # SectionNav, LanguageSelect, ThemeToggle
+    ui/                # SectionHeading, ProjectCard, SkillGroup, Timeline,
+                       # MediaFrame and ProfessionalLink
+  sections/            # One file per main section, including Privacy
+  content/             # Published data, stable IDs, types and content checks
+  i18n/                # i18next setup and locales/en.json, ru.json, kk.json
+  lib/                 # Preference and link validation used by the application
+  styles/              # Theme tokens, base styles and motion preferences
+```
+
+| Component or data | Responsibility | Inputs and dependencies |
+| --- | --- | --- |
+| `App` | Render the skip link, banner, one main landmark and footer. Coordinate initial locale, preference state and known fragments after mount. | Locale resources, preference helper and ordered section definitions. |
+| `SiteHeader`, `SectionNav` | Show wordmark, current section, wide or compact navigation and two preference controls. Manage disclosure and explicit navigation focus. | Stable anchor definitions, localized label keys and current-section state. |
+| `LanguageSelect`, `ThemeToggle` | Provide accessible controls and update the current document. | Supported locale or theme values and callbacks from `App`. |
+| `Hero`, `About` | Present approved profile data and career focus. Route actions to #projects and #contact. | Profile, translations and optional approved media. |
+| `Projects`, `ProjectCard`, `MediaFrame` | Render reusable project cards and safe optional images or links. Replace missing media with a text-first card. | Approved project data, locale text, optional asset references and `ProfessionalLink`. |
+| `Skills`, `SkillGroup` | Group approved skills, with links to visible project cards where applicable. | Category keys, skill data and existing project IDs. |
+| `Education`, `Timeline` | Present academic entries in semantic order with optional dates. | Education data, localized names and optional approved dates. |
+| `Learning` | Present completed learning and associated practical knowledge. | Approved learning data and optional visible project reference. |
+| `Achievements` | Present separate lists of achievements and activities. | Approved achievement and activity records, including verified optional results. |
+| `Interests` | Present hobbies, professional interests and clearly phrased future plans. | Interest and plan records. |
+| `Contact`, `Privacy`, `SiteFooter` | Provide contact links, the localized inline statement and footer anchors. | Published link list, privacy text and optional approved copyright credit. |
+| `SectionHeading`, `ProfessionalLink` | Keep headings and focus targets consistent. Render validated destinations with meaningful labels. | Heading ID and localized text, or approved link. |
+| i18n and metadata | Look up UI and entry text for one active locale. Update root language, document title and description together. | Bundled JSON and validated locale state. |
+| Preference helper | Read and write allowlisted settings and handle blocked storage. | LocalStorage and system theme preference. |
+
+The published content files contain stable IDs, optional relationships and approved non-language values. On render, each section resolves translation keys through i18next and passes text and typed values to its components. Keep document metadata and locale controls bound to the same active locale. Missing optional links or dates remove only those fields. Empty required sections fail the release-content check. See the [content model](CONTENT_MODEL.md), [sequence diagram](../diagrams/sequence.mmd) and [structural UML](../diagrams/components.puml).
