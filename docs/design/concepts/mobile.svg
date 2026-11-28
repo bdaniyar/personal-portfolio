@@ -1,0 +1,126 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="390" height="1686" viewBox="0 0 390 1686" role="img" aria-labelledby="title description">
+  <title id="title">Mobile visual concept · light theme</title>
+  <desc id="description">A light theme concept with a compact header, stacked hero actions, approved-data placeholders, project cards and education timeline.</desc>
+  <g font-family="system-ui, -apple-system, Segoe UI, Arial, sans-serif">
+    <rect x="0" y="0" width="390" height="1686" rx="0" fill="#F5F4EF" stroke="none"/>
+    <g id="site-header">
+    <path d="M0 72 L390 72" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <text x="20" y="44" font-size="15" font-weight="700" fill="#182521" text-anchor="start">[Name]</text>
+    <rect x="99" y="14" width="123" height="44" rx="8" fill="#F5F4EF" stroke="#677870"/>
+    <text x="160.5" y="40.42" font-size="13" font-weight="650" fill="#182521" text-anchor="middle">EN · English ▾</text>
+    <rect x="232" y="14" width="44" height="44" rx="8" fill="#F5F4EF" stroke="#677870"/>
+    <circle cx="254" cy="36" r="7" fill="#F5F4EF" stroke="#182521"/>
+    <path d="M254 24 L254 27" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <path d="M254 45 L254 48" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <path d="M242 36 L245 36" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <path d="M263 36 L266 36" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <path d="M246 28 L248 30" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <path d="M260 42 L262 44" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <path d="M246 44 L248 42" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <path d="M260 30 L262 28" fill="none" stroke="#182521" stroke-width="1.2"/>
+    <rect x="286" y="14" width="84" height="44" rx="8" fill="#F5F4EF" stroke="#677870"/>
+    <text x="328.0" y="40.76" font-size="14" font-weight="650" fill="#182521" text-anchor="middle">Menu</text>
+    </g>
+    <g id="home">
+    <text x="20" y="138" font-size="15" font-weight="650" fill="#236047" text-anchor="start">Python backend development</text>
+    <text x="20" y="195" font-size="44" font-weight="700" fill="#182521" text-anchor="start">[Display name]</text>
+    <text x="20" y="236" font-size="15.5" font-weight="400" fill="#365049" text-anchor="start">KBTU student focused on reliable APIs,</text>
+    <text x="20" y="262" font-size="15.5" font-weight="400" fill="#365049" text-anchor="start">databases and practical AI integration.</text>
+    <rect x="20" y="293" width="350" height="44" rx="8" fill="#236047" stroke="none"/>
+    <text x="195.0" y="319.76" font-size="14" font-weight="650" fill="#FFFFFF" text-anchor="middle">View projects</text>
+    <rect x="20" y="349" width="350" height="44" rx="8" fill="#F5F4EF" stroke="#677870"/>
+    <text x="195.0" y="375.76" font-size="14" font-weight="650" fill="#182521" text-anchor="middle">Contact</text>
+    <rect x="20" y="416" width="350" height="185" rx="12" fill="#EEEDE6" stroke="#D0D7CF"/>
+    <path d="M72.5 438.2 L72.5 578.8" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M55.0 443.75 L335.0 443.75" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M133.75 438.2 L133.75 578.8" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M55.0 476.125 L335.0 476.125" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M195.0 438.2 L195.0 578.8" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M55.0 508.5 L335.0 508.5" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M256.25 438.2 L256.25 578.8" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M55.0 540.875 L335.0 540.875" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M317.5 438.2 L317.5 578.8" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M55.0 573.25 L335.0 573.25" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M83.0 523.3 L125.0 523.3" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M125.0 523.3 L125.0 493.7" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M125.0 493.7 L188.0 493.7" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M188.0 493.7 L188.0 467.8" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M188.0 467.8 L254.5 467.8" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M254.5 467.8 L254.5 523.3" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M254.5 523.3 L310.5 523.3" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <circle cx="83.0" cy="523.3" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="310.5" cy="523.3" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <path d="M135.5 549.2 L216.00000000000003 549.2" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M216.00000000000003 549.2 L216.00000000000003 525.15" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M216.00000000000003 525.15 L254.5 525.15" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <circle cx="135.5" cy="549.2" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="254.5" cy="525.15" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <path d="M188.0 493.7 L188.0 514.05" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M188.0 514.05 L160.0 514.05" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <circle cx="188.0" cy="493.7" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="160.0" cy="514.05" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <rect x="237.0" y="458.55" width="35.0" height="18.5" rx="5" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="254.5" cy="467.8" r="3" fill="#236047" stroke="none"/>
+    </g>
+    <path d="M20 641 L370 641" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <g id="projects">
+    <text x="20" y="711" font-size="32" font-weight="700" fill="#182521" text-anchor="start">Selected projects</text>
+    <rect x="20" y="742" width="350" height="292" rx="12" fill="#FFFEFA" stroke="#D0D7CF"/>
+    <rect x="36" y="758" width="318" height="96" rx="12" fill="#EEEDE6" stroke="#D0D7CF"/>
+    <path d="M83.69999999999999 769.52 L83.69999999999999 842.48" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M67.8 772.4 L322.2 772.4" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M139.35000000000002 769.52 L139.35000000000002 842.48" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M67.8 789.2 L322.2 789.2" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M195.0 769.52 L195.0 842.48" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M67.8 806.0 L322.2 806.0" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M250.65 769.52 L250.65 842.48" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M67.8 822.8 L322.2 822.8" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M306.3 769.52 L306.3 842.48" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M67.8 839.6 L322.2 839.6" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <path d="M93.24 813.68 L131.39999999999998 813.68" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M131.39999999999998 813.68 L131.39999999999998 798.32" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M131.39999999999998 798.32 L188.64 798.32" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M188.64 798.32 L188.64 784.88" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M188.64 784.88 L249.06 784.88" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M249.06 784.88 L249.06 813.68" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M249.06 813.68 L299.94 813.68" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <circle cx="93.24" cy="813.68" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="299.94" cy="813.68" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <path d="M140.94 827.12 L214.08 827.12" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M214.08 827.12 L214.08 814.64" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M214.08 814.64 L249.06 814.64" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <circle cx="140.94" cy="827.12" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="249.06" cy="814.64" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <path d="M188.64 798.32 L188.64 808.88" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <path d="M188.64 808.88 L163.2 808.88" fill="none" stroke="#236047" stroke-width="1.75"/>
+    <circle cx="188.64" cy="798.32" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="163.2" cy="808.88" r="4" fill="#EEEDE6" stroke="#236047"/>
+    <rect x="233.16" y="780.08" width="31.8" height="9.600000000000001" rx="5" fill="#EEEDE6" stroke="#236047"/>
+    <circle cx="249.06" cy="784.88" r="3" fill="#236047" stroke="none"/>
+    <text x="36" y="895" font-size="24" font-weight="700" fill="#182521" text-anchor="start">Hotel Booking API</text>
+    <text x="36" y="921" font-size="14.5" font-weight="400" fill="#365049" text-anchor="start">Hotel booking backend using FastAPI</text>
+    <text x="36" y="943" font-size="14.5" font-weight="400" fill="#365049" text-anchor="start">and PostgreSQL.</text>
+    <text x="36" y="966" font-size="13" font-weight="500" fill="#495B54" text-anchor="start">[Approved contribution]</text>
+    <text x="36" y="1004" font-size="14" font-weight="650" fill="#236047" text-anchor="start" text-decoration="underline">Repository ↗</text>
+    <rect x="20" y="1051" width="350" height="181" rx="12" fill="#EEEDE6" stroke="#D0D7CF"/>
+    <text x="36" y="1094" font-size="24" font-weight="700" fill="#182521" text-anchor="start">Pythoria</text>
+    <text x="36" y="1125" font-size="14.5" font-weight="400" fill="#365049" text-anchor="start">Python backend interview practice.</text>
+    <text x="36" y="1155" font-size="13" font-weight="500" fill="#495B54" text-anchor="start">[Approved contribution]</text>
+    <text x="36" y="1200" font-size="14" font-weight="650" fill="#236047" text-anchor="start" text-decoration="underline">Repository ↗</text>
+    </g>
+    <g id="education">
+    <text x="20" y="1320" font-size="32" font-weight="700" fill="#182521" text-anchor="start">Education</text>
+    <path d="M30 1362 L30 1525" fill="none" stroke="#677870" stroke-width="1"/>
+    <circle cx="30" cy="1380" r="4" fill="#236047" stroke="none"/>
+    <circle cx="30" cy="1489" r="4" fill="#236047" stroke="none"/>
+    <text x="48" y="1387" font-size="20" font-weight="650" fill="#182521" text-anchor="start">Kazakh-British Technical</text>
+    <text x="48" y="1412" font-size="20" font-weight="650" fill="#182521" text-anchor="start">University</text>
+    <text x="48" y="1442" font-size="15" font-weight="400" fill="#365049" text-anchor="start">[Approved major]</text>
+    <text x="48" y="1496" font-size="18" font-weight="650" fill="#182521" text-anchor="start">[Approved previous school]</text>
+    <text x="48" y="1524" font-size="14" font-weight="400" fill="#495B54" text-anchor="start">[Optional verified dates]</text>
+    </g>
+    <path d="M20 1584 L370 1584" fill="none" stroke="#D0D7CF" stroke-width="1"/>
+    <text x="20" y="1635" font-size="14" font-weight="650" fill="#182521" text-anchor="start">[Display name]</text>
+    <text x="370" y="1635" font-size="14" font-weight="650" fill="#236047" text-anchor="end" text-decoration="underline">Privacy</text>
+  </g>
+</svg>
