@@ -2,7 +2,7 @@
 
 An original, three-language developer portfolio for KBTU’s Software Engineering TSIS #01. It will help recruiters assess Python backend work and give teachers and fellow students a clear view of the owner’s education, learning and interests.
 
-**Current status:** The owner-reviewed Phase 00 baseline is merged. Phase 01 design is ready for owner and teacher review. The prototype, product tests and deployment are planned for later phases.
+**Current status:** The owner-reviewed Phase 00 baseline is merged. The owner-reviewed Phase 01 design is merged. Phase 02 implementation is underway. Teacher feedback remains pending.
 
 ## Planned website
 
@@ -14,7 +14,7 @@ An original, three-language developer portfolio for KBTU’s Software Engineerin
 
 ## Proposed tools
 
-The proposed frontend uses React, TypeScript, Vite and Tailwind CSS with bundled i18next and react-i18next locale resources. CSS handles short transitions and LocalStorage holds language and theme choices. Lucide React remains optional. Vitest, React Testing Library, Playwright and axe-core are planned for verification. Mermaid and PlantUML capture the design. Bolt.new is planned for the first generated version, with Codex and GitHub supporting engineering and review.
+The proposed frontend uses React, TypeScript, Vite and Tailwind CSS with bundled i18next and react-i18next locale resources. CSS handles short transitions and LocalStorage holds language and theme choices. Lucide React remains optional. Vitest, React Testing Library, Playwright and axe-core are planned for verification. Mermaid and PlantUML capture the design. The owner chose OpenAI Codex for the first generated version and engineering. Teacher confirmation of the separate platform indication is pending.
 
 The planned release is a static build on an **InfinityFree free subdomain over HTTPS**. The public site will use approved facts and assets. Professional links provide contact, and the site plans to store only language and theme preferences. Raw evidence and owner-only information stay in local ignored storage.
 
@@ -29,4 +29,4 @@ The planned release is a static build on an **InfinityFree free subdomain over H
 | Visuals and UML | [Desktop wireframe](docs/design/wireframes/desktop.svg), [mobile wireframe](docs/design/wireframes/mobile.svg), [desktop concept](docs/design/concepts/desktop.svg), [mobile concept](docs/design/concepts/mobile.svg), [sitemap](docs/diagrams/rendered/sitemap.svg), [sequence](docs/diagrams/rendered/sequence.svg), [components](docs/diagrams/rendered/components.svg) |
 | Work and supervision | [Product backlog](docs/planning/PRODUCT_BACKLOG.md), [iteration plan](docs/planning/ITERATION_PLAN.md), [teacher checkpoints](docs/planning/TEACHER_CHECKPOINTS.md), [change log](docs/planning/CHANGE_LOG.md) |
 | Content and privacy | [Content inventory](docs/content/CONTENT_INVENTORY.md), [asset inventory](docs/content/ASSET_INVENTORY.md), [owner checklist](docs/content/OWNER_INPUT_REQUIRED.md), [classification](docs/privacy/PRIVACY_CLASSIFICATION.md), [risk assessment](docs/privacy/ETHICAL_RISK_ASSESSMENT.md), [privacy statement](docs/privacy/PRIVACY_STATEMENT.md) |
-| Evidence and instructions | [AI use register](docs/ai-evidence/AI_USE_REGISTER.md), [agentic review log](docs/ai-evidence/AGENTIC_REVIEW_LOG.md), [assignment compliance](docs/phase-00/ASSIGNMENT_COMPLIANCE.md), [Phase 00 summary](docs/phase-00/PHASE_00_SUMMARY.md), [repository instructions](AGENTS.md), [future Bolt.new prompt](docs/ai-evidence/prompts/PHASE_02_BOLT_INITIAL_DRAFT.md) |
+| Evidence and instructions | [AI use register](docs/ai-evidence/AI_USE_REGISTER.md), [agentic review log](docs/ai-evidence/AGENTIC_REVIEW_LOG.md), [assignment compliance](docs/phase-00/ASSIGNMENT_COMPLIANCE.md), [Phase 00 summary](docs/phase-00/PHASE_00_SUMMARY.md), [repository instructions](AGENTS.md), [historical Bolt.new draft](docs/ai-evidence/prompts/PHASE_02_BOLT_INITIAL_DRAFT.md) |

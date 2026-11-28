@@ -20,7 +20,7 @@ Primary source: *Lesson 14 - Software Engineering - TSIS 01.pdf*, 54 pages. The 
 - The PDF minimums are 8 functional requirements, 6 non-functional requirements and 6 user stories (pp. 18–19). The owner’s higher minimums of 12, 10 and 10 are compatible.
 - The PDF lists forms in the expected test areas (pp. 28, 32) and allows a professional link as the contact method (p. 35). The static link-only scope fits the content requirement. Document the form and authentication exclusions, test actual controls and links, and confirm form applicability at CP-01. Authentication is optional (pp. 11, 29).
 - The example hostname on p. 13 includes a student-ID pattern. The privacy requirement on p. 10 takes priority for this project. Use a subdomain that contains no student number.
-- Any free vibe-coding platform is allowed (p. 47). Bolt.new is the owner’s proposed first-generation tool. Keep the GitHub source and the actual Vibe Coding Platform repository or project link required by p. 43.
+- Any free vibe-coding platform is allowed (p. 47). Bolt.new was the original plan. The owner later selected Codex. The Codex session and GitHub source will provide the actual references. The teacher still needs to confirm how to record the platform reference under p. 43. [AI use register](../ai-evidence/AI_USE_REGISTER.md)
 - Design references on pp. 36–41 are for inspiration. Original individual work is required (p. 9). The original layout and detailed design decisions belong to Phase 01.
 - The PDF asks for exact AI exchanges (p. 44), and the planning prompt includes material withheld from public sharing. Preserve the exact record privately and confirm any restricted evidence handoff with the teacher. Public repository copies omit restricted details.
 

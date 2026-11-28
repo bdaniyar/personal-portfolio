@@ -22,3 +22,5 @@ The delivery model is an original static frontend, a GitHub source repository an
 - Backend services, databases, sign-up, authentication, server-rendered pages, processing forms, analytics, tracking, paid hosting and paid domains are out of scope. The portfolio may describe approved projects that use backend services.
 - Use approved facts and authorized assets only. Approval holds on recruitment material, unverified project claims and personal data are recorded in the [content inventory](content/CONTENT_INVENTORY.md) and [privacy classification](privacy/PRIVACY_CLASSIFICATION.md).
 - Primary planning risks are content approval, three-language review, available supervision time, and hosting and evidence readiness. The [risk assessment](privacy/ETHICAL_RISK_ASSESSMENT.md) and [iteration plan](planning/ITERATION_PLAN.md) track them.
+
+The owner chose Codex for generation and engineering on November 28, 2026 because the repository, design context, browser verification and Git history are available in the same workflow. Teacher confirmation for the separate platform indication is pending. [AI use register](ai-evidence/AI_USE_REGISTER.md)
