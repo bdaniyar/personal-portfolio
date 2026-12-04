@@ -6,9 +6,10 @@ import type { Catalogs, PortfolioContent } from './model'
 const approved = 'approved' as const
 export const catalogs: Catalogs = { en, ru, kk }
 
-// Confirmed owner facts and source-backed drafts. Approval flags follow the content review register.
+// Owner approved publication in EN/RU/KK in the Phase 04.2 exchange.
+// Receipt: docs/content/PUBLICATION_APPROVAL.md. No separate native-speaker review is claimed.
 export const portfolio: PortfolioContent = {
-  approvedLocales: [],
+  approvedLocales: ['en', 'ru', 'kk'],
   profile: {
     id: 'profile', approval: approved, displayNameKey: 'profile.name', wordmarkKey: 'profile.wordmark',
     titleKey: 'profile.title', introductionKey: 'profile.intro', aboutKey: 'profile.about',

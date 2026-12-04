@@ -1,4 +1,5 @@
 import { expect, test } from '@playwright/test'
+import { tabKey } from './helpers/keyboard'
 
 const enTitle = 'Boranov Daniyar · Python Backend Developer'
 const ruTitle = 'Боранов Данияр · Python Backend Developer'
@@ -39,10 +40,10 @@ test('the static review renders, opens a direct fragment, and navigates each sec
   expect(external).toEqual([])
 })
 
-test('the small mobile menu supports skip, keyboard navigation, dismissal and heading focus', async ({ page }) => {
+test('the small mobile menu supports skip, keyboard navigation, dismissal and heading focus', async ({ page, browserName }) => {
   await page.setViewportSize({ width: 320, height: 740 })
   await page.goto('/')
-  await page.keyboard.press('Tab')
+  await page.keyboard.press(tabKey(browserName))
   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused()
   await page.keyboard.press('Enter')
   await expect(page.getByRole('main')).toBeFocused()
@@ -51,7 +52,7 @@ test('the small mobile menu supports skip, keyboard navigation, dismissal and he
   await menu.focus()
   await page.keyboard.press('Space')
   await expect(menu).toHaveAttribute('aria-expanded', 'true')
-  await page.keyboard.press('Tab')
+  await page.keyboard.press(tabKey(browserName))
   await expect(page.locator('#compact-sections a[href="#home"]')).toBeFocused()
   await page.keyboard.press('Escape')
   await expect(menu).toBeFocused()
@@ -77,7 +78,9 @@ test('all three languages update text and metadata, preserve the section and per
     ['kk', kkTitle, 'Оқу портфолиосы', /ҚБТУ студенті/],
     ['en', enTitle, 'Learning portfolio', /KBTU student/],
   ] as const) {
-    await page.getByTestId(`lang-${lang}`).click()
+    // Mouse clicks need not focus native buttons on macOS WebKit. Verify keyboard retention.
+    await page.getByTestId(`lang-${lang}`).focus()
+    await page.keyboard.press('Space')
     await expect(learning).toHaveText(heading)
     await expect(page.locator('html')).toHaveAttribute('lang', lang)
     await expect(page).toHaveTitle(title)

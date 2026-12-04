@@ -1,7 +1,12 @@
 """Limited, reproducible public-source/history audit. Never prints suspected secrets."""
 from pathlib import Path
-import hashlib,json,re,subprocess,zipfile,struct
+import argparse,hashlib,json,re,subprocess,zipfile,struct
+from datetime import datetime, timezone
+from zoneinfo import ZoneInfo
 root=Path(__file__).resolve().parent.parent
+parser=argparse.ArgumentParser(description=__doc__)
+parser.add_argument('--output', default='docs/evidence/phase04/source-audit.json', help='Report path relative to the repository; select a new phase path to preserve historical results.')
+args=parser.parse_args()
 patterns={
  'private-key':re.compile(rb'-----BEGIN (?:RSA |EC |OPENSSH )?PRIVATE KEY-----'),
  'github-token':re.compile(rb'(?:gh[pousr]_[A-Za-z0-9]{20,}|github_pat_[A-Za-z0-9_]{25,})'),
@@ -47,13 +52,14 @@ with zipfile.ZipFile(archive) as z:
 requirements=root/'docs/requirements.csv'
 baseline=subprocess.check_output(['git','show','f733de1e075cde10a7789eab44eb300ef164b1cf:docs/requirements.csv'],cwd=root)
 result={
- 'date':'2026-12-04','tool':'scripts/audit-source.py','candidateBase':'f733de1e075cde10a7789eab44eb300ef164b1cf',
+ 'date':datetime.now(ZoneInfo('Asia/Almaty')).date().isoformat(),'generatedAtUTC':datetime.now(timezone.utc).isoformat(),
+ 'tool':'scripts/audit-source.py','candidateBase':'f733de1e075cde10a7789eab44eb300ef164b1cf',
  'workingFiles':len(files),'reachableGitBlobs':len(blobs),'textItemsScanned':textFiles,
  'patterns':list(patterns),'findings':findings,'imageMetadataChunks':metadata,
  'requirementsUnchanged':requirements.read_bytes()==baseline,
  'requirementsSHA256':hashlib.sha256(requirements.read_bytes()).hexdigest(),
  'limitations':['Pattern scan is not proof that no secret exists.','Approved public professional email and links are intentional.','Local review assets were inspected; final production assets require approval and a later build.'],
 }
-output=root/'docs/evidence/phase04/source-audit.json';output.parent.mkdir(parents=True,exist_ok=True);output.write_text(json.dumps(result,indent=2)+'\n')
+output=root/args.output;output.parent.mkdir(parents=True,exist_ok=True);output.write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps({key:result[key] for key in ['workingFiles','reachableGitBlobs','textItemsScanned','findings','imageMetadataChunks','requirementsUnchanged']},indent=2))
 if findings or metadata or not result['requirementsUnchanged']:raise SystemExit(1)

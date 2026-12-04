@@ -3,6 +3,7 @@ import { AxeBuilder } from '@axe-core/playwright'
 import { portfolio, catalogs } from '../src/content/public-data'
 import { validateContent } from '../src/content/validation'
 import { safeDestination } from '../src/lib/destinations'
+import { tabKey } from './helpers/keyboard'
 
 const locales = ['en', 'ru', 'kk'] as const
 const anchors = ['home', 'about', 'projects', 'skills', 'education', 'learning', 'achievements', 'interests', 'contact', 'privacy']
@@ -163,13 +164,11 @@ test('TC-12 axe full-page and expanded-menu scans across all locales and both th
   await testInfo.attach('axe-summary', { body: JSON.stringify(summary, null, 2), contentType: 'application/json' })
 })
 
-test('TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow', async ({ page }, testInfo) => {
+test('TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow', async ({ page, browserName }, testInfo) => {
   await page.setViewportSize({ width: 1280, height: 900 })
   await page.goto('/')
-  await page.keyboard.press('Tab')
-  await expect.soft(page.locator('.skip-link')).toBeFocused()
-  // Continue collecting observations even if the platform's default Tab policy skips links.
-  await page.locator('.skip-link').focus()
+  await page.keyboard.press(tabKey(browserName))
+  await expect(page.locator('.skip-link')).toBeFocused()
   const outline = await page.locator('.skip-link').evaluate(item => ({ style: getComputedStyle(item).outlineStyle, width: parseFloat(getComputedStyle(item).outlineWidth) }))
   expect(outline.style).toBe('solid')
   expect(outline.width).toBeGreaterThanOrEqual(2)
@@ -273,7 +272,8 @@ test('TC-23 local privacy, two allowed preferences and no third-party app reques
 
 test('release contracts reject review data, unsafe links and incomplete public approval', async () => {
   expect(validateContent(portfolio,catalogs,false)).toEqual([])
-  expect(validateContent(portfolio,catalogs,true)).toContain('All three public translations need owner review.')
+  expect(validateContent(portfolio,catalogs,true)).toEqual([])
+  expect(validateContent({...portfolio,approvedLocales:[]},catalogs,true)).toContain('All three public translations need owner review.')
   const unsafe=['http://github.com/bdaniyar','javascript:alert(1)','data:text/html,test','file:///tmp/example','https://user:pass@example.com']
   for(const href of unsafe)expect(safeDestination({id:'unsafe',approval:'approved',kind:'repository',labelKey:'project.repo',href})).toBe(false)
   expect(safeDestination({id:'pending',approval:'pending',kind:'github',labelKey:'GitHub',href:'https://github.com/bdaniyar'})).toBe(false)

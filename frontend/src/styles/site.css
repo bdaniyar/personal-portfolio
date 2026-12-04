@@ -65,9 +65,9 @@ svg { flex: none; }
 .text-link:hover { color: var(--accent-hover); text-decoration-thickness: 2px; }
 .skip-link { position: fixed; inset: .75rem auto auto var(--gutter); z-index: 40; transform: translateY(-160%); }
 .skip-link:focus { transform: none; }
-.site-header { position: sticky; inset-block-start: 0; z-index: 20; background: var(--page); border-bottom: 1px solid var(--border); }
-.header-inner { min-height: 72px; gap: .5rem; padding-block: .65rem; position: relative; }
-.wordmark { display: inline-flex; align-items: center; min-height: 44px; gap: .6rem; font-weight: 650; line-height: 1.2; }
+.site-header { container-type: inline-size; position: sticky; inset-block-start: 0; z-index: 20; background: var(--page); border-bottom: 1px solid var(--border); }
+.header-inner { min-height: 72px; gap: .25rem; padding-block: .65rem; position: relative; }
+.wordmark { display: inline-flex; align-items: center; justify-content: center; min-width: 44px; min-height: 44px; flex-shrink: 0; gap: .6rem; font-weight: 650; line-height: 1.2; }
 .wordmark-icon { display: grid; place-items: center; width: 32px; height: 32px; border: 1px solid var(--control-border); border-radius: 7px; font-size: .75rem; letter-spacing: -.03em; }
 .header-tools { gap: .4rem; }
 .wide-nav { display: none; }
@@ -167,12 +167,15 @@ svg { flex: none; }
 }
 @media (min-width: 64rem) { .skill-grid { grid-template-columns: repeat(3, minmax(0, 1fr)); } }
 @media (min-width: 80rem) {
+  .contact-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
+}
+/* Container rem units follow enlarged text; viewport media rem units do not. */
+@container (min-width: 80rem) {
   .header-inner { min-height: 78px; gap: 1.25rem; }
   .header-tools { gap: .6rem; }
   .wide-nav, .primary-links { display: flex; align-items: center; gap: .15rem; }
   .wide-nav { gap: .75rem; }
   .compact-nav { display: none; }
-  .contact-grid { grid-template-columns: repeat(4, minmax(0, 1fr)); }
 }
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition-duration: 0s !important; animation-duration: 0s !important; scroll-behavior: auto !important; }
