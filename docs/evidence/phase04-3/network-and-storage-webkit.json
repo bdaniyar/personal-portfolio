@@ -1,0 +1,12 @@
+{
+  "requests": [
+    "http://127.0.0.1:4173/",
+    "http://127.0.0.1:4173/assets/index-DHMXW3qe.js",
+    "http://127.0.0.1:4173/assets/index-uKvyL59b.css"
+  ],
+  "errors": [],
+  "storageKeys": [
+    "portfolio.locale",
+    "portfolio.theme"
+  ]
+}

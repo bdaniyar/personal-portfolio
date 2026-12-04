@@ -1,0 +1,111 @@
+{
+  "sourceCommit": "4eb8169",
+  "observations": [
+    {
+      "browser": "chrome",
+      "scenario": "Open wide menu; enlarge root text; restore root text without activating any menu",
+      "before": {
+        "rootFont": "16px",
+        "wideVisible": true,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": true,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      },
+      "compact": {
+        "rootFont": "32px",
+        "wideVisible": false,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": false,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      },
+      "returned": {
+        "rootFont": "16px",
+        "wideVisible": true,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": true,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      }
+    },
+    {
+      "browser": "chrome",
+      "scenario": "Open wide menu; shrink header container only; restore width",
+      "contained": {
+        "rootFont": "16px",
+        "wideVisible": false,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": false,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      },
+      "returned": {
+        "rootFont": "16px",
+        "wideVisible": true,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": true,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      }
+    },
+    {
+      "browser": "webkit",
+      "scenario": "Open wide menu; enlarge root text; restore root text without activating any menu",
+      "before": {
+        "rootFont": "16px",
+        "wideVisible": true,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": true,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      },
+      "compact": {
+        "rootFont": "32px",
+        "wideVisible": false,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": false,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      },
+      "returned": {
+        "rootFont": "16px",
+        "wideVisible": true,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": true,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      }
+    },
+    {
+      "browser": "webkit",
+      "scenario": "Open wide menu; shrink header container only; restore width",
+      "contained": {
+        "rootFont": "16px",
+        "wideVisible": false,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": false,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      },
+      "returned": {
+        "rootFont": "16px",
+        "wideVisible": true,
+        "wideExpanded": "true",
+        "compactExpanded": "false",
+        "widePanelVisible": true,
+        "compactPanelVisible": false,
+        "mediaWide": true
+      }
+    }
+  ]
+}

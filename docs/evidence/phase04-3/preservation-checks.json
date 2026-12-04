@@ -1,0 +1,70 @@
+{
+  "baseline": "4eb8169",
+  "checks": [
+    {
+      "path": "frontend/src/content/public-data.ts",
+      "sha256": "c31aa7060c536eddbaf6fdd3786a9189a01a54a3eba4bb9d38a4116590a15709",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/content/model.ts",
+      "sha256": "5129e6ec5f7a23ade307458fa078ead839201898e01cfe21ff46029ccca0068f",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/content/validation.ts",
+      "sha256": "7c4035b93a126e5491a35b3ba8869f87fe9ba4f89bc31d84e9902f190cd39465",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/lib/destinations.ts",
+      "sha256": "c5a3c6fda021fe6764594ee37826378a53f7095c71eea13fad20aaa697c7bbd3",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/lib/preferences.ts",
+      "sha256": "284950b97d4498349c9b134bea9409a9e75caefbbef71974d4120d3c219a4344",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/i18n/locales/en.json",
+      "sha256": "242620f2f83116086a854b790045ec11542106211d18c39796b1fbb65ebd6734",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/i18n/locales/ru.json",
+      "sha256": "3b41da02d43551284607547b511bdb36e4ac52bac0598a1cb514736443457833",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/i18n/locales/kk.json",
+      "sha256": "54c8b81740fb395148d7171ef27f24b5c25edafccc4887931b9d55b371cc104f",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "7b7381102247c86bdcaf7c2ba850343d29cd297cf376223326cab0c79d121cb9",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "sha256": "5fc1b4638dd03a8582ef22ea80c649fe4caef3cd7b8b5f70d8ca8aa2b6065c8a",
+      "unchanged": true
+    },
+    {
+      "path": "scripts/build-release.mjs",
+      "sha256": "fb2754e904714ccbe4698dbcd917d70b4465a531aa652804f9dc3da70e45db9e",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/vite.config.ts",
+      "sha256": "3a23d6ccf56e8c885069e107c064c33700d1c850adc9bfc1fb7a7e4d2cb42eaf",
+      "unchanged": true
+    },
+    {
+      "path": "docs/requirements.csv",
+      "sha256": "dbc63b0b4012847f8793ab2542f56aabeb28efa6a071ea8ee8e78aa3e9144e4f",
+      "unchanged": true
+    }
+  ]
+}

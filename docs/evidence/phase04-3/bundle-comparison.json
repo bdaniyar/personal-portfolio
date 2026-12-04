@@ -1,0 +1,16 @@
+{
+  "baselineCommit": "4eb8169",
+  "css": {
+    "beforeBytes": 15374,
+    "afterBytes": 15002,
+    "deltaBytes": -372,
+    "containerUtilityAbsent": true
+  },
+  "javascript": {
+    "beforeBytes": 346325,
+    "afterBytes": 346404,
+    "deltaBytes": 79,
+    "deltaPercent": 0.022810943477957757
+  },
+  "note": "Sizes are actual bytes, not a loading-performance benchmark; prior Lighthouse results remain historical."
+}

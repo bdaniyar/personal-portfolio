@@ -21,3 +21,7 @@ The final run has six failing scenarios but two confirmed application findings: 
 ## Phase 04.2 retest record
 
 December 5: all 74 Chrome/WebKit review scenarios pass, plus 16 production scenarios; zero skips. Original 17 baseline scenarios retained, with justified native keyboard/mouse-focus assertion corrections. All six teacher cases pass across the two engines. Firefox’s single new retry still cannot find a profile; LinkedIn’s exact approved URL still returns 999. No separate native-speaker, peer or hosted result is invented. [Complete debugging results and commit](../phase-04-2/VERIFICATION_RESULTS.md).
+
+## Phase 04.3 maintainability follow-up
+
+RF-043-01 reproduced stale open-menu state when CSS changed modes without the old media query changing. 9d7af98 removes that duplicate breakpoint and observes only the active rendered trigger. Both engines pass the new transition cases across text/viewport/container changes and all retained regressions. Earlier DEF-041 findings remain VERIFIED FIXED. [Actual before/after and preserved behavior](../phase-04-3/REFACTORING_REPORT.md). This is refactoring verification, not the separate agentic review.

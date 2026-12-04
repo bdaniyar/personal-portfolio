@@ -26,4 +26,6 @@ T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current
 
 T-20 through T-23 retain the actual Phase 04.1 supplemental executions. T-24 records the AC-14 retest; T-25 through T-30 record actual accessibility, production security, clean production build, owner approval, production performance and narrow production privacy checks. Empty ac_id for extras follows the official guide.
 
-The CSV has 27 historical/executed records: 26 PASS and the retained historical T-14 FAIL. This is not 27 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-2/VERIFICATION_RESULTS.md).
+T-31–33 add actual Phase 04.3 menu-mode, render/content-preservation and clean-production regression evidence.
+
+The CSV has 30 historical/executed records: 29 PASS and the retained historical T-14 FAIL. This is not 27 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-3/REFACTORING_REPORT.md).

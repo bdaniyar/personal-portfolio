@@ -1,6 +1,6 @@
 # Planned tests
 
-The PDF requires at least 12 genuinely executed cases and manual testing with at least one other person. Phase 04.2 has **17 PASS, 0 FAIL, 6 PENDING out of 23**; 17 complete local cases have actual evidence. Phase 04.1’s 13 PASS / 1 FAIL / 9 PENDING remains historical. These are complete-case counts, not browser scenario counts. A PENDING case may have executed subchecks; its missing portions remain NOT_RUN. See [actual results and evidence](../phase-04-2/VERIFICATION_RESULTS.md) and [defect register](DEFECT_REGISTER.md). Final production acceptance remains pending.
+The PDF requires at least 12 genuinely executed cases and manual testing with at least one other person. Phase 04.3 retains **17 PASS, 0 FAIL, 6 PENDING out of 23**; 17 complete local cases have actual evidence. Phase 04.1’s 13 PASS / 1 FAIL / 9 PENDING remains historical. These are complete-case counts, not browser scenario counts. A PENDING case may have executed subchecks; its missing portions remain NOT_RUN. See [current refactoring and regression evidence](../phase-04-3/REFACTORING_REPORT.md) and [defect register](DEFECT_REGISTER.md). Final production acceptance remains pending.
 
 Run local checks on the tagged or identifiable production candidate. Record the commit, date, actual environment, input or fixture, observed result and evidence. Use the designated locale, viewport and browser combinations rather than generalizing from one run. Automated accessibility checks supplement manual checks, including keyboard, contrast and image alternatives.
 
@@ -42,6 +42,6 @@ Phase 02 smoke tests use a local review build and neutral fixtures. Their result
 
 ## Current execution and pending work
 
-December 5, 2026: corrections and real publication approval in 67da747, branch test/phase-04-quality. [Current debugging results](../phase-04-2/VERIFICATION_RESULTS.md) preserve before/after values, original failures and all retest evidence. Phase 04.1 and earlier reports remain historical.
+December 5, 2026: Phase 04.3 targeted changes in 9d7af98, same quality branch. [Current report](../phase-04-3/REFACTORING_REPORT.md): 80/80 full review and 22/22 production scenarios; zero skips, teacher3/3 per engine, 30 axe states and clean production reproducibility. The new menu-mode cases supplement TC-01/11/12 and preserve the earlier 37 scenarios per engine.
 
-The [peer protocol](PEER_TEST_PROTOCOL.md) still has no participant. TC-06 remains incomplete because LinkedIn is restricted; TC-11/18 require missing browsers/physical devices; TC-17 requires one independent person; TC-21 and the final hosted portion of TC-23 remain NOT_RUN. Root production output now builds and has been checked locally; local PASS does not certify deployment or the missing device matrix. Genuine refactoring and agentic-review exchanges and actual supervision remain separate future work.
+The complete-case and criterion counts remain unchanged. Current content/locale approval, all 59 baseline records and all original CSV rows are preserved. Peer, unavailable browser/device and hosted portions stay NOT_RUN; old Lighthouse results are historical and were not copied as a fresh measurement. Separate agentic review remains future work. [Peer protocol](PEER_TEST_PROTOCOL.md).

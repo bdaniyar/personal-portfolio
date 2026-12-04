@@ -9,7 +9,8 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 ## Links
 
 - [Repository](https://github.com/bdaniyar/tsis01-24B031718)
-- [Current Phase 04.2 debugging results and release blockers](docs/phase-04-2/VERIFICATION_RESULTS.md)
+- [Current Phase 04.3 refactoring and regression](docs/phase-04-3/REFACTORING_REPORT.md)
+- [Historical Phase 04.2 debugging](docs/phase-04-2/VERIFICATION_RESULTS.md)
 - [Historical Phase 04.1 testing](docs/phase-04/VERIFICATION_RESULTS.md)
 - [Current Phase 03.1 review and actual checks](docs/phase-03-1/VERIFICATION_RESULTS.md)
 - [Historical Phase 03 checks](docs/phase-03/VERIFICATION_RESULTS.md)
@@ -18,7 +19,7 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 
 ## Scope
 
-A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Phase 04.2 fixes and real owner EN/RU/KK publication approval are recorded; both interface defects are verified fixed. Production builds and reproduces locally. Independent peer review, missing browser/device checks, genuine remaining AI activities, hosting and submission remain pending.
+A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Phase 04.2 fixes and real owner EN/RU/KK publication approval are recorded; both interface defects remain verified fixed. Phase 04.3 aligns menu state, centralizes static lookups and scopes Tailwind source scanning without changing approved presentation. Production builds and reproduces locally. Independent peer review, missing browser/device checks, separate agentic review, hosting and submission remain pending.
 
 ## How to run
 
@@ -38,7 +39,7 @@ Open http://127.0.0.1:5173/. This is the consolidated content review.
 | npm run preview:review | Serve the review at http://127.0.0.1:4173/. |
 | npm run test:smoke -- --project=chrome | Run retained smoke flows in installed Chrome. |
 | npm run test:teacher -- --project=chrome | Run official marker and 375px compatibility checks in Chrome. |
-| npm run test:quality -- --project=chrome --project=webkit | Run all 37 current scenarios per selected engine; Chrome/WebKit pass with native platform keyboard shortcuts. |
+| npm run test:quality -- --project=chrome --project=webkit | Run all 40 current scenarios per selected engine; Chrome/WebKit pass with native platform keyboard shortcuts. |
 | npm run test:quality | Attempt all three configured engines; Firefox could not launch in the recorded environment. |
 | PORTFOLIO_TEST_TARGET=production npm run test:quality -- --project=chrome --project=webkit | Build and test actual root static production output on a test-managed server. |
 | node scripts/measure-performance.mjs --output docs/evidence/phase04-2/performance | Measure three cold mobile runs against the identifiable static candidate on 4173; choose a new output path to retain older reports. |
@@ -46,7 +47,7 @@ Open http://127.0.0.1:5173/. This is the consolidated content review.
 | npm run check:submission | Validate schemas, IDs, evidence paths and phase status. |
 | npm run build | Validate owner-approved content and final locale review, then promote static files to root src/. Incomplete approval blocks output. |
 
-The configured Chrome project uses installed Chrome. Install the other engines with `cd frontend && npx playwright install firefox webkit`. The test runner starts its own static server and needs port 4173 free; stop a manually running preview first. Mobile widths use desktop emulation. [Actual commands and environment limits](docs/phase-04-2/VERIFICATION_RESULTS.md) distinguish recorded failures from missing environments.
+The configured Chrome project uses installed Chrome. Install the other engines with `cd frontend && npx playwright install firefox webkit`. The test runner starts its own static server and needs port 4173 free; stop a manually running preview first. Mobile widths use desktop emulation. [Actual commands and environment limits](docs/phase-04-3/REFACTORING_REPORT.md) distinguish recorded failures from missing environments.
 
 ## Repository map
 

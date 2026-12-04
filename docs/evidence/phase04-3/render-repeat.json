@@ -1,0 +1,70 @@
+{
+  "method": "Three independently captured baseline/current pairs in the same Chrome browser; native sips decodes PNG to BMP; compare identical-format pixel payload excluding image metadata. No original screenshot is modified.",
+  "results": [
+    {
+      "stage": "before",
+      "round": 1,
+      "size": [
+        768,
+        5642
+      ],
+      "pixelSHA256": "212cfbb7d62abe24cb0bcf3765f52698f2baddfe4ebd3d7bd44b57747ed3d432"
+    },
+    {
+      "stage": "before",
+      "round": 2,
+      "size": [
+        768,
+        5642
+      ],
+      "pixelSHA256": "4a64d820f178f5b4d3c5a619824e76d698d9bb14195fd8e0bcea43fd21d092ac"
+    },
+    {
+      "stage": "before",
+      "round": 3,
+      "size": [
+        768,
+        5642
+      ],
+      "pixelSHA256": "4a64d820f178f5b4d3c5a619824e76d698d9bb14195fd8e0bcea43fd21d092ac"
+    },
+    {
+      "stage": "after",
+      "round": 1,
+      "size": [
+        768,
+        5642
+      ],
+      "pixelSHA256": "4a64d820f178f5b4d3c5a619824e76d698d9bb14195fd8e0bcea43fd21d092ac"
+    },
+    {
+      "stage": "after",
+      "round": 2,
+      "size": [
+        768,
+        5642
+      ],
+      "pixelSHA256": "212cfbb7d62abe24cb0bcf3765f52698f2baddfe4ebd3d7bd44b57747ed3d432"
+    },
+    {
+      "stage": "after",
+      "round": 3,
+      "size": [
+        768,
+        5642
+      ],
+      "pixelSHA256": "212cfbb7d62abe24cb0bcf3765f52698f2baddfe4ebd3d7bd44b57747ed3d432"
+    }
+  ],
+  "pairedPixelsEqual": [
+    false,
+    false,
+    false
+  ],
+  "sameObservedPixelVariants": true,
+  "observedVariantsPerVersion": {
+    "before": 2,
+    "after": 2
+  },
+  "interpretation": "Both versions produced the same two decoded pixel variants. This supports capture/rasterization variability rather than a version-specific appearance change; individual capture pairs are not all pixel-identical."
+}
