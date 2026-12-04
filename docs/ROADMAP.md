@@ -3,8 +3,8 @@
 | Phase | Iteration | Deliverable | Status |
 | --- | --- | --- | --- |
 | 00 · Requirements, Planning & Privacy | 1 | Requirements, stories, content, privacy, backlog, tests planned and evidence registers | Owner-reviewed and merged through PR #1. Teacher feedback pending. |
-| 01 · Architecture, UI/UX Design & UML | 1 | Sitemap, desktop and mobile wireframes, editable UML, architecture and design trade-offs | Ready for owner and teacher review |
-| 02 · Frontend Implementation | 1 | Original static prototype, essential sections and localization foundation, plus initial prompt and first usable output | Planned |
+| 01 · Architecture, UI/UX Design & UML | 1 | Sitemap, desktop and mobile wireframes, editable UML, architecture and design trade-offs | Owner-reviewed and merged through PR #2. Teacher feedback pending. |
+| 02 · Frontend Implementation | 1 | Original static prototype, essential sections and localization foundation, plus initial Codex prompt and first usable output | Local prototype and evidence ready for owner and teacher review |
 | 03 · Localization & UI Polish | 2 | Reviewed translations, metadata, layout and accessibility polish | Planned |
 | 04 · Testing, Security & Agentic Review | 2 | Test and defect evidence, peer usability session, security checks, verified review decisions | Planned |
 | 05 · Deployment & Production Verification | 2 | HTTPS InfinityFree deployment, hosted tests, tagged or archived release and launch evidence | Planned |
@@ -13,3 +13,5 @@
 See the [iteration schedule](planning/ITERATION_PLAN.md), [teacher checkpoints](planning/TEACHER_CHECKPOINTS.md) and [assignment evidence map](phase-00/ASSIGNMENT_COMPLIANCE.md).
 
 [Phase 01 review packet](phase-01/DESIGN_REVIEW_PACKET.md) · [Phase 01 summary](phase-01/PHASE_01_SUMMARY.md).
+
+[Phase 02 prototype packet](phase-02/PROTOTYPE_REVIEW_PACKET.md) · [Phase 02 summary](phase-02/PHASE_02_SUMMARY.md).

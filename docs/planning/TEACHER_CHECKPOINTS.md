@@ -12,4 +12,6 @@ The PDF specifies five checkpoints (p. 49). The dates in the [iteration plan](IT
 
 On November 28, 2026 the owner authorized Phase 01 design while CP-01 and CP-02 were pending. The owner authorization is recorded separately from teacher feedback. [CP-01 and CP-02 review packet](../phase-01/DESIGN_REVIEW_PACKET.md)
 
+The owner also authorized Phase 02 development on November 28, 2026. The [CP-03 prototype review packet](../phase-02/PROTOTYPE_REVIEW_PACKET.md) is ready. CP-01, CP-02 and CP-03 remain `PENDING`.
+
 Record each requested change in the [change log](CHANGE_LOG.md). Keep raw evidence and identifying details in ignored private storage, such as `.private/teacher-evidence/`.

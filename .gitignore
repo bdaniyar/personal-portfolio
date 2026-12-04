@@ -30,3 +30,6 @@ tmp/
 /private/
 /docs/ai-evidence/private/
 /docs/planning/private/
+
+# Local review build
+/dist-review/

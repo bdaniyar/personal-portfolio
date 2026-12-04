@@ -17,7 +17,7 @@ Node.js is a build tool. The host only needs a static file server. Vite preview 
 
 ## Dependency decisions
 
-Everything listed here is proposed. Phase 01 contains documentation and design assets only. The [asset and dependency inventory](../content/ASSET_INVENTORY.md) records upstream licenses. Review actual versions and licenses after generation.
+The table records the Phase 01 design decisions. The prototype, actual dependency versions and review commands are recorded in the [Phase 02 overview](../implementation/IMPLEMENTATION_OVERVIEW.md). The [asset and dependency inventory](../content/ASSET_INVENTORY.md) records upstream licenses. Review actual versions and licenses after generation.
 
 | Tool | Decision | Reason |
 | --- | --- | --- |
