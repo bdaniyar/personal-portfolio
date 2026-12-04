@@ -26,3 +26,7 @@ The site has one route, `/`. The IDs below are anchors on that page and stay the
 - Follow approved project and professional destinations with standard links. Treat these as departures from the site, as shown in the editable [sitemap](../diagrams/sitemap.mmd).
 
 See the [desktop](wireframes/desktop.svg) and [mobile wireframes](wireframes/mobile.svg) for the complete page and interaction annotations. The [accessibility design](ACCESSIBILITY_DESIGN.md) describes disclosure focus behavior.
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.

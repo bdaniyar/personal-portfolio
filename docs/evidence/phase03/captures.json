@@ -1,0 +1,127 @@
+{
+  "date": "2026-12-04",
+  "browser": "158.0.8127.89",
+  "url": "http://127.0.0.1:4173/",
+  "captures": [
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "locale": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 1440,
+      "pageHeight": 7829
+    },
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "locale": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 1440,
+      "pageHeight": 7829
+    },
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "locale": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 1440,
+      "pageHeight": 8102
+    },
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "locale": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 1440,
+      "pageHeight": 8102
+    },
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "locale": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 1440,
+      "pageHeight": 8080
+    },
+    {
+      "label": "desktop",
+      "width": 1440,
+      "height": 1000,
+      "locale": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 1440,
+      "pageHeight": 8080
+    },
+    {
+      "label": "mobile",
+      "width": 375,
+      "height": 812,
+      "locale": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 375,
+      "pageHeight": 10992
+    },
+    {
+      "label": "mobile",
+      "width": 375,
+      "height": 812,
+      "locale": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 375,
+      "pageHeight": 10992
+    },
+    {
+      "label": "mobile",
+      "width": 375,
+      "height": 812,
+      "locale": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 375,
+      "pageHeight": 11782
+    },
+    {
+      "label": "mobile",
+      "width": 375,
+      "height": 812,
+      "locale": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 375,
+      "pageHeight": 11782
+    },
+    {
+      "label": "mobile",
+      "width": 375,
+      "height": 812,
+      "locale": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 375,
+      "pageHeight": 11915
+    },
+    {
+      "label": "mobile",
+      "width": 375,
+      "height": 812,
+      "locale": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 375,
+      "pageHeight": 11915
+    }
+  ]
+}

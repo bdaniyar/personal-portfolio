@@ -15,3 +15,7 @@ WCAG 2.2 AA is the design target. Phase 01 checks color tokens and visually insp
 | Motion | Follow `prefers-reduced-motion: reduce`. Turn off non-essential transitions and use immediate section movement. Keep state feedback visible. | NFR-11 · TC-14 |
 
 The [design system](DESIGN_SYSTEM.md) records initial contrast results. Phase 04 adds axe scans for representative browser states, manual keyboard and focus checks, a VoiceOver or equivalent smoke check, text zoom and a peer task session. Phase 05 repeats the essential checks on the hosted release. Product tests remain `NOT_RUN`.
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.

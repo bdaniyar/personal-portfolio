@@ -29,3 +29,7 @@ This is a working inventory. `OWNER_INPUT_REQUIRED` means the owner must supply 
 On November 28, 2026, public GitHub responses confirmed the GitHub profile and the Hotel Booking API and Pythoria repositories. The README files support the narrow summaries above. They do not establish production readiness, test results, personal contribution or consent for portfolio use. The restricted project was kept out of verification and public links. Verify all approved destinations again before launch.
 
 Use the [owner checklist](OWNER_INPUT_REQUIRED.md) to request information and the [asset inventory](ASSET_INVENTORY.md) to document visual materials and their licenses.
+
+## December 4 owner update
+
+The historical rows above record Phase 00 inputs. Confirmed facts and permitted projects are now captured in the [current source register](PHASE_03_SOURCE_REGISTER.md) and [consolidated three-language preview](OWNER_REVIEW_DRAFT.md). The owner supplied the exact name, major, previous school, hobbies, participation certificates, learning states, contributions, status, GitHub and project publication direction. New drafts contain real content. Final translation review is still pending. No private project URLs or certificates are published.

@@ -37,3 +37,7 @@ src/
 | Preference helper | Read and write allowlisted settings and handle blocked storage. | LocalStorage and system theme preference. |
 
 The published content files contain stable IDs, optional relationships and approved non-language values. On render, each section resolves translation keys through i18next and passes text and typed values to its components. Keep document metadata and locale controls bound to the same active locale. Missing optional links or dates remove only those fields. Empty required sections fail the release-content check. See the [content model](CONTENT_MODEL.md), [sequence diagram](../diagrams/sequence.mmd) and [structural UML](../diagrams/components.puml).
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.

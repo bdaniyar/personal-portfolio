@@ -14,3 +14,7 @@ Three UTF-8 resource files share one key structure. Supported locales are Englis
 | Search and sharing | The initial static HTML has English metadata. Browsers with JavaScript update index-page metadata for the chosen language. The design has no locale-specific URLs, prerendered variants or separate social previews. Crawlers that only read initial HTML see the English metadata. |
 
 Run a key and content coverage check for all three languages. Have the owner or fluent reviewers read the text in context, including error and privacy copy. Test same-section switching via TC-07, TC-08 and TC-09, reload and revisit via TC-10, fallback via TC-15, hosted glyphs via TC-21 and full parity via TC-22. Check long Russian and Kazakh labels at 320 CSS pixels and with zoom. [i18next fallback options](https://www.i18next.com/principles/fallback)
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.

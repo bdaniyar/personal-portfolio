@@ -31,3 +31,7 @@ The table records the Phase 01 design decisions. The prototype, actual dependenc
 | Playwright and axe-core | Planned development tools | Verify built-site flows and scan accessibility states. Keep manual keyboard, device and translation checks. |
 
 The [component specification](COMPONENT_SPECIFICATION.md) defines the render flow. [ADR-001](decisions/ADR-001-static-frontend.md) and [ADR-002](decisions/ADR-002-navigation.md) document the trade-offs. The [security specification](SECURITY_AND_STORAGE.md) describes release checks and host risks.
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.

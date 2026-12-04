@@ -13,7 +13,7 @@ These field contracts describe future TypeScript data. Keep only public, verifie
 | Technology | `id`, `name` | Translate only if the owner has approved a meaningful localized form. Product names normally remain unchanged. |
 | Skill | `id`, `category`, `nameKey` | `technologyId`, `summaryKey`, `projectIds[]`. Categories are languages, backend, databases, caching and jobs, DevOps and tools, testing and AI integration. Hide categories without approved entries. |
 | Education | `id`, `kind`, `institutionKey` | `majorKey` required for KBTU, `startDate`, `endDate`, `summaryKey`. The published list requires a KBTU entry and the previous high school, using verified names. |
-| Learning entry | `id`, `titleKey`, `descriptionKey`, `practicalKnowledgeKeys[]` | `projectId`. Include completed learning only. |
+| Learning entry | `id`, `titleKey`, `descriptionKey`, `practicalKnowledgeKeys[]` | `projectId`, `status` (completed, current or learning-area). The December 4 update permits verified previously studied topics and explicitly current courses. |
 | Achievement | `id`, `titleKey`, `descriptionKey` | `date`, `awardTextKey`, `publicLinkId`. Only approved text for certificates. Keep scans private. |
 | Activity | `id`, `kind`, `titleKey`, `descriptionKey` | `roleKey`, `resultKey`, `date`, `publicLinkId`. Verify event details and contributor permission where applicable. |
 | Interest | `id`, `kind` (personal or professional), `titleKey` | `descriptionKey`. Keep at least one approved hobby for release. |
@@ -27,3 +27,7 @@ These field contracts describe future TypeScript data. Keep only public, verifie
 - Verify unique IDs, existing cross-references, allowed external URLs and complete non-empty locale keys. Validate required coverage for Home, About, Education, completed Learning, Skills, Projects, Achievements and Activities, Hobbies and Plans, Contact and Privacy. Validate required navigation and metadata separately. See the [content inventory](../content/CONTENT_INVENTORY.md) for pending records.
 - Render an optional field only when its data and referenced record are available. Hide an empty image slot or replace a failed project image with a text-first card. A missing optional link or date removes that control or date. Required fields and sections block the production build or release check until resolved.
 - Development fixtures may use obvious generic placeholders with no invented identity, facts or live destinations. Keep them isolated from production inputs. The release check rejects empty and placeholder values. The [locale design](LOCALIZATION_ARCHITECTURE.md) controls missing translation recovery.
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.

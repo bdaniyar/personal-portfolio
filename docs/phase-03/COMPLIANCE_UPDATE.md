@@ -18,3 +18,36 @@ The current HTML stays English initially and updates in the browser. Node is nee
 ## Phase 03 completion boundary
 
 The local content preview can include owner-authorized draft copy. The production gate still requires explicit final translation review. The source code contains the complete portfolio while the deployable root src/ stays empty until the production gate passes. Final PDFs, slides, hosted evidence, reflection, v1.0 and form submission remain scheduled for later phases.
+
+## Official path checklist
+
+| Required path or format | Phase 03 state |
+| --- | --- |
+| README.md, AGENTS.md, LICENSES.md | Present and updated for the official layout and actual tools/assets |
+| submission.json | Exact 11 keys and types; confirmed owner metadata; real repo URL; site URL and public Codex reference truthfully pending |
+| frontend/ | Editable application, package lock, local public assets, config and browser tests |
+| src/ | Tracked directory reserved for validated deployable files. No index while final locale review is pending; review files never promoted |
+| docs/01_requirements.md … docs/08_checkpoints.md | All eight exact working filenames present. Unfinished tests, review, hosting, reflection and checkpoints say pending |
+| docs/requirements.csv | Exact six-column header; 14 FR, 12 NFR, 14 US, 19 AC; all parents valid; two iterations |
+| docs/tests.csv | Exact ten-column header; only an actual PASS record for local TC-10 / T-13. No NOT_RUN rows or fabricated final coverage |
+| docs/diagrams/ | Editable sitemap/UML and desktop/mobile SVGs; historical sources retained |
+| docs/evidence/ | Redacted initial prompt, original tagged source snapshot, initial captures and fresh Phase 03 captures with checksums |
+| ai/exchange-01.md … exchange-06.md | Exact metadata/sections. Real planning and implementation recovered; four later activity templates explicitly pending. Extra design and Phase 03 exchanges use exchange-07/08 |
+| submission/02_Source.txt, submission/04_Demo.txt | Actual repository reference and exact demo field names. Deployment and Codex URL limits disclosed |
+| submission/01_Report.pdf, 03_AI_Evidence.pdf, 05_presentation.pptx | Intentionally pending until Phases 04–06 evidence exists; no dummy binaries |
+| v0.1.0-initial-ai-generated | Preserved, including its original commit and history |
+| v1.0, deployment, final form | Reserved, not performed in this phase |
+
+```text
+frontend/          editable React/TypeScript application and tests
+src/               validated static upload only; production entry pending
+scripts/           root build promotion and official-source validation
+docs/01…08_*.md    official working reports
+docs/*.csv         official machine-readable requirements and executed tests
+docs/diagrams/     diagram sources, renders and wireframes
+docs/evidence/     reviewed public-safe evidence
+ai/                genuine recovered exchanges and pending future templates
+submission/        required text drafts; final binary hand-in remains pending
+```
+
+[Actual checks, screenshots and limits](VERIFICATION_RESULTS.md) · [Consolidated content](../content/OWNER_REVIEW_DRAFT.md).

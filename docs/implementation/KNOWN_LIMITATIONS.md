@@ -1,8 +1,9 @@
 # Known limitations
 
-- The review build uses clearly identified neutral content. The owner still needs to approve profile facts, project contributions, education, achievements, contact links and translations. Contact stays informational until an approved destination is provided.
-- The display name field is represented by a professional direction in review mode. Hotel Booking API and Pythoria appear as public-source candidates. Two other project slots use generic names while permission is pending.
-- The live document updates title, description and `lang` in three languages. Initial HTML metadata is English, and crawlers that only read initial HTML see English. There are no separate locale or social URLs.
-- Phase 02 smoke checks use desktop Chrome with desktop and emulated narrow viewports. Peer usability, real mobile devices, broader browser coverage, full accessibility, security and performance reviews and hosted HTTPS verification remain open.
-- Teacher confirmation of the Codex platform indication and how to record form-test applicability remains pending. The assignment’s CP-01, CP-02 and CP-03 are also pending.
-- The current production gate rejects missing public content and translation approval. The local review build is the artifact for this phase. [Verification results](../phase-02/VERIFICATION_RESULTS.md) · [Owner input](../phase-02/OWNER_INPUT_CHECKLIST.md)
+- Owner-authorized facts and contributions are now populated in EN/RU/KK. The consolidated translations await the owner’s one final content review. Automated consistency checking is not a human or native-speaker review.
+- Review output contains an explicit review notice and stays under frontend/dist-review/. The production gate rejects missing final locale approval. Root src/ has no deployable index until that gate passes.
+- The browser updates title, description and HTML lang. Initial HTML metadata is English, so crawlers that do not run JavaScript see English. There are no separate locale URLs or social metadata variants.
+- Actual Phase 03 checks use Chrome on macOS with desktop and emulated mobile viewports. Peer testing, real mobile devices, broader browsers, a full accessibility and security review, performance and hosted HTTPS checks remain open.
+- OqyAI is a hackathon prototype; its free demo host can take time to start. StudyHub remains a private project in active development without a public source link.
+- Teacher confirmation of the Codex platform reference, private raw AI evidence handoff and form-test applicability remains pending. All five supervision checkpoints remain pending.
+- Final PDFs, slides, deployment and v1.0 belong to later phases. [Current results](../phase-03/VERIFICATION_RESULTS.md) and [remaining review](../content/OWNER_INPUT_REQUIRED.md).

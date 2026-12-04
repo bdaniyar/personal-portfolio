@@ -32,3 +32,7 @@ This matrix preserves the Phase 00 links between requirements, stories, acceptan
 | NFR-12 | US-03 | AC-06 | Original illustrations, approved content and asset register | Record sources and retain license notices. Phase 04 inspects generated implementation. | [Asset inventory](../content/ASSET_INVENTORY.md), [Content contracts](CONTENT_MODEL.md) | [ADR-003](decisions/ADR-003-content-localization.md), [ADR-005](decisions/ADR-005-visual-design.md) | TC-06, TC-19, TC-23 |
 
 See the [baseline requirements](../requirements/REQUIREMENTS.md) and [product verification matrix](../requirements/TRACEABILITY_MATRIX.md).
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.

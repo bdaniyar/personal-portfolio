@@ -4,8 +4,8 @@
 | --- | --- | --- | --- |
 | 00 · Requirements, Planning & Privacy | 1 | Requirements, stories, content, privacy, backlog, tests planned and evidence registers | Owner-reviewed and merged through PR #1. Teacher feedback pending. |
 | 01 · Architecture, UI/UX Design & UML | 1 | Sitemap, desktop and mobile wireframes, editable UML, architecture and design trade-offs | Owner-reviewed and merged through PR #2. Teacher feedback pending. |
-| 02 · Frontend Implementation | 1 | Original static prototype, essential sections and localization foundation, plus initial Codex prompt and first usable output | Local prototype and evidence ready for owner and teacher review |
-| 03 · Localization & UI Polish | 2 | Reviewed translations, metadata, layout and accessibility polish | Planned |
+| 02 · Frontend Implementation | 1 | Original static prototype, essential sections and localization foundation, plus initial Codex prompt and first usable output | Merged through PR #3 at its reviewed head. Initial generation and history preserved; teacher feedback pending. |
+| 03 · Content, Localization & UI Polish | 2 | Real owner content, official template migration and checker compatibility | Ready for consolidated owner review. Final translation sign-off pending. |
 | 04 · Testing, Security & Agentic Review | 2 | Test and defect evidence, peer usability session, security checks, verified review decisions | Planned |
 | 05 · Deployment & Production Verification | 2 | HTTPS InfinityFree deployment, hosted tests, tagged or archived release and launch evidence | Planned |
 | 06 · Final Documentation & Submission | 2 | Report, source, AI evidence, demo instructions, slides and 400–600 word reflection | Planned |
