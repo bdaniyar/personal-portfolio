@@ -51,7 +51,14 @@ for (const width of [375, 1440]) {
         await page.keyboard.press('Escape')
         await expect(trigger).toBeFocused()
         await expect(panel).toBeHidden()
-        observations.push({ locale, theme, width, internalTabPreserved: true, forwardExitVisible: true, reverseExitClosed: true, escapeFocusPreserved: true })
+        // Switching from keyboard to pointer must not dismiss before WebKit dispatches click.
+        await page.keyboard.press('Space')
+        await panel.locator('a[href="#learning"]').click()
+        await expect(page).toHaveURL(/#learning$/)
+        await expect(page.locator('#learning-heading')).toBeFocused()
+        await expect(panel).toBeHidden()
+        observations.push({ locale, theme, width, internalTabPreserved: true, forwardExitVisible: true, reverseExitClosed: true, escapeFocusPreserved: true, keyboardToPointerNavigation: true })
+        await page.goto('/')
       }
     }
     await testInfo.attach('disclosure-focus-exits', { body: JSON.stringify(observations), contentType: 'application/json' })
