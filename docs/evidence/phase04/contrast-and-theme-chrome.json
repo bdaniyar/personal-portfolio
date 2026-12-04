@@ -1,0 +1,42 @@
+[
+  {
+    "theme": "light",
+    "colors": {
+      "page": "#fafafa",
+      "surface": "#f4f4f5",
+      "elevated": "#fff",
+      "text": "#18181b",
+      "text-secondary": "#52525b",
+      "text-muted": "#62626c",
+      "accent": "#285dc4",
+      "accent-hover": "#204da5",
+      "accent-active": "#193e88",
+      "on-accent": "#fff",
+      "control-border": "#71717a",
+      "focus": "#285dc4"
+    },
+    "textMinimum": 5.485411138153177,
+    "buttonMinimum": 6.081548338518104,
+    "focusMinimum": 5.532878925973639
+  },
+  {
+    "theme": "dark",
+    "colors": {
+      "page": "#101113",
+      "surface": "#191a1e",
+      "elevated": "#202126",
+      "text": "#f4f4f5",
+      "text-secondary": "#b7b7c0",
+      "text-muted": "#a1a1aa",
+      "accent": "#8cb5ff",
+      "accent-hover": "#b1cdff",
+      "accent-active": "#75a5ff",
+      "on-accent": "#101113",
+      "control-border": "#85858f",
+      "focus": "#8cb5ff"
+    },
+    "textMinimum": 6.2694383313133555,
+    "buttonMinimum": 7.720691582987249,
+    "focusMinimum": 7.780458906693042
+  }
+]

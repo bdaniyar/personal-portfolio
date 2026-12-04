@@ -9,6 +9,7 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 ## Links
 
 - [Repository](https://github.com/bdaniyar/tsis01-24B031718)
+- [Current Phase 04.1 testing results and release blockers](docs/phase-04/VERIFICATION_RESULTS.md)
 - [Current Phase 03.1 review and actual checks](docs/phase-03-1/VERIFICATION_RESULTS.md)
 - [Historical Phase 03 checks](docs/phase-03/VERIFICATION_RESULTS.md)
 - [Full content for one owner review](docs/content/OWNER_REVIEW_DRAFT.md)
@@ -16,11 +17,11 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 
 ## Scope
 
-A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Final translation review, comprehensive testing, peer review, hosting and submission remain pending.
+A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Phase 04.1 local testing is recorded; two interface findings await Phase 04.2. Final translation approval, independent peer review, missing browser/device checks, production build, hosting and submission remain pending.
 
 ## How to run
 
-Use Node 22.12+ and npm.
+Use Node 22.19+ and npm (Lighthouse’s minimum; actual tested Node 22.22.0).
 
 ```sh
 npm --prefix frontend ci
@@ -34,13 +35,16 @@ Open http://127.0.0.1:5173/. This is the consolidated content review.
 | npm run typecheck | Check TypeScript and test sources. |
 | npm run build:review | Build local review files under frontend/dist-review/. |
 | npm run preview:review | Serve the review at http://127.0.0.1:4173/. |
-| PLAYWRIGHT_CHANNEL=chrome npm run test:smoke | Run retained Phase 02 flows, adapted to real language buttons and content. |
-| PLAYWRIGHT_CHANNEL=chrome npm run test:teacher | Run the new official marker and 375px compatibility suite. |
-| cd frontend && PLAYWRIGHT_CHANNEL=chrome npx playwright test | Run all 17 retained and refinement scenarios. |
+| npm run test:smoke -- --project=chrome | Run retained smoke flows in installed Chrome. |
+| npm run test:teacher -- --project=chrome | Run official marker and 375px compatibility checks in Chrome. |
+| npm run test:quality -- --project=chrome --project=webkit | Run all 34 current scenarios per selected engine. Known failures remain recorded. |
+| npm run test:quality | Attempt all three configured engines; Firefox could not launch in the recorded environment. |
+| node scripts/measure-performance.mjs | Run three cold mobile Lighthouse measurements against an already-running review server on 4173. |
+| python3 scripts/audit-source.py | Run the bounded public source/history/archive privacy scan. |
 | npm run check:submission | Validate schemas, IDs, evidence paths and phase status. |
 | npm run build | Validate owner-approved content and final locale review, then promote static files to root src/. Incomplete approval blocks output. |
 
-Playwright can use installed Chrome as above, or its Chromium installed through `cd frontend && npx playwright install chromium`.
+The configured Chrome project uses installed Chrome. Install the other engines with `cd frontend && npx playwright install firefox webkit`. The test runner starts its own static server and needs port 4173 free; stop a manually running preview first. Mobile widths use desktop emulation. [Actual commands and environment limits](docs/phase-04/VERIFICATION_RESULTS.md) distinguish recorded failures from missing environments.
 
 ## Repository map
 

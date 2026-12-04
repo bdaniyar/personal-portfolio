@@ -1,0 +1,46 @@
+{
+  "date": "2026-12-04",
+  "scope": "Static review; six widths, every locale, theme changes; deliberate failure fixtures excluded",
+  "results": [
+    {
+      "browser": "chrome",
+      "widths": [
+        320,
+        375,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "locales": [
+        "en",
+        "ru",
+        "kk"
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    },
+    {
+      "browser": "webkit",
+      "widths": [
+        320,
+        375,
+        390,
+        768,
+        1024,
+        1440
+      ],
+      "locales": [
+        "en",
+        "ru",
+        "kk"
+      ],
+      "consoleErrors": [],
+      "pageErrors": [],
+      "failedRequests": [],
+      "badResponses": []
+    }
+  ]
+}

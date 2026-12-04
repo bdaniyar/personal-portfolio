@@ -6,7 +6,7 @@
 | 01 · Architecture, UI/UX Design & UML | 1 | Sitemap, desktop and mobile wireframes, editable UML, architecture and design trade-offs | Owner-reviewed and merged through PR #2. Teacher feedback pending. |
 | 02 · Frontend Implementation | 1 | Original static prototype, essential sections and localization foundation, plus initial Codex prompt and first usable output | Merged through PR #3 at its reviewed head. Initial generation and history preserved; teacher feedback pending. |
 | 03 · Content, Localization & UI Polish | 2 | Real owner content, official template migration and checker compatibility | Phase 03.1 owner UI feedback implemented. Local regression and visual review recorded; final complete translation sign-off pending. |
-| 04 · Testing, Security & Agentic Review | 2 | Test and defect evidence, peer usability session, security checks, verified review decisions | Planned |
+| 04 · Testing, Security & Agentic Review | 2 | Test and defect evidence, peer usability session, security checks, verified review decisions | Phase 04.1 local testing/evidence collected. Two application findings await 04.2; independent peer, final locale approval, unavailable browsers/devices and genuine remaining AI activities are pending. [Actual results](phase-04/VERIFICATION_RESULTS.md). |
 | 05 · Deployment & Production Verification | 2 | HTTPS InfinityFree deployment, hosted tests, tagged or archived release and launch evidence | Planned |
 | 06 · Final Documentation & Submission | 2 | Report, source, AI evidence, demo instructions, slides and 400–600 word reflection | Planned |
 

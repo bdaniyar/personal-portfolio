@@ -13,3 +13,7 @@ All four professional contacts and the OqyAI source change are explicitly author
 | https://github.com/bdaniyar/oqyai | Personal public OqyAI source | Anonymous HTTPS returned 200; GitHub repository metadata confirms public visibility. Chrome navigation timed out in this environment. |
 
 [Actual browser navigation outcomes](../evidence/phase03-1/external-links.json). The old Render demo is no longer displayed. Recheck external destinations in the final hosted phase; third-party access restrictions are not hidden or treated as successful browser checks.
+
+## Phase 04.1 current retry
+
+December 4: Chrome navigation and anonymous HTTPS now return 200 for the GitHub profile and all three public project repositories, with expected page identities. Telegram returns 200. LinkedIn again returns 999, so actual profile navigation remains unverified. These are the current results; older timeout observations above remain historical. No email or Telegram message was sent. [Current browser evidence](../evidence/phase04/external-browser.json), [HTTPS evidence](../evidence/phase04/external-https.json) and [limits](../phase-04/VERIFICATION_RESULTS.md).
