@@ -1,10 +1,10 @@
 # Requirements traceability matrix
 
-Component names follow the planned Phase 01 [design traceability matrix](../design/DESIGN_TRACEABILITY.md). Every acceptance criterion from the [user stories](USER_STORIES.md) has planned verification from the [test plan](../testing/TEST_PLAN.md). Every [baseline requirement](REQUIREMENTS.md) is traced. Evidence locations are future folders under the ignored `.private/test-evidence/` root. All rows are `NOT_RUN`.
+Component names follow the planned Phase 01 [design traceability matrix](../design/DESIGN_TRACEABILITY.md). Every acceptance criterion from the [user stories](USER_STORIES.md) has planned verification from the [test plan](../testing/TEST_PLAN.md). Every [baseline requirement](REQUIREMENTS.md) is traced. Most evidence locations are planned private folders. AC-13 has an actual Phase 03 local PASS record; the remaining complete acceptance criteria are NOT_RUN. Final production acceptance is pending.
 
 | Requirement IDs | Story | Criterion | Planned implementation area | Planned test IDs | Verification method | Status | Planned evidence location |
 | --- | --- | --- | --- | --- | --- | --- | --- |
-| FR-01 | US-01 | AC-01 | Hero and LanguageSelect | TC-02 | Desktop smoke and content inspection | NOT_RUN | `phase-04/TC-02/` |
+| FR-01 | US-01 | AC-01 | Hero and LanguageControls | TC-02 | Desktop smoke and content inspection | NOT_RUN | `phase-04/TC-02/` |
 | FR-03 | US-01 | AC-02 | Education and Timeline | TC-03 | Approved fact comparison in three locales | NOT_RUN | `phase-04/TC-03/` |
 | FR-04 | US-02 | AC-03 | Learning | TC-04 | Owner content comparison | NOT_RUN | `phase-04/TC-04/` |
 | FR-07 | US-02 | AC-04 | Achievements | TC-04 | Content and supporting evidence review | NOT_RUN | `phase-04/TC-04/` |

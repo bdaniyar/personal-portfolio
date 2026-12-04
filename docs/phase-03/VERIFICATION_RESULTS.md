@@ -35,6 +35,7 @@ macOS 27.2.1; Node 22.22.0; npm 10.9.4; Playwright 1.65.1; installed Google Chro
 
 | Finding | Correction | Actual retest |
 | --- | --- | --- |
+| Initial type check found stale pending-approval references and untyped image alternative access in the new test | Updated the removed approval references and used attribute access in the image probe | TypeScript and both builds passed their type-check stage |
 | Contact contained only a short heading and link, below the new meaningful-content probe | Added a natural contact sentence in all three locales | Both marker scenarios passed |
 | Duplicate content ID github used for a technology and a contact link | Renamed the contact record to contact-github | Review validator and build passed |
 | Optional empty extracurricular category displayed an awaiting-information message in review | Omitted empty groups and added a browser assertion for populated categories | Final 10-scenario run passed; screenshots recaptured |
