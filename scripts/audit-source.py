@@ -56,4 +56,4 @@ result={
 }
 output=root/'docs/evidence/phase04/source-audit.json';output.parent.mkdir(parents=True,exist_ok=True);output.write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps({key:result[key] for key in ['workingFiles','reachableGitBlobs','textItemsScanned','findings','imageMetadataChunks','requirementsUnchanged']},indent=2))
-if findings or not result['requirementsUnchanged']:raise SystemExit(1)
+if findings or metadata or not result['requirementsUnchanged']:raise SystemExit(1)

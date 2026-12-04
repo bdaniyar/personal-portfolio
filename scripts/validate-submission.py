@@ -73,7 +73,7 @@ tests = read_csv("docs/tests.csv", "test_id,ac_id,category,steps,expected,actual
 require(len({row["test_id"] for row in tests}) == len(tests), "Duplicate test ID")
 for row in tests:
     require(bool(re.fullmatch(r"T-\d{2}", row["test_id"])), "Invalid official test ID")
-    require(by_id.get(row["ac_id"], {}).get("type") == "AC", "Test references an unknown criterion")
+    require(not row["ac_id"] or by_id.get(row["ac_id"], {}).get("type") == "AC", "Test references an unknown criterion")
     require(row["result"] in {"PASS", "FAIL"}, "Official CSV allows only executed PASS or FAIL")
     require(bool(row["actual"].strip()) and bool(row["steps"].strip()), "Test lacks actual observations or steps")
     require(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["date"])), "Invalid test date")

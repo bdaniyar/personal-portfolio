@@ -20,7 +20,7 @@ const learning = {
   kk: ['Алгоритмдер және деректер құрылымдары', 'Дерекқор жүйелері', 'Объектіге бағытталған бағдарламалау', 'Компьютерлік желілер', 'Бағдарламалық инженерия', 'Машиналық оқуға кіріспе'],
 }
 
-for (const width of [1440, 375]) {
+for (const width of [1440, 320, 375, 390]) {
   test(`TC-01 navigation, direct fragments and keyboard focus at ${width}px in all locales`, async ({ page }) => {
     await page.setViewportSize({ width, height: 900 })
     await page.goto('/')
