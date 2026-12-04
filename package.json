@@ -9,6 +9,7 @@
     "build": "node scripts/build-release.mjs",
     "test:smoke": "npm --prefix frontend run test:smoke",
     "test:teacher": "npm --prefix frontend run test:teacher",
-    "check:submission": "python3 scripts/validate-submission.py"
+    "check:submission": "python3 scripts/validate-submission.py",
+    "test:quality": "npm --prefix frontend run test:quality"
   }
 }

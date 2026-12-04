@@ -22,3 +22,13 @@
 No photographs or certificate scans are used. The package lockfile records transitive build dependencies. The installed package distributions include their own notices.
 
 The actual installed LICENSE files for the six bundled runtime libraries are retained in [THIRD_PARTY_NOTICES.txt](frontend/public/THIRD_PARTY_NOTICES.txt), copied into both static builds.
+
+## Phase 04 QA tools
+
+| Item | Source | Owner | License |
+| --- | --- | --- | --- |
+| @axe-core/playwright 4.14.1 and axe-core 4.14.0 | https://github.com/dequelabs/axe-core-npm and https://github.com/dequelabs/axe-core | Deque contributors | MPL-2.0, verified in installed distributions. Development-only audit tools. |
+| Lighthouse 13.7.0 | https://github.com/GoogleChrome/lighthouse | Google contributors | Apache-2.0, verified in installed distribution. Development-only measurement tool. |
+| chrome-launcher (Lighthouse dependency) | https://github.com/GoogleChrome/chrome-launcher | Google contributors | Apache-2.0. Used only for fresh isolated measurement profiles. |
+
+These tools do not enter the portfolio runtime bundle. Existing runtime notices remain registered and distributed.
