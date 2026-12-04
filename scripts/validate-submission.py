@@ -86,8 +86,9 @@ for language, catalog in catalogs.items():
 
 for path in list((root / "frontend/src").rglob("*")) + list((root / "frontend/public").rglob("*")):
     if path.is_file():
-        text = path.read_text(encoding="utf-8")
-        require(metadata["student_id"] not in text and metadata["group"] not in text, f"Submission identifier in site source: {path.relative_to(root)}")
+        # Scan every file, including raster bytes; image metadata/visible content also need asset review.
+        content = path.read_bytes()
+        require(metadata["student_id"].encode("utf-8") not in content and metadata["group"].encode("utf-8") not in content, f"Submission identifier in site source: {path.relative_to(root)}")
 
 # Check current documentation links. Archived transcripts preserve historical links.
 documents = [root / "README.md", root / "AGENTS.md"]
@@ -105,4 +106,4 @@ if errors:
     print("\n".join(errors))
     raise SystemExit(1)
 print(f"PASS: official working schemas; {len(requirements)} baseline IDs; {len(tests)} executed acceptance record(s); {len(catalogs['en'])} keys per locale; current documentation links.")
-print("Final release remains pending: Phase 04 independent peer and remaining AI review evidence, supervision, deployment and final hand-in.")
+print("Working-source validation is not final acceptance; consult the current test plan, checkpoints and deployment handoff for remaining release work.")

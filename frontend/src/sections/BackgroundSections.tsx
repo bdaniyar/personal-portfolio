@@ -30,15 +30,19 @@ export function Learning() {
   const { ui, text } = useCopy()
   return <Section id="learning" title={ui('sections.learning.heading')}>
     <div className="learning-groups">
-      {(['learning-area', 'current'] as const).map((status) => <div className="learning-group" key={status}>
-        <h3 className="group-heading">{ui(`learning.group.${status}`)}</h3>
-        <div className="learning-grid">
-          {portfolio.learning.filter((entry) => entry.status === status).map((entry) => <article key={entry.id}>
-            <h4>{text(entry.titleKey)}</h4>
-            <p>{text(entry.descriptionKey)}</p>
-          </article>)}
+      {(['completed', 'learning-area', 'current'] as const).map((status) => {
+        const entries = portfolio.learning.filter((entry) => entry.status === status)
+        if (!entries.length) return null
+        return <div className="learning-group" key={status}>
+          <h3 className="group-heading">{ui(status === 'completed' ? 'learning.status.completed' : `learning.group.${status}`)}</h3>
+          <div className="learning-grid">
+            {entries.map((entry) => <article key={entry.id}>
+              <h4>{text(entry.titleKey)}</h4>
+              <p>{text(entry.descriptionKey)}</p>
+            </article>)}
+          </div>
         </div>
-      </div>)}
+      })}
     </div>
   </Section>
 }

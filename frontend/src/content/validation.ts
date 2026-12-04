@@ -1,5 +1,6 @@
 import type { Catalogs, Language, PortfolioContent } from './model.ts'
 import { languages } from './model.ts'
+import { validContentDate } from './dates.ts'
 import { localImagePath, safeDestination } from '../lib/destinations.ts'
 
 type Catalog = Catalogs['en']
@@ -32,6 +33,9 @@ export function validateContent(data: PortfolioContent, catalogs: Catalogs, rele
   const textKeys = new Set(['meta.title', 'meta.description', 'privacy.site', 'privacy.preferences', 'privacy.hosting', 'privacy.external'])
   for (const record of records) {
     for (const [field, value] of Object.entries(record)) {
+      if (['date', 'startDate', 'endDate'].includes(field) && typeof value === 'string' && !validContentDate(value)) {
+        issues.push(`Invalid calendar date: ${record.id}.${field}.`)
+      }
       if (field.endsWith('Key') && typeof value === 'string') textKeys.add(value)
       if (field.endsWith('Keys') && Array.isArray(value)) {
         for (const key of value) textKeys.add(String(key))

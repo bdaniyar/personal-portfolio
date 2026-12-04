@@ -1,5 +1,5 @@
 import { useEffect, useRef, useState } from 'react'
-import type { RefObject } from 'react'
+import type { FocusEvent, RefObject } from 'react'
 import { languages } from '../content/model'
 import type { Language } from '../content/model'
 import { useCopy } from '../i18n'
@@ -62,6 +62,10 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
     onNavigate(event, id)
   }
 
+  const closeOnFocusLeave = (event: FocusEvent<HTMLElement>) => {
+    if (!(event.relatedTarget instanceof Node) || !event.currentTarget.contains(event.relatedTarget)) setMenu(null)
+  }
+
   const links = (ids: readonly SectionId[]) => ids.map((id) => (
     <li key={id}>
       <a href={`#${id}`} aria-current={current === id ? 'location' : undefined} onClick={(event) => anchor(event, id)}>
@@ -79,7 +83,7 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
         </a>
         <nav className="wide-nav" aria-label={ui('nav.label')}>
           <ul className="primary-links">{links(primary)}</ul>
-          <div className="nav-disclosure">
+          <div className="nav-disclosure" onBlur={closeOnFocusLeave}>
             <button className="control disclosure-button" type="button" ref={wideTrigger} aria-expanded={menu === 'wide'} aria-controls="wide-sections"
               onClick={() => setMenu(menu === 'wide' ? null : 'wide')}>
               <span>{ui('nav.sections')}</span><Icon name="down" size={16} />
@@ -100,7 +104,7 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
             title={ui(theme === 'dark' ? 'controls.theme.toLight' : 'controls.theme.toDark')} onClick={onTheme}>
             <Icon name={theme === 'dark' ? 'sun' : 'moon'} />
           </button>
-          <nav className="compact-nav" aria-label={ui('nav.label')}>
+          <nav className="compact-nav" aria-label={ui('nav.label')} onBlur={closeOnFocusLeave}>
             <button className="control disclosure-button" type="button" ref={compactTrigger} aria-expanded={menu === 'compact'} data-testid="menu" aria-controls="compact-sections" aria-label={ui('nav.menu')}
               onClick={() => setMenu(menu === 'compact' ? null : 'compact')}>
               <Icon name={menu === 'compact' ? 'close' : 'menu'} size={18} /><span className="compact-menu-label">{ui('nav.menu')}</span>

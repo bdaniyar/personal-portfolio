@@ -58,7 +58,7 @@ result={
  'patterns':list(patterns),'findings':findings,'imageMetadataChunks':metadata,
  'requirementsUnchanged':requirements.read_bytes()==baseline,
  'requirementsSHA256':hashlib.sha256(requirements.read_bytes()).hexdigest(),
- 'limitations':['Pattern scan is not proof that no secret exists.','Approved public professional email and links are intentional.','Local review assets were inspected; final production assets require approval and a later build.'],
+ 'limitations':['Pattern scan is not proof that no secret exists.','Approved public professional email and links are intentional.','This scan does not establish asset ownership, visible image content, all metadata formats or hosted behavior; use the approval register and production/hosted checks separately.'],
 }
 output=root/args.output;output.parent.mkdir(parents=True,exist_ok=True);output.write_text(json.dumps(result,indent=2)+'\n')
 print(json.dumps({key:result[key] for key in ['workingFiles','reachableGitBlobs','textItemsScanned','findings','imageMetadataChunks','requirementsUnchanged']},indent=2))
