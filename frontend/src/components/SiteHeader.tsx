@@ -72,7 +72,7 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
     <header className="site-header" ref={headerRef}>
       <div className="shell header-inner flex items-center justify-between">
         <a className="wordmark" href="#home" aria-label={`${wordmark} · ${ui('nav.home')}`} onClick={(event) => anchor(event, 'home')}>
-          <span className="wordmark-icon"><Icon name="brand" size={21} /></span>
+          <span className="wordmark-icon" aria-hidden="true">BD</span>
           <span className="wordmark-name">{wordmark}</span>
         </a>
         <nav className="wide-nav" aria-label={ui('nav.label')}>
@@ -93,8 +93,10 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
                 onClick={() => onLanguage(code)}>{code.toUpperCase()}</button>
             ))}
           </div>
-          <button className="control theme-control" type="button" aria-label={ui('controls.theme.dark')} aria-pressed={theme === 'dark'} onClick={onTheme}>
-            <Icon name={theme === 'dark' ? 'moon' : 'sun'} />
+          <button className="control theme-control" type="button" data-testid="theme"
+            aria-label={ui(theme === 'dark' ? 'controls.theme.toLight' : 'controls.theme.toDark')}
+            title={ui(theme === 'dark' ? 'controls.theme.toLight' : 'controls.theme.toDark')} onClick={onTheme}>
+            <Icon name={theme === 'dark' ? 'sun' : 'moon'} />
           </button>
           <nav className="compact-nav" aria-label={ui('nav.label')}>
             <button className="control disclosure-button" type="button" ref={compactTrigger} aria-expanded={menu === 'compact'} data-testid="menu" aria-controls="compact-sections" aria-label={ui('nav.menu')}

@@ -4,7 +4,6 @@ import type { Language, MediaAsset, ProfessionalLink } from '../content/model'
 import { useCopy } from '../i18n'
 import type { SectionId } from '../lib/navigation'
 import { localImagePath, safeDestination } from '../lib/destinations'
-import { Icon } from './Visuals'
 
 export function Section({ id, title, children, split = false, className = '' }: {
   id: Exclude<SectionId, 'home'>; title: string; children: ReactNode; split?: boolean; className?: string
@@ -30,14 +29,14 @@ export function Tags({ values }: { values: string[] }) {
   )
 }
 
-export function PublicLink({ link, button = false }: { link?: ProfessionalLink; button?: boolean }) {
+export function PublicLink({ link, button = false, context }: { link?: ProfessionalLink; button?: boolean; context?: string }) {
   const { text } = useCopy()
   if (!link || !safeDestination(link)) return null
 
   return (
     <a className={button ? 'button button-secondary' : 'text-link'} href={link.href}
-      aria-label={link.contextKey ? text(link.contextKey) : undefined}>
-      {text(link.labelKey)}<Icon name="external" size={16} />
+      aria-label={context ?? (link.contextKey ? text(link.contextKey) : undefined)}>
+      {text(link.labelKey)}
     </a>
   )
 }

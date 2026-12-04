@@ -9,7 +9,7 @@ import type { AnchorHandler, SectionId } from '../lib/navigation'
 import { readPreference, savePreference, parseTheme, systemTheme, systemThemeQuery } from '../lib/preferences'
 import type { Theme } from '../lib/preferences'
 import { About, Hero, Projects, Skills } from '../sections/ProfessionalSections'
-import { Achievements, Contact, Education, Interests, Learning, Privacy, SiteFooter } from '../sections/BackgroundSections'
+import { Achievements, Contact, Education, Interests, Learning, SiteFooter } from '../sections/BackgroundSections'
 
 type Status = 'errors.preferencesNotSaved' | 'errors.languageUnavailable'
 
@@ -141,15 +141,10 @@ export function App() {
           <Projects />
           <Skills navigate={navigate} />
           <Education locale={language} />
-          <Learning navigate={navigate} />
-          <Achievements locale={language} />
+          <Learning />
+          <Achievements />
           <Interests />
-        </div>
-        <div className="closing">
-          <div className="shell">
-            <Contact navigate={navigate} />
-            <Privacy />
-          </div>
+          <Contact />
         </div>
       </main>
       <SiteFooter navigate={navigate} wordmark={wordmark} />

@@ -36,7 +36,7 @@ for (const width of [375,1440]) {
         expect((await region.innerText()).trim().length).toBeGreaterThan(35)
       }
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
-      await page.getByRole('button', { name: locale === 'en' ? 'Dark theme' : locale === 'ru' ? 'Тёмная тема' : 'Қараңғы тақырып' }).click()
+      await page.getByTestId('theme').click()
       expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(width)
     }
     const invalidImages = await page.locator('img').evaluateAll(images => images.filter(image =>

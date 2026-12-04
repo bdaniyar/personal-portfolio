@@ -29,7 +29,7 @@ export default defineConfig(({ command, mode }) => {
 
   if (isRelease) {
     const publicDir = fileURLToPath(new URL('./public', import.meta.url))
-    const approvedFiles = new Set(['/favicon.svg', ...portfolio.media.map((asset) => asset.src)])
+    const approvedFiles = new Set(['/favicon.svg', '/THIRD_PARTY_NOTICES.txt', ...portfolio.media.map((asset) => asset.src)])
     for (const path of staticAssetPaths(publicDir)) {
       if (!approvedFiles.has(path)) issues.push(`Unregistered public asset: ${path}.`)
     }
