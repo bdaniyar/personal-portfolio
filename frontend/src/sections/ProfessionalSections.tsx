@@ -1,14 +1,13 @@
 import { portfolio } from '@portfolio-data'
 import type { Project } from '../content/model'
 import { skillCategories } from '../content/model'
+import { contentById } from '../content/indexes'
 import { useCopy } from '../i18n'
 import type { AnchorHandler } from '../lib/navigation'
 import { PublicLink, Section, Tags } from '../components/PortfolioUi'
 import { Icon } from '../components/Visuals'
 import type { IconName } from '../components/Visuals'
 
-const technologies = new Map(portfolio.technologies.map((tech) => [tech.id, tech.name]))
-const projects = new Map(portfolio.projects.map((project) => [project.id, project]))
 const projectIcons: Record<string, IconName> = {
   'hotel-booking-api': 'hotel', pythoria: 'code', oqyai: 'book', studyhub: 'community',
 }
@@ -45,9 +44,9 @@ export function About() {
 
 function ProjectCard({ project }: { project: Project }) {
   const { ui, text } = useCopy()
-  const repo = portfolio.links.find((link) => link.id === project.repositoryLinkId)
-  const demo = portfolio.links.find((link) => link.id === project.demoLinkId)
-  const stack = project.technologyIds.flatMap((id) => technologies.get(id) ?? [])
+  const repo = contentById.links.get(project.repositoryLinkId ?? '')
+  const demo = contentById.links.get(project.demoLinkId ?? '')
+  const stack = project.technologyIds.flatMap((id) => contentById.technologies.get(id)?.name ?? [])
   return (
     <article className="project-card" id={`project-${project.id}`} aria-labelledby={`title-${project.id}`}>
       <div className="project-heading">
@@ -86,10 +85,10 @@ export function Skills({ navigate }: { navigate: AnchorHandler }) {
       {skillCategories.map((category) => {
         const skills = portfolio.skills.filter((skill) => skill.category === category)
         const evidence = [...new Set(skills.flatMap((skill) => skill.projectIds ?? []))][0]
-        const project = evidence && projects.get(evidence)
+        const project = evidence && contentById.projects.get(evidence)
         return <article className="skill-group" key={category}>
           <h3>{ui(`skills.${category}`)}</h3>
-          <Tags values={skills.flatMap((skill) => skill.nameKey ? text(skill.nameKey) : technologies.get(skill.technologyId ?? '') ?? [])} />
+          <Tags values={skills.flatMap((skill) => skill.nameKey ? text(skill.nameKey) : contentById.technologies.get(skill.technologyId ?? '')?.name ?? [])} />
           {project && <a className="text-link skill-evidence" href={`#project-${project.id}`} onClick={(event) => navigate(event, `project-${project.id}`)}>
             {t('actions.projectEvidence', { project: text(project.titleKey) })}
           </a>}

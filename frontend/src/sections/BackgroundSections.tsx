@@ -1,5 +1,6 @@
 import { portfolio } from '@portfolio-data'
 import type { Language } from '../content/model'
+import { contentById } from '../content/indexes'
 import { useCopy } from '../i18n'
 import type { AnchorHandler } from '../lib/navigation'
 import { Section, VerifiedDate } from '../components/PortfolioUi'
@@ -47,7 +48,7 @@ export function Achievements() {
   return <Section id="achievements" title={ui('sections.achievements.heading')}>
     <div className="activity-grid">
       {portfolio.activities.map((activity) => {
-        const achievement = portfolio.achievements.find((item) => item.id === activity.achievementId)
+        const achievement = contentById.achievements.get(activity.achievementId ?? '')
         return <article className="activity-card" key={activity.id}>
           <span className="card-icon"><Icon name="award" size={24} /></span>
           <h3>{text(activity.titleKey)}</h3>
@@ -90,7 +91,7 @@ export function Contact() {
     <p className="section-intro">{ui('contact.intro')}</p>
     <div className="contact-grid">
       {portfolio.contactLinkIds.map((id) => {
-        const link = portfolio.links.find((item) => item.id === id)
+        const link = contentById.links.get(id)
         if (!link || !safeDestination(link)) return null
         const label = text(link.labelKey)
         const detail = link.detailKey && text(link.detailKey)

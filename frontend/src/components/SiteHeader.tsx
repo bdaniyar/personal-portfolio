@@ -31,27 +31,29 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
 
   useEffect(() => {
     if (!menu) return
+    const trigger = menu === 'wide' ? wideTrigger.current : compactTrigger.current
 
     const closeOnEscape = (event: KeyboardEvent) => {
       if (event.key !== 'Escape') return
       event.preventDefault()
       setMenu(null)
-      const trigger = menu === 'wide' ? wideTrigger : compactTrigger
-      trigger.current?.focus()
+      trigger?.focus()
     }
     const closeOnOutside = (event: PointerEvent) => {
       if (event.target instanceof Node && !headerRef.current?.contains(event.target)) setMenu(null)
     }
     document.addEventListener('keydown', closeOnEscape)
     document.addEventListener('pointerdown', closeOnOutside)
-    const viewport = window.matchMedia('(min-width: 80rem)')
-    const closeOnResize = () => setMenu(null)
-    viewport.addEventListener('change', closeOnResize)
+    // Observe only the open menu's trigger. CSS remains the source of layout mode.
+    const layout = new ResizeObserver(() => {
+      if (!trigger?.getClientRects().length) setMenu(null)
+    })
+    if (trigger) layout.observe(trigger)
 
     return () => {
       document.removeEventListener('keydown', closeOnEscape)
       document.removeEventListener('pointerdown', closeOnOutside)
-      viewport.removeEventListener('change', closeOnResize)
+      layout.disconnect()
     }
   }, [menu, headerRef])
 
