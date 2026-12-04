@@ -10,7 +10,7 @@ import { Icon } from './Visuals'
 
 const primary: SectionId[] = ['projects', 'skills', 'education', 'contact']
 const secondary = sectionIds.filter((id) => id !== 'home' && !primary.includes(id))
-const languageNames = { en: 'EN · English', ru: 'RU · Русский', kk: 'KK · Қазақша' }
+const languageNames = { en: 'English', ru: 'Русский', kk: 'Қазақша' }
 
 interface HeaderProps {
   wordmark: string
@@ -86,18 +86,18 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
           </div>
         </nav>
         <div className="header-tools flex items-center">
-          <label className="language-control">
-            <span className="sr-only">{ui('controls.language.label')}</span>
-            <select className="control" value={language} onChange={(event) => onLanguage(event.target.value as Language)}>
-              {languages.map((code) => <option key={code} value={code} lang={code}>{languageNames[code]}</option>)}
-            </select>
-            <span className="select-icon"><Icon name="down" size={16} /></span>
-          </label>
+          <div className="language-control" role="group" aria-label={ui('controls.language.label')}>
+            {languages.map((code) => (
+              <button className="language-button" type="button" key={code} data-testid={`lang-${code}`}
+                lang={code} title={languageNames[code]} aria-pressed={language === code}
+                onClick={() => onLanguage(code)}>{code.toUpperCase()}</button>
+            ))}
+          </div>
           <button className="control theme-control" type="button" aria-label={ui('controls.theme.dark')} aria-pressed={theme === 'dark'} onClick={onTheme}>
             <Icon name={theme === 'dark' ? 'moon' : 'sun'} />
           </button>
           <nav className="compact-nav" aria-label={ui('nav.label')}>
-            <button className="control disclosure-button" type="button" ref={compactTrigger} aria-expanded={menu === 'compact'} aria-controls="compact-sections" aria-label={ui('nav.menu')}
+            <button className="control disclosure-button" type="button" ref={compactTrigger} aria-expanded={menu === 'compact'} data-testid="menu" aria-controls="compact-sections" aria-label={ui('nav.menu')}
               onClick={() => setMenu(menu === 'compact' ? null : 'compact')}>
               <Icon name={menu === 'compact' ? 'close' : 'menu'} size={18} /><span className="compact-menu-label">{ui('nav.menu')}</span>
             </button>

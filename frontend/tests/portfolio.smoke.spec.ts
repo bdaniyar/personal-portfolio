@@ -1,8 +1,8 @@
 import { expect, test } from '@playwright/test'
 
-const enTitle = 'Backend engineering portfolio'
-const ruTitle = 'Портфолио бэкенд-разработчика'
-const kkTitle = 'Бэкенд әзірлеуші портфолиосы'
+const enTitle = 'Boranov Daniyar · Python Backend Developer'
+const ruTitle = 'Боранов Данияр · Python Backend Developer'
+const kkTitle = 'Боранов Данияр · Python Backend Developer'
 const anchors = ['home', 'about', 'projects', 'skills', 'education', 'learning', 'achievements', 'interests', 'contact', 'privacy']
 const directLinks = new Set(['home', 'projects', 'skills', 'education', 'contact'])
 
@@ -67,33 +67,33 @@ test('the small mobile menu supports skip, keyboard navigation, dismissal and he
 test('all three languages update text and metadata, preserve the section and persist', async ({ page }) => {
   await page.setViewportSize({ width: 390, height: 844 })
   await page.goto('/#learning')
-  const selector = page.getByRole('combobox')
+  const selector = page.getByTestId('lang-en')
   const learning = page.locator('#learning-heading')
   await expect(learning).toHaveText('Learning portfolio')
   await selector.focus()
 
   for (const [lang, title, heading, description] of [
-    ['ru', ruTitle, 'Учебное портфолио', /Студенческое портфолио/],
-    ['kk', kkTitle, 'Оқу портфолиосы', /студент портфолиосы/],
-    ['en', enTitle, 'Learning portfolio', /A student developer portfolio/],
+    ['ru', ruTitle, 'Учебное портфолио', /Студент КБТУ/],
+    ['kk', kkTitle, 'Оқу портфолиосы', /ҚБТУ студенті/],
+    ['en', enTitle, 'Learning portfolio', /KBTU student/],
   ] as const) {
-    await selector.selectOption(lang)
+    await page.getByTestId(`lang-${lang}`).click()
     await expect(learning).toHaveText(heading)
     await expect(page.locator('html')).toHaveAttribute('lang', lang)
     await expect(page).toHaveTitle(title)
     await expect(page.locator('meta[name="description"]')).toHaveAttribute('content', description)
     await expect(page).toHaveURL(/#learning$/)
     await expect(learning).toBeInViewport()
-    await expect(selector).toBeFocused()
+    await expect(page.getByTestId(`lang-${lang}`)).toBeFocused()
   }
 
-  await selector.selectOption('ru')
+  await page.getByTestId('lang-ru').click()
   await expect(page.locator('html')).toHaveAttribute('lang', 'ru')
   await page.reload()
-  await expect(selector).toHaveValue('ru')
+  await expect(page.getByTestId('lang-ru')).toHaveAttribute('aria-pressed', 'true')
   await expect(page).toHaveTitle(ruTitle)
   await page.goto('/')
-  await expect(selector).toHaveValue('ru')
+  await expect(page.getByTestId('lang-ru')).toHaveAttribute('aria-pressed', 'true')
 })
 
 test('theme follows the system, remembers an explicit choice, and respects reduced motion', async ({ page }) => {
@@ -121,9 +121,9 @@ test('invalid stored preference values use supported defaults', async ({ page })
   })
   await page.emulateMedia({ colorScheme: 'dark' })
   await page.goto('/')
-  await expect(page.getByRole('combobox')).toHaveValue('en')
+  await expect(page.getByTestId('lang-en')).toHaveAttribute('aria-pressed','true')
   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')
-  await page.getByRole('combobox').selectOption('kk')
+  await page.getByTestId('lang-kk').click()
   await expect(page).toHaveTitle(kkTitle)
 })
 
@@ -138,7 +138,7 @@ test('blocked storage keeps language and theme controls usable and localizes the
 
   await page.emulateMedia({ colorScheme: 'light' })
   await page.goto('/')
-  await page.getByRole('combobox').selectOption('kk')
+  await page.getByTestId('lang-kk').click()
   await expect(page.locator('html')).toHaveAttribute('lang', 'kk')
   await expect(page.getByRole('status')).toContainText('Баптау осы кіру кезінде')
   await page.getByRole('button', { name: 'Қараңғы тақырып' }).click()
@@ -152,26 +152,19 @@ test('content and controls fit from 320px to large desktop in every locale', asy
   for (const width of [320, 390, 768, 1024, 1440, 1600]) {
     await page.setViewportSize({ width, height: 900 })
     for (const language of languages) {
-      await page.getByRole('combobox').selectOption(language)
+      await page.getByTestId(`lang-${language}`).click()
       await expect(page.locator('html')).toHaveAttribute('lang', language)
       const layout = await page.evaluate(() => {
-        const selector = document.querySelector<HTMLSelectElement>('header select')!
-        const style = getComputedStyle(selector)
-        const measure = document.createElement('canvas').getContext('2d')!
-        measure.font = `${style.fontWeight} ${style.fontSize} ${style.fontFamily}`
         return {
           viewport: document.documentElement.clientWidth,
           page: document.documentElement.scrollWidth,
-          selectedLabel: measure.measureText(selector.selectedOptions[0].text).width,
-          labelSpace: selector.clientWidth - parseFloat(style.paddingLeft) - parseFloat(style.paddingRight),
-          controls: [...document.querySelectorAll('header button, header select')].flatMap((element) => {
+          controls: [...document.querySelectorAll('header button')].flatMap((element) => {
             const box = element.getBoundingClientRect()
             return box.width && box.height ? [{ left: box.left, right: box.right, height: box.height }] : []
           }),
         }
       })
       expect(layout.page, `${width}px / ${language}`).toBe(layout.viewport)
-      expect(layout.selectedLabel, `Locale label at ${width}px / ${language}`).toBeLessThanOrEqual(layout.labelSpace)
       for (const bounds of layout.controls) {
         expect(bounds.left).toBeGreaterThanOrEqual(0)
         expect(bounds.right).toBeLessThanOrEqual(width)

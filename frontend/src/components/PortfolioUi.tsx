@@ -9,8 +9,12 @@ import { Icon } from './Visuals'
 export function Section({ id, title, children, split = false, className = '' }: {
   id: Exclude<SectionId, 'home'>; title: string; children: ReactNode; split?: boolean; className?: string
 }) {
+  const markers: Record<string, string> = {
+    projects: 'projects', education: 'education', learning: 'subjects',
+    achievements: 'activities', contact: 'contact', privacy: 'privacy',
+  }
   return (
-    <section className={`section ${split ? 'section-split' : ''} ${className}`} id={id} aria-labelledby={`${id}-heading`}>
+    <section data-section={markers[id]} className={`section ${split ? 'section-split' : ''} ${className}`} id={id} aria-labelledby={`${id}-heading`}>
       <h2 id={`${id}-heading`} data-section-heading tabIndex={-1}>{title}</h2>
       <div className="section-content">{children}</div>
     </section>
