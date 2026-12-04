@@ -1,6 +1,6 @@
 # Current privacy copy
 
-The following is the actual compact footer copy. Factual scope is checked against the static app; final human translation review and hosted verification remain pending. Appearance preferences use the existing two local storage keys. No consent banner, form or new tracking is introduced.
+The following is the actual compact footer copy. Factual scope is checked against the static app; the owner approved current EN/RU/KK publication in Phase 04.2; hosted verification remains pending and no separate native-speaker review is claimed. Appearance preferences use the existing two local storage keys. No consent banner, form or new tracking is introduced.
 
 ## EN
 

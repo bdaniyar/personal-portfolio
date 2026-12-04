@@ -34,4 +34,4 @@ The official guide supersedes the language-select design with visible pressed-st
 
 ## Phase 03.1 display selection
 
-Six selected learning records are shown, grouped by study status. Participation and certificate records remain distinct but are joined once per event by achievementId. Four authorized contacts use detailKey and approved destinations. The final approvedLocales list remains empty pending actual consolidated review.
+Six selected learning records are shown, grouped by study status. Participation and certificate records remain distinct but are joined once per event by achievementId. Four authorized contacts use detailKey and approved destinations. The owner explicitly approved current EN/RU/KK publication in Phase 04.2. approvedLocales now lists all three languages; fixture, data and asset validation remain enforced. [Receipt](../content/PUBLICATION_APPROVAL.md).

@@ -1,0 +1,680 @@
+{
+  "scope": "Actual complete review regression; no skipped browser cases",
+  "privateOriginalSHA256": "9f83d38bff90c99b0811a21eeb991a5375e53f0cdc8193bad3ebcd696e796b56",
+  "stats": {
+    "startTime": "2026-12-04T19:04:10.286Z",
+    "duration": 116096.865,
+    "expected": 74,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4003,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4005,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 320px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 6999,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 320px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3916,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3836,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4030,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 390px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3835,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 390px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4149,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 566,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 864,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 327,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 428,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 747,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 819,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 924,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1198,
+      "errors": []
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 909,
+      "errors": []
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1173,
+      "errors": []
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 865,
+      "errors": []
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1179,
+      "errors": []
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 8923,
+      "errors": []
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 10513,
+      "errors": []
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1631,
+      "errors": []
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1292,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 284,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 377,
+      "errors": []
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 314,
+      "errors": []
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 367,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 995,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1269,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 306,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 475,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "file": "debugging.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1431,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "file": "debugging.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1671,
+      "errors": []
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "file": "debugging.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 418,
+      "errors": []
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "file": "debugging.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 545,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "file": "debugging.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3153,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "file": "debugging.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4177,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1003,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1054,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 327,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 353,
+      "errors": []
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 384,
+      "errors": []
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 501,
+      "errors": []
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 230,
+      "errors": []
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 364,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 201,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 295,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 255,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 310,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 871,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1150,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 770,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 969,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 778,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 966,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 768,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 949,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 797,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 924,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 777,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 942,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 778,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 972,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 204,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 312,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1006,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1110,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1065,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1156,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 270,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 346,
+      "errors": []
+    }
+  ]
+}

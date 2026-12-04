@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05",
+  "browser": "Installed Google Chrome 158.0.8127.89 on macOS 27.2.1",
+  "method": "Actual native app UI through CUA; new QA tab at local production URL; Chrome zoom control visibly reported percentages",
+  "observations": [
+    {
+      "zoomPercent": 200,
+      "locale": "en",
+      "theme": "dark",
+      "result": "Compact header; Home, all language buttons, theme and menu visibly fit."
+    },
+    {
+      "zoomPercent": 400,
+      "locale": "ru",
+      "theme": "dark",
+      "result": "Compact icon header and language/theme/menu controls visible; content enlarged."
+    },
+    {
+      "zoomPercent": 400,
+      "locale": "kk",
+      "themes": [
+        "dark",
+        "light"
+      ],
+      "result": "Language/theme actions worked; menu opened with section destinations and Escape closed it and returned focus."
+    }
+  ],
+  "cleanup": "Original Chrome zoom 80% restored and owned QA tab closed; existing user tab returned. No browser-chrome screenshot published.",
+  "limits": [
+    "No DOM pixel geometry was collected from native UI; separate automated bounds prove the CSS stress case.",
+    "This is native browser zoom, distinct from CSS root-font stress.",
+    "Actual Safari/WebKit UI zoom and physical-device tests remain unexecuted."
+  ]
+}

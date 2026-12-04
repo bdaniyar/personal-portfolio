@@ -1,0 +1,126 @@
+{
+  "scope": "Actual root production files; teacher, both defect regressions, native keyboard, privacy and release contracts",
+  "privateOriginalSHA256": "81d95660e385de1977e2d4de5e19b755f647b838cd3b9493d60184587cccef50",
+  "stats": {
+    "startTime": "2026-12-04T19:06:41.576Z",
+    "duration": 30464.787,
+    "expected": 16,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 825,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 891,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 6,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1489,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1524,
+      "errors": []
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 3575,
+      "errors": []
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 518,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 3411,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4106,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1058,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1145,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1087,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1206,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 295,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 339,
+      "errors": []
+    }
+  ]
+}

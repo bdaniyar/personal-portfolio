@@ -1,0 +1,65 @@
+{
+  "applicationCommit": "8548385",
+  "results": [
+    {
+      "browser": "chrome",
+      "locale": "en",
+      "width": 1280,
+      "rootFont": "200%",
+      "scrollWidth": 1372
+    },
+    {
+      "browser": "chrome",
+      "locale": "ru",
+      "width": 1280,
+      "rootFont": "200%",
+      "scrollWidth": 1510
+    },
+    {
+      "browser": "chrome",
+      "locale": "kk",
+      "width": 1280,
+      "rootFont": "200%",
+      "scrollWidth": 1456
+    },
+    {
+      "browser": "chrome",
+      "home": {
+        "x": 16,
+        "y": 14,
+        "width": 32,
+        "height": 44
+      }
+    },
+    {
+      "browser": "webkit",
+      "locale": "en",
+      "width": 1280,
+      "rootFont": "200%",
+      "scrollWidth": 1372
+    },
+    {
+      "browser": "webkit",
+      "locale": "ru",
+      "width": 1280,
+      "rootFont": "200%",
+      "scrollWidth": 1510
+    },
+    {
+      "browser": "webkit",
+      "locale": "kk",
+      "width": 1280,
+      "rootFont": "200%",
+      "scrollWidth": 1456
+    },
+    {
+      "browser": "webkit",
+      "home": {
+        "x": 16,
+        "y": 14,
+        "width": 32,
+        "height": 44
+      }
+    }
+  ]
+}

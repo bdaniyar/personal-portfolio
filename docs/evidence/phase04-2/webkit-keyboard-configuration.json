@@ -1,0 +1,37 @@
+[
+  {
+    "args": [],
+    "states": [
+      {
+        "key": "Tab",
+        "active": {
+          "tag": "BODY",
+          "text": "SkipOneTwoTarget"
+        }
+      },
+      {
+        "key": "Tab",
+        "active": {
+          "tag": "BODY",
+          "text": "SkipOneTwoTarget"
+        }
+      },
+      {
+        "key": "Shift+Tab",
+        "active": {
+          "tag": "BODY",
+          "text": "SkipOneTwoTarget"
+        }
+      }
+    ]
+  },
+  {
+    "args": [
+      "-AppleKeyboardUIMode",
+      "2",
+      "-WebKitTabToLinksPreferenceKey",
+      "YES"
+    ],
+    "error": "Error: browserType.launch: Arguments can not specify page to be opened"
+  }
+]

@@ -2,7 +2,7 @@
 
 ## Context given to the agent
 
-Requirements, design, original source and new teacher instructions are provided. The real testing, debugging, refactoring and review exchanges are planned for Phase 04.
+Requirements, design, original source and new teacher instructions are provided. The real [Testing exchange](../ai/exchange-03.md) and [Debugging exchange](../ai/exchange-04.md) are recorded in Phases 04.1/04.2. Separate genuine refactoring and agentic review remain future work; neither is fabricated from debugging.
 
 ## Review findings
 

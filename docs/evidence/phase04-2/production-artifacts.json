@@ -1,0 +1,33 @@
+{
+  "date": "2026-12-05",
+  "scope": "Actual root static production output; no deployment",
+  "files": {
+    "THIRD_PARTY_NOTICES.txt": {
+      "bytes": 7048,
+      "sha256": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3"
+    },
+    "assets/index-B2t_9iHy.css": {
+      "bytes": 15374,
+      "sha256": "4be2a991c7581da1122fda20e90e206b4f551b34b6064e0fb74fa4497e64152b"
+    },
+    "assets/index-CbCyMmY7.js": {
+      "bytes": 346325,
+      "sha256": "9dc6fd083c202e4394cd918ded66fad73fe0d53d6c99077bd1c3210f3ff5d93e"
+    },
+    "favicon.svg": {
+      "bytes": 307,
+      "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+    },
+    "index.html": {
+      "bytes": 683,
+      "sha256": "27f247e41419b0878babd8c2d09c5c336069b1c819dccd380b713aa3cc6567bd"
+    }
+  },
+  "noReviewNoindexOrFixtures": true,
+  "noSubmissionIdentifiersOrLocalPaths": true,
+  "onlyRegisteredAssets": true,
+  "runtimeNoticesRetained": true,
+  "limits": [
+    "A generic code property preview.noticeKey remains in the shared renderer; actual review fixture strings/data are absent."
+  ]
+}

@@ -1,6 +1,6 @@
 # Current multilingual content review — Phase 03.1
 
-Owner facts, four contact destinations and the personal OqyAI repository are authorized. Codex shortened and translated the copy from those facts. The owner’s layout feedback is recorded; a complete human or native-speaker translation review is not claimed. Final approvedLocales remains unset.
+Owner facts, four contact destinations and the personal OqyAI repository are authorized. Codex shortened and translated the copy from those facts. AI-assisted editorial review and the owner’s layout feedback are recorded. The owner explicitly approved EN/RU/KK publication in the Phase 04.2 exchange; approvedLocales is now enabled. [Actual approval receipt](PUBLICATION_APPROVAL.md). No separate native-speaker review is claimed.
 
 The text below is extracted from the actual rendered app, including the six selected learning entries. The [full coursework inventory](COURSEWORK_INVENTORY.md) retains the wider background.
 

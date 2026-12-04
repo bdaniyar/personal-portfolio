@@ -1,0 +1,75 @@
+{
+  "configuration": "Unmodified app/system preferences; native Option+Tab (Alt+Tab in Playwright) and reverse Option+Shift+Tab",
+  "native": [
+    {
+      "key": "Alt+Tab",
+      "tag": "A",
+      "text": "Skip"
+    },
+    {
+      "key": "Alt+Tab",
+      "tag": "BUTTON",
+      "text": "One"
+    },
+    {
+      "key": "Alt+Tab",
+      "tag": "BUTTON",
+      "text": "Two"
+    },
+    {
+      "key": "Alt+Shift+Tab",
+      "tag": "BUTTON",
+      "text": "One"
+    }
+  ],
+  "app": [
+    {
+      "tag": "A",
+      "testid": null,
+      "href": "#main",
+      "text": "Skip to content"
+    },
+    {
+      "tag": "A",
+      "testid": null,
+      "href": "#home",
+      "text": "BDDaniyar"
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "lang-en",
+      "href": null,
+      "text": "EN"
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "lang-ru",
+      "href": null,
+      "text": "RU"
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "lang-kk",
+      "href": null,
+      "text": "KK"
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "theme",
+      "href": null,
+      "text": ""
+    },
+    {
+      "tag": "BUTTON",
+      "testid": "menu",
+      "href": null,
+      "text": "Menu"
+    },
+    {
+      "tag": "A",
+      "testid": null,
+      "href": "#projects",
+      "text": "View projects"
+    }
+  ]
+}

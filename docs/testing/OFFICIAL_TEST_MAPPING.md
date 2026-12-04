@@ -1,6 +1,6 @@
 # Acceptance test ID mapping
 
-T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have executed local results (15 PASS, 1 FAIL). The three pending composite criteria remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
+T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current executed local results (16 PASS, 0 FAIL). T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The three pending composite criteria remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
 
 | Official ID | Criterion | Original tests | Status |
 | --- | --- | --- | --- |
@@ -17,11 +17,13 @@ T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have execute
 | T-11 | AC-11 | TC-08, TC-22 | PASS · local candidate |
 | T-12 | AC-12 | TC-07, TC-22 | PASS · local candidate |
 | T-13 | AC-13 | TC-10 | PASS · local candidate |
-| T-14 | AC-14 | TC-01, TC-12 | FAIL · local WebKit keyboard path |
+| T-14; latest T-24 | AC-14 | TC-01, TC-12 and debugging traversal | PASS latest; historical T-14 FAIL retained |
 | T-15 | AC-15 | TC-14 | PASS · local candidate |
 | T-16 | AC-16 | TC-12, TC-13 | PASS · local candidate |
 | T-17 | AC-17 | TC-15 | PASS · local candidate |
 | T-18 | AC-18 | TC-16, TC-17 | PENDING · absent from CSV |
 | T-19 | AC-19 | TC-18, TC-19, TC-20, TC-21 | PENDING · absent from CSV |
 
-T-20 through T-23 are genuine supplemental security, performance, clean-review reproduction and local privacy executions. Their ac_id is empty as allowed by the official guide. The CSV therefore has 20 records, while the full 23-case plan has 13 PASS, 1 FAIL and 9 PENDING. These counts measure different things. [Complete results](../phase-04/VERIFICATION_RESULTS.md) state the exact scope and missing portions.
+T-20 through T-23 retain the actual Phase 04.1 supplemental executions. T-24 records the AC-14 retest; T-25 through T-30 record actual accessibility, production security, clean production build, owner approval, production performance and narrow production privacy checks. Empty ac_id for extras follows the official guide.
+
+The CSV has 27 historical/executed records: 26 PASS and the retained historical T-14 FAIL. This is not 27 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-2/VERIFICATION_RESULTS.md).
