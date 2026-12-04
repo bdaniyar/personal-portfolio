@@ -63,7 +63,7 @@ export function SiteHeader({ wordmark, current, language, theme, onLanguage, onT
   }
 
   const closeOnFocusLeave = (event: FocusEvent<HTMLElement>) => {
-    // WebKit pointer activation can blur to null before a link's click. Let navigation
+    // WebKit pointer activation can clear focus before a link's click. Let navigation
     // handle that event; dismiss here only when focus actually moves outside the scope.
     if (event.relatedTarget instanceof Node && !event.currentTarget.contains(event.relatedTarget)) setMenu(null)
   }
