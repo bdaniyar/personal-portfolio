@@ -3,7 +3,7 @@ export type Language = (typeof languages)[number]
 export type Catalogs = Record<Language, Record<string, string>>
 export type TextKey = string
 
-export const skillCategories = ['languages', 'backend', 'data', 'jobs', 'tools', 'testing', 'ai'] as const
+export const skillCategories = ['languages', 'backend', 'data', 'infrastructure', 'testing', 'ai'] as const
 type SkillCategory = (typeof skillCategories)[number]
 
 interface RecordIdentity {
@@ -77,6 +77,7 @@ export interface Activity extends RecordIdentity {
   resultKey?: TextKey
   date?: string
   publicLinkId?: string
+  achievementId?: string
 }
 
 export interface Interest extends RecordIdentity {
@@ -92,10 +93,11 @@ export interface FuturePlan extends RecordIdentity {
 }
 
 export interface ProfessionalLink extends RecordIdentity {
-  kind: 'github' | 'linkedin' | 'email' | 'repository' | 'demo' | 'evidence'
+  kind: 'github' | 'linkedin' | 'telegram' | 'email' | 'repository' | 'demo' | 'evidence'
   labelKey: TextKey
   href: string
   contextKey?: TextKey
+  detailKey?: TextKey
 }
 
 export interface MediaAsset extends RecordIdentity {

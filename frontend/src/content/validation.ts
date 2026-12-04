@@ -74,6 +74,7 @@ export function validateContent(data: PortfolioContent, catalogs: Catalogs, rele
   checkReferences(data.links, [...data.contactLinkIds,
     ...data.projects.flatMap((project) => [project.repositoryLinkId, project.demoLinkId]),
     ...[...data.activities, ...data.achievements].map((record) => record.publicLinkId)], 'link')
+  checkReferences(data.achievements, data.activities.map((activity) => activity.achievementId), 'achievement')
 
   for (const link of data.links) {
     if (!safeDestination(link)) issues.push(`Unapproved or invalid destination: ${link.id}.`)
