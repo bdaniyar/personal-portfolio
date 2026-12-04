@@ -1,0 +1,22 @@
+{
+  "student_id": "24B031718",
+  "full_name": "Boranov Daniyar",
+  "group": "Thu, 14 - 17",
+  "site_url": "https://",
+  "repo_url": "https://github.com/bdaniyar/tsis01-24B031718",
+  "release_tag": "v1.0",
+  "vibe_platform": "OpenAI Codex",
+  "vibe_project_url": "",
+  "languages": [
+    "kk",
+    "ru",
+    "en"
+  ],
+  "has_auth": false,
+  "known_limitations": [
+    "DRAFT. Site URL pending Phase 05 deployment.",
+    "Public Codex project reference unavailable. Teacher clarification pending.",
+    "Owner facts and contributions are supplied; final consolidated translation review is pending.",
+    "Phase 04 acceptance, peer tests and review, hosted tests and final submission pending."
+  ]
+}

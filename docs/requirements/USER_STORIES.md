@@ -5,7 +5,7 @@ Each criterion has a stable ID. The [traceability matrix](TRACEABILITY_MATRIX.md
 | Story | User story | Requirements |
 | --- | --- | --- |
 | US-01 | As a recruiter, I want a concise introduction and education summary, so that I can understand the owner’s background quickly. | FR-01, FR-03 |
-| US-02 | As a university teacher, I want to see accurate examples of completed learning and extracurricular work, so that I can understand how the student developed their skills. | FR-04, FR-07 |
+| US-02 | As a university teacher, I want to see accurate examples of selected learning and extracurricular work, so that I can understand how the student developed their skills. | FR-04, FR-07 |
 | US-03 | As a technical hiring manager, I want to compare backend skills with project contributions, so that I can identify relevant evidence for an interview. | FR-05, FR-06, NFR-05, NFR-06, NFR-12 |
 | US-04 | As a fellow student, I want to see hobbies and future plans, so that I can find shared interests and goals. | FR-08 |
 | US-05 | As a recruiter, I want a professional contact link and a clear privacy statement, so that I can follow up and understand how my visit is handled. | FR-09, FR-10, NFR-05, NFR-06 |
@@ -23,7 +23,7 @@ Each criterion has a stable ID. The [traceability matrix](TRACEABILITY_MATRIX.md
 | --- | --- | --- | --- | --- | --- |
 | AC-01 | US-01 | The approved English home is open | The recruiter reads the first content area | The display name, introduction, Python backend direction and language selector are visible | FR-01 |
 | AC-02 | US-01 | The owner approved the education details | The recruiter opens Education in each language | KBTU, the exact major and the high school are present and match approved facts | FR-03 |
-| AC-03 | US-02 | A completed entry has been approved | The teacher opens the learning portfolio in each language | A completed entry has an accurate title and description | FR-04 |
+| AC-03 | US-02 | A previously studied learning area has been verified | The teacher opens the learning portfolio in each language | A verified entry has an accurate title, description and study status | FR-04 |
 | AC-04 | US-02 | The achievements and activity entries have been reviewed | The teacher reads both categories | The published entries use approved facts and any event role, result or award matches its evidence | FR-07 |
 | AC-05 | US-03 | An approved project and skill list exist | The hiring manager opens Skills and Projects | The skills are clear and the project explains its purpose, technologies and the owner’s contribution in each language | FR-05, FR-06 |
 | AC-06 | US-03 | The production candidate contains project content and reused assets | The reviewer compares the build, repo and project links with the approved inventory | Project links resolve to the verified public targets, private claims are absent, and retained assets have sources, licenses and required credits | FR-06, NFR-05, NFR-06, NFR-12 |

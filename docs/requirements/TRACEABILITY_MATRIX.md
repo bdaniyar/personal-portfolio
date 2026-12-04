@@ -16,7 +16,7 @@ Component names follow the planned Phase 01 [design traceability matrix](../desi
 | FR-11, NFR-09 | US-07 | AC-10 | LanguageSelect, locale resources and document metadata | TC-09, TC-22 | Browser assertions and language review | NOT_RUN | `phase-04/TC-09/`, `phase-04/TC-22/` |
 | FR-11, NFR-09 | US-08 | AC-11 | LanguageSelect, locale resources and document metadata | TC-08, TC-22 | Browser assertions and language review | NOT_RUN | `phase-04/TC-08/`, `phase-04/TC-22/` |
 | FR-11, NFR-09 | US-09 | AC-12 | LanguageSelect, locale resources and document metadata | TC-07, TC-22 | Browser assertions and language review | NOT_RUN | `phase-04/TC-07/`, `phase-04/TC-22/` |
-| FR-12 | US-08 | AC-13 | Preference helper and locale initialization | TC-10 | Reload and revisit | NOT_RUN | `phase-04/TC-10/` |
+| FR-12 | US-08 | AC-13 | Preference helper and locale initialization | TC-10 / T-13 | Reload and revisit | PASS · local review | [Phase 03](../phase-03/VERIFICATION_RESULTS.md) |
 | FR-02, NFR-02 | US-10 | AC-14 | App landmarks, SiteHeader and SectionNav | TC-01, TC-12 | Automated and manual accessibility review | NOT_RUN | `phase-04/TC-01/`, `phase-04/TC-12/` |
 | NFR-11 | US-11 | AC-15 | Motion styles and system preference | TC-14 | Emulated preference and visual review | NOT_RUN | `phase-04/TC-14/` |
 | FR-13, NFR-02 | US-12 | AC-16 | ThemeToggle, preference helper and theme tokens | TC-12, TC-13 | Keyboard, contrast and persistence | NOT_RUN | `phase-04/TC-12/`, `phase-04/TC-13/` |

@@ -1,0 +1,2 @@
+test_id,ac_id,category,steps,expected,actual,result,date,evidence,fix
+T-13,AC-13,functional - local review,Select RU; reload; revisit / in the same Chrome context.,Russian choice and document language persist.,RU aria-pressed remained true after reload and revisit; HTML lang was ru and Russian title persisted. Executed within the multilingual smoke scenario.,PASS,2026-12-04,docs/phase-03/VERIFICATION_RESULTS.md,No persistence defect found. Final production acceptance pending.
