@@ -1,0 +1,30 @@
+{
+  "date": "2026-12-05",
+  "sourceCommit": "c60187c8cb37400310cad30b4a0eb660990e9c60",
+  "originalIndependentReviewUnchanged": true,
+  "originalCSVBytesPreserved": true,
+  "executedCSVRows": 36,
+  "historicalFailuresRetained": 1,
+  "baselineRecords": 59,
+  "decisions": {
+    "Accepted": 4,
+    "Corrected": 1,
+    "Rejected": 2
+  },
+  "sixActivityCategoriesGenuine": true,
+  "exchange04MetadataOnly": true,
+  "productionFileCount": 5,
+  "typecheckExitCode": 0,
+  "schemaValidatorExitCode": 0,
+  "humanEditedDiffCheckExitCode": 0,
+  "finalAcceptanceCases": {
+    "PASS": 17,
+    "FAIL": 0,
+    "PENDING": 6
+  },
+  "criteria": {
+    "PASS": 16,
+    "FAIL": 0,
+    "PENDING": 3
+  }
+}

@@ -1,0 +1,60 @@
+{
+  "baseline": "893e551a6db3752a15ff41a4165bdbc5c568672a",
+  "sourceCommit": "c60187c8cb37400310cad30b4a0eb660990e9c60",
+  "preserved": [
+    {
+      "path": "frontend/src/content/public-data.ts",
+      "sha256": "c31aa7060c536eddbaf6fdd3786a9189a01a54a3eba4bb9d38a4116590a15709",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/content/model.ts",
+      "sha256": "5129e6ec5f7a23ade307458fa078ead839201898e01cfe21ff46029ccca0068f",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/i18n/locales/en.json",
+      "sha256": "242620f2f83116086a854b790045ec11542106211d18c39796b1fbb65ebd6734",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/i18n/locales/ru.json",
+      "sha256": "3b41da02d43551284607547b511bdb36e4ac52bac0598a1cb514736443457833",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/i18n/locales/kk.json",
+      "sha256": "54c8b81740fb395148d7171ef27f24b5c25edafccc4887931b9d55b371cc104f",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/styles/site.css",
+      "sha256": "54614d00f5ae27e43585a0c637044a53e6ada48d2a045a2b0a97b9d5d0e3861c",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/src/components/Visuals.tsx",
+      "sha256": "519d4470cf9dd73282f55d2396969aaa3ef39db735a3b5c0909905b15db88d93",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/package.json",
+      "sha256": "7b7381102247c86bdcaf7c2ba850343d29cd297cf376223326cab0c79d121cb9",
+      "unchanged": true
+    },
+    {
+      "path": "frontend/package-lock.json",
+      "sha256": "5fc1b4638dd03a8582ef22ea80c649fe4caef3cd7b8b5f70d8ca8aa2b6065c8a",
+      "unchanged": true
+    },
+    {
+      "path": "docs/requirements.csv",
+      "sha256": "dbc63b0b4012847f8793ab2542f56aabeb28efa6a071ea8ee8e78aa3e9144e4f",
+      "unchanged": true
+    }
+  ],
+  "productionCSSUnchanged": true,
+  "initialTagObject": "961bed6867c39757f30ab22abd6acc0fc701c421",
+  "initialTagCommit": "dce9d3427d8a82069e1234a7e3356178fdd9f0ef",
+  "approvedLocalesUnchanged": true
+}

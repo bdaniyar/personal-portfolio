@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "sourceCommit": "c60187c8cb37400310cad30b4a0eb660990e9c60",
+  "commands": [
+    {
+      "command": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "ci"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build:review"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0
+    }
+  ],
+  "productionAssetsEqual": true,
+  "productionAssetsSHA256": {
+    "index.html": "e34c40df2367ff6e816f1205733162f24a8de2bb84aaca89f0e3f4659f8c84bc",
+    "THIRD_PARTY_NOTICES.txt": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3",
+    "favicon.svg": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460",
+    "assets/index-uKvyL59b.css": "51ba3ad85554cfa0faa1d688b31df1478ac5db7768b182177f64c82b4380b74d",
+    "assets/index-B0sk1LIg.js": "4ae86b244b19cd2fe5d4bcaf54ebfcafe359ab2239cbbf4901703deb521bc7e1"
+  },
+  "productionIndexExists": true
+}

@@ -1,0 +1,14 @@
+{
+  "number": 4,
+  "state": "open",
+  "html_url": "https://github.com/bdaniyar/tsis01-24B031718/pull/4",
+  "title": "Phase 03: TSIS compliance and owner-refined multilingual portfolio",
+  "head": {
+    "ref": "feat/phase-03-tsis-compliance",
+    "sha": "f733de1e075cde10a7789eab44eb300ef164b1cf"
+  },
+  "base": {
+    "ref": "main",
+    "sha": "1adf66481939b599154a876ac6cff4bcad9e15af"
+  }
+}
