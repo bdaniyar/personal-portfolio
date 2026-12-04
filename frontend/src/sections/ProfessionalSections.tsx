@@ -19,12 +19,13 @@ export function Hero({ navigate }: { navigate: AnchorHandler }) {
   const portrait = portfolio.media.find((asset) => asset.id === profile?.portraitId)
 
   return (
-    <section id="home" className="hero" aria-labelledby="home-heading">
+    <section data-section="intro" id="home" className="hero" aria-labelledby="home-heading">
       <div className="hero-copy">
         {profile && <p className="eyebrow">{text(profile.titleKey)}</p>}
         <h1 id="home-heading" tabIndex={-1} data-section-heading>
           {profile ? text(profile.displayNameKey) : ui('meta.title')}
         </h1>
+        <p className="profile-location">{text('profile.location')}</p>
         <p className="hero-intro">{profile ? text(profile.introductionKey) : ui('meta.description')}</p>
         <div className="hero-actions">
           <a className="button button-primary" href="#projects" onClick={(event) => navigate(event, 'projects')}>
@@ -99,6 +100,7 @@ export function Skills({ navigate }: { navigate: AnchorHandler }) {
   const { ui, text, t } = useCopy()
   return (
     <Section id="skills" title={ui('sections.skills.heading')} split>
+      <p className="skill-intro">{ui('skills.intro')}</p>
       <div className="skill-grid">
         {skillCategories.map((category) => {
           const skills = portfolio.skills.filter((skill) => skill.category === category)

@@ -100,7 +100,7 @@ export function validateContent(data: PortfolioContent, catalogs: Catalogs, rele
       ['evidence-based skills', data.skills.length > 0 && data.skills.every((skill) => !!(skill.nameKey || skill.technologyId))],
       ['university entry with major and previous high school', data.education.some((entry) => entry.kind === 'university' && !!entry.majorKey) &&
         data.education.some((entry) => entry.kind === 'school')],
-      ['completed learning with practical knowledge', data.learning.length > 0 && data.learning.every((entry) => entry.practicalKnowledgeKeys.length > 0)],
+      ['completed learning or verified learning areas with practical knowledge', data.learning.length > 0 && data.learning.every((entry) => entry.practicalKnowledgeKeys.length > 0 && entry.approval === 'approved')],
       ['achievements and activities', data.achievements.length > 0 && data.activities.length > 0],
       ['personal interests and future plans', data.interests.some((entry) => entry.kind === 'personal') && data.futurePlans.length > 0],
       ['approved professional contact', data.contactLinkIds.some((id) => data.links.some((link) => link.id === id && safeDestination(link)))],

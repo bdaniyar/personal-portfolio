@@ -29,7 +29,7 @@ export interface Project extends RecordIdentity {
   purposeKey: TextKey
   contributionKey: TextKey
   technologyIds: string[]
-  status?: 'active' | 'archived' | 'prototype'
+  status?: 'active' | 'archived' | 'prototype' | 'implemented' | 'working' | 'private'
   highlightKeys?: TextKey[]
   mediaId?: string
   repositoryLinkId?: string
@@ -57,6 +57,7 @@ export interface LearningEntry extends RecordIdentity {
   titleKey: TextKey
   descriptionKey: TextKey
   practicalKnowledgeKeys: TextKey[]
+  status: 'completed' | 'current' | 'learning-area'
   projectId?: string
 }
 

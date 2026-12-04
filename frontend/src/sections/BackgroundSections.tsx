@@ -39,6 +39,7 @@ export function Learning({ navigate }: { navigate: AnchorHandler }) {
           const project = portfolio.projects.find((candidate) => candidate.id === entry.projectId)
           return (
             <article key={entry.id}>
+              <p className="learning-status">{ui(`learning.status.${entry.status}`)}</p>
               <h3>{text(entry.titleKey)}</h3>
               <p>{text(entry.descriptionKey)}</p>
               {entry.practicalKnowledgeKeys.length > 0 && <ul className="detail-list">{entry.practicalKnowledgeKeys.map((key) => <li key={key}>{text(key)}</li>)}</ul>}
@@ -72,8 +73,7 @@ function ActivityEntry({ item, locale }: { item: Achievement | Activity; locale:
 }
 
 export function Achievements({ locale }: { locale: Language }) {
-  const { ui, text } = useCopy()
-  const preview = portfolio.preview
+  const { ui } = useCopy()
   const groups = [
     { label: ui('sections.achievements.awards'), items: portfolio.achievements },
     { label: ui('sections.achievements.hackathons'), items: portfolio.activities.filter((entry) => entry.kind === 'hackathon') },
@@ -82,11 +82,10 @@ export function Achievements({ locale }: { locale: Language }) {
   return (
     <Section id="achievements" title={ui('sections.achievements.heading')}>
       <div className="activity-grid">
-        {groups.filter(({ items }) => items.length || preview).map(({ label, items }) => (
+        {groups.filter(({ items }) => items.length > 0).map(({ label, items }) => (
           <div className="activity-card" key={label}>
             <h3>{label}</h3>
-            {items.length > 0 ? <ul>{items.map((item) => <ActivityEntry key={item.id} item={item} locale={locale} />)}</ul>
-              : preview && <p>{text(preview.activitiesKey)}</p>}
+            <ul>{items.map((item) => <ActivityEntry key={item.id} item={item} locale={locale} />)}</ul>
           </div>
         ))}
       </div>
@@ -111,6 +110,7 @@ export function Interests() {
           <h3>{ui('sections.interests.professional')}</h3>
           <ul>{professional.map((entry) => <li key={entry.id}>{text(entry.titleKey)}{entry.descriptionKey && <p>{text(entry.descriptionKey)}</p>}</li>)}</ul>
         </article>}
+        <div className="future-plans" data-section="plans">
         {portfolio.futurePlans.map((entry) => (
           <article key={entry.id}>
             <h3>{ui(`sections.interests.${entry.kind}`)}</h3>
@@ -118,6 +118,7 @@ export function Interests() {
             <p>{text(entry.descriptionKey)}</p>
           </article>
         ))}
+        </div>
       </div>
     </Section>
   )
@@ -127,6 +128,7 @@ export function Contact({ navigate }: { navigate: AnchorHandler }) {
   const { ui, text } = useCopy()
   return (
     <Section id="contact" title={ui('nav.contact')} split className="contact-section">
+      <p>{ui('contact.intro')}</p>
       <div className="contact-actions">
         {portfolio.contactLinkIds.map((id) => <PublicLink key={id} link={portfolio.links.find((link) => link.id === id)} button />)}
       </div>
