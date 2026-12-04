@@ -105,4 +105,4 @@ if errors:
     print("\n".join(errors))
     raise SystemExit(1)
 print(f"PASS: official working schemas; {len(requirements)} baseline IDs; {len(tests)} executed acceptance record(s); {len(catalogs['en'])} keys per locale; current documentation links.")
-print("Final release remains pending: consolidated locale review, Phase 04 quality/peer/AI evidence, supervision, deployment and final hand-in.")
+print("Final release remains pending: Phase 04 independent peer and remaining AI review evidence, supervision, deployment and final hand-in.")

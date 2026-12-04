@@ -3,9 +3,12 @@ import { launch } from '../frontend/node_modules/chrome-launcher/dist/index.js'
 import { mkdtempSync, mkdirSync, writeFileSync, rmSync } from 'node:fs'
 import { tmpdir, cpus, totalmem } from 'node:os'
 import { join } from 'node:path'
+import { parseArgs } from 'node:util'
+import { execFileSync } from 'node:child_process'
 
 const url = 'http://127.0.0.1:4173/'
-const output = new URL('../docs/evidence/phase04/performance/', import.meta.url)
+const { values } = parseArgs({ options: { output: { type: 'string', default: 'docs/evidence/phase04/performance/' } } })
+const output = new URL(`../${values.output.replace(/\/?$/, '/')}`, import.meta.url)
 mkdirSync(output, { recursive: true })
 const runs = []
 for (let number = 1; number <= 3; number++) {
@@ -43,7 +46,7 @@ for (let number = 1; number <= 3; number++) {
 }
 const median = values => [...values].sort((a,b)=>a-b)[1]
 const summary = {
-  candidate: 'Phase 03.1 application f733de1e075cde10a7789eab44eb300ef164b1cf with QA-only dependencies',
+  candidate: execFileSync('git', ['rev-parse', 'HEAD'], { encoding: 'utf8' }).trim(),
   url, method: 'Three fresh isolated Chrome profiles; storage reset enabled; simulated mobile Slow 4G and CPU throttling; no concurrent browser test run.',
   hardware: { arch: process.arch, cpu: cpus()[0].model, logicalCpus: cpus().length, memoryBytes: totalmem() },
   runs, medianScore: median(runs.map(run=>run.score)), medianLcpMs: median(runs.map(run=>run.lcpMs)),
