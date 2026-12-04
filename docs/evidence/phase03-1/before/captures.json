@@ -1,0 +1,103 @@
+{
+  "date": "2026-12-04",
+  "baseline": "14360be9b70116a88e41de9081298d764362722d",
+  "browser": "158.0.8127.89",
+  "states": [
+    {
+      "width": 1440,
+      "language": "en",
+      "theme": "light",
+      "headingTop": 177.765625,
+      "headerBottom": 82,
+      "occluded": false
+    },
+    {
+      "width": 1440,
+      "language": "en",
+      "theme": "dark",
+      "headingTop": 177.765625,
+      "headerBottom": 82,
+      "occluded": false
+    },
+    {
+      "width": 1440,
+      "language": "ru",
+      "theme": "light",
+      "headingTop": 177.046875,
+      "headerBottom": 82,
+      "occluded": false
+    },
+    {
+      "width": 1440,
+      "language": "ru",
+      "theme": "dark",
+      "headingTop": 177.046875,
+      "headerBottom": 82,
+      "occluded": false
+    },
+    {
+      "width": 1440,
+      "language": "kk",
+      "theme": "light",
+      "headingTop": 177.453125,
+      "headerBottom": 82,
+      "occluded": false
+    },
+    {
+      "width": 1440,
+      "language": "kk",
+      "theme": "dark",
+      "headingTop": 177.453125,
+      "headerBottom": 82,
+      "occluded": false
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "theme": "light",
+      "headingTop": 133.546875,
+      "headerBottom": 73.375,
+      "occluded": false
+    },
+    {
+      "width": 375,
+      "language": "en",
+      "theme": "dark",
+      "headingTop": 133.546875,
+      "headerBottom": 73.375,
+      "occluded": false
+    },
+    {
+      "width": 375,
+      "language": "ru",
+      "theme": "light",
+      "headingTop": 133.03125,
+      "headerBottom": 73.375,
+      "occluded": false
+    },
+    {
+      "width": 375,
+      "language": "ru",
+      "theme": "dark",
+      "headingTop": 133.03125,
+      "headerBottom": 73.375,
+      "occluded": false
+    },
+    {
+      "width": 375,
+      "language": "kk",
+      "theme": "light",
+      "headingTop": 132.796875,
+      "headerBottom": 73.375,
+      "occluded": false
+    },
+    {
+      "width": 375,
+      "language": "kk",
+      "theme": "dark",
+      "headingTop": 132.796875,
+      "headerBottom": 73.375,
+      "occluded": false
+    }
+  ]
+}

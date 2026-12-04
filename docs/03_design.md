@@ -26,8 +26,8 @@ Only portfolio.locale and portfolio.theme. Failed reads recover and failed write
 
 ## Design decisions and trade-offs
 
-Five original ADRs remain in [design traceability](design/DESIGN_TRACEABILITY.md). The December 4 update replaces the native select with buttons to satisfy actual browser checks, using extra header space.
+Five original ADRs and the owner-driven [ADR-006](design/decisions/ADR-006-owner-ui-refinement.md) remain in [design traceability](design/DESIGN_TRACEABILITY.md). The December 4 update replaces the native select with buttons to satisfy actual browser checks, using extra header space.
 
 ## Reused components
 
-[LICENSES.md](../LICENSES.md) records actual sources. Original illustrations and system fonts continue.
+[LICENSES.md](../LICENSES.md) records actual sources. Original inline UI icons and system fonts continue. Abstract illustrations are removed from the app; historical design files remain. The [current neutral visual system](design/DESIGN_SYSTEM.md) uses full-width headings and balanced grids. Privacy remains visible at its footer anchor.

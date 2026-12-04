@@ -13,7 +13,7 @@
 | tailwindcss 4.3.5 | https://github.com/tailwindlabs/tailwindcss | Upstream contributors | MIT. Retain included copyright and license notices. |
 | @tailwindcss/vite 4.3.5 | https://github.com/tailwindlabs/tailwindcss | Upstream contributors | MIT. Retain included copyright and license notices. |
 | @playwright/test 1.65.1 | https://github.com/microsoft/playwright | Upstream contributors | Apache-2.0. Retain included copyright and license notices. |
-| Original icons, circuit illustration and favicon | frontend/src/components/Visuals.tsx and frontend/public/favicon.svg | Portfolio author, created with Codex assistance | Original project work. No third-party asset copied. Project license not assigned. |
+| Original UI icons, monogram and favicon | frontend/src/components/Visuals.tsx and frontend/public/favicon.svg | Portfolio author, created with Codex assistance | Original project work. No third-party asset copied. Circuit art is removed from the current app and retained only as historical evidence. Project license not assigned. |
 | System fonts | Device-provided system-ui, Segoe UI, Noto Sans and Arial fallbacks | Platform and font vendors | No font files distributed. |
 | Diagram source and wireframes | docs/diagrams/ and docs/design/ | Portfolio author, created with Codex assistance | Original project work. |
 | Mermaid rendering tool | https://github.com/mermaid-js/mermaid | Mermaid contributors | MIT. Tool code is not redistributed. |

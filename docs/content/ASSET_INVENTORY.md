@@ -38,3 +38,9 @@ The upstream license files below were reviewed for the principal planned package
 ## Phase 03 current asset record
 
 The [root licenses table](../../LICENSES.md) records installed packages and original assets. The site distributes the actual license notices for its six runtime libraries. No photo, certificate scan, third-party icon package or downloadable font is used. Historical planned entries above are not claims of installed dependencies.
+
+## Phase 03.1 asset update
+
+Abstract circuit art is removed from runtime code and styles. Original inline hotel, code, book, community, award, service and Sun/Moon symbols replace it. Service names and explicit destination labels identify each contact; no third-party logo file or icon package is copied. Historical SVG concepts and initial screenshots are preserved as evidence. No dependency or font source changed.
+
+The current favicon is an original neutral BD monogram. The old green circuit favicon remains only in historical source/evidence.

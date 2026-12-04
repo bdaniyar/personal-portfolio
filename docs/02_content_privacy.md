@@ -10,7 +10,7 @@ The name, school, major, hobbies and participation text are owner supplied. Subm
 
 ## Permissions
 
-GitHub publication was confirmed during this exchange. Only the four requested projects are included. OqyAI links to its verified public demonstration. Its private team repository and the private StudyHub repository are not linked. The owner authorized the facts and public summaries; final translation review still controls release.
+GitHub publication was confirmed during this exchange. Only the four requested projects are included. OqyAI links to its verified public personal repository. Its private team repository and the private StudyHub repository are not linked. The owner authorized the facts and public summaries; final translation review still controls release.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 
@@ -18,4 +18,4 @@ Use the [existing assessment](privacy/ETHICAL_RISK_ASSESSMENT.md). The public tr
 
 ## Contact method
 
-The approved professional link is https://github.com/bdaniyar. No form or personal email is used.
+GitHub, LinkedIn, Telegram and the owner-authorized mailto email action are shown as four professional contacts. [Destinations](content/EXTERNAL_LINK_INVENTORY.md). No form or visitor-data collection is used.

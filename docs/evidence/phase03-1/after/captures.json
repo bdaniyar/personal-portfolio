@@ -1,0 +1,1591 @@
+{
+  "date": "2026-12-04",
+  "url": "http://127.0.0.1:4173/",
+  "browser": "158.0.8127.89",
+  "states": [
+    {
+      "width": 1440,
+      "height": 900,
+      "language": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 1440,
+      "pageHeight": 5281,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "language": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 1440,
+      "pageHeight": 5281,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "language": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 1440,
+      "pageHeight": 5374,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "language": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 1440,
+      "pageHeight": 5374,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "language": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 1440,
+      "pageHeight": 5401,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1440,
+      "height": 900,
+      "language": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 1440,
+      "pageHeight": 5401,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "language": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 1024,
+      "pageHeight": 5247,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "language": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 1024,
+      "pageHeight": 5247,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "language": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 1024,
+      "pageHeight": 5320,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "language": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 1024,
+      "pageHeight": 5320,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "language": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 1024,
+      "pageHeight": 5370,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 1024,
+      "height": 900,
+      "language": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 1024,
+      "pageHeight": 5370,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "language": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 768,
+      "pageHeight": 5463,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "language": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 768,
+      "pageHeight": 5463,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "language": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 768,
+      "pageHeight": 5725,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "language": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 768,
+      "pageHeight": 5725,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "language": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 768,
+      "pageHeight": 5681,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 768,
+      "height": 900,
+      "language": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 768,
+      "pageHeight": 5681,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "language": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 390,
+      "pageHeight": 8479,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "language": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 390,
+      "pageHeight": 8479,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "language": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 390,
+      "pageHeight": 8775,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "language": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 390,
+      "pageHeight": 8775,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "language": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 390,
+      "pageHeight": 8878,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 390,
+      "height": 900,
+      "language": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 390,
+      "pageHeight": 8878,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 900,
+      "language": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 375,
+      "pageHeight": 8613,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 900,
+      "language": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 375,
+      "pageHeight": 8613,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 900,
+      "language": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 375,
+      "pageHeight": 8966,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 900,
+      "language": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 375,
+      "pageHeight": 8966,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 900,
+      "language": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 375,
+      "pageHeight": 9012,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 375,
+      "height": 900,
+      "language": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 375,
+      "pageHeight": 9012,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "language": "en",
+      "theme": "light",
+      "lang": "en",
+      "pageWidth": 320,
+      "pageHeight": 9092,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "language": "en",
+      "theme": "dark",
+      "lang": "en",
+      "pageWidth": 320,
+      "pageHeight": 9092,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 198
+        },
+        {
+          "marker": "projects",
+          "textLength": 1769
+        },
+        {
+          "marker": "education",
+          "textLength": 152
+        },
+        {
+          "marker": "subjects",
+          "textLength": 765
+        },
+        {
+          "marker": "activities",
+          "textLength": 203
+        },
+        {
+          "marker": "plans",
+          "textLength": 224
+        },
+        {
+          "marker": "contact",
+          "textLength": 150
+        },
+        {
+          "marker": "privacy",
+          "textLength": 259
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "language": "ru",
+      "theme": "light",
+      "lang": "ru",
+      "pageWidth": 320,
+      "pageHeight": 9659,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "language": "ru",
+      "theme": "dark",
+      "lang": "ru",
+      "pageWidth": 320,
+      "pageHeight": 9659,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 220
+        },
+        {
+          "marker": "projects",
+          "textLength": 1767
+        },
+        {
+          "marker": "education",
+          "textLength": 163
+        },
+        {
+          "marker": "subjects",
+          "textLength": 708
+        },
+        {
+          "marker": "activities",
+          "textLength": 182
+        },
+        {
+          "marker": "plans",
+          "textLength": 214
+        },
+        {
+          "marker": "contact",
+          "textLength": 157
+        },
+        {
+          "marker": "privacy",
+          "textLength": 239
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "language": "kk",
+      "theme": "light",
+      "lang": "kk",
+      "pageWidth": 320,
+      "pageHeight": 9866,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    },
+    {
+      "width": 320,
+      "height": 900,
+      "language": "kk",
+      "theme": "dark",
+      "lang": "kk",
+      "pageWidth": 320,
+      "pageHeight": 9866,
+      "regions": [
+        {
+          "marker": "intro",
+          "textLength": 214
+        },
+        {
+          "marker": "projects",
+          "textLength": 1833
+        },
+        {
+          "marker": "education",
+          "textLength": 146
+        },
+        {
+          "marker": "subjects",
+          "textLength": 737
+        },
+        {
+          "marker": "activities",
+          "textLength": 186
+        },
+        {
+          "marker": "plans",
+          "textLength": 244
+        },
+        {
+          "marker": "contact",
+          "textLength": 160
+        },
+        {
+          "marker": "privacy",
+          "textLength": 242
+        }
+      ],
+      "errors": []
+    }
+  ]
+}

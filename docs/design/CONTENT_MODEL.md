@@ -11,14 +11,14 @@ These field contracts began in Phase 01 and now describe the implemented TypeScr
 | Profile | `id`, `displayNameKey`, `titleKey`, `introductionKey`, `aboutKey`, `studySummaryKey`, `focusKeys[]` | `wordmarkKey` falls back to the display name. `portraitId` uses no portrait when absent. |
 | Project | `id`, `titleKey`, `summaryKey`, `purposeKey`, `contributionKey`, `technologyIds[]` | `status` uses an approved value from `active`, `archived`, `prototype`, `implemented`, `working` or `private` with a localized label. Withhold it if unconfirmed. `mediaId`, `repositoryLinkId`, `demoLinkId` and `highlightKeys[]` can each be absent. |
 | Technology | `id`, `name` | Translate only if the owner has approved a meaningful localized form. Product names normally remain unchanged. |
-| Skill | `id`, `category`, one of `nameKey` or `technologyId` | `summaryKey`, `projectIds[]`. Categories are languages, backend, databases, caching and jobs, DevOps and tools, testing and AI integration. Hide categories without approved entries. |
+| Skill | `id`, `category`, one of `nameKey` or `technologyId` | `summaryKey`, `projectIds[]`. Six categories are languages, backend, data, infrastructure, testing and AI. Hide categories without approved entries. |
 | Education | `id`, `kind`, `institutionKey` | `majorKey` required for KBTU, `startDate`, `endDate`, `summaryKey`. The published list requires a KBTU entry and the previous high school, using verified names. |
 | Learning entry | `id`, `titleKey`, `descriptionKey`, `practicalKnowledgeKeys[]`, `status` (completed, current or learning-area) | `projectId`. The December 4 update permits verified previously studied topics and explicitly current courses. |
 | Achievement | `id`, `titleKey`, `descriptionKey` | `date`, `awardTextKey`, `publicLinkId`. Only approved text for certificates. Keep scans private. |
-| Activity | `id`, `kind`, `titleKey`, `descriptionKey` | `roleKey`, `resultKey`, `date`, `publicLinkId`. Verify event details and contributor permission where applicable. |
+| Activity | `id`, `kind`, `titleKey`, `descriptionKey` | `roleKey`, `resultKey`, `date`, `publicLinkId`, `achievementId` (validated certificate reference). Verify event details and contributor permission where applicable. |
 | Interest | `id`, `kind` (personal or professional), `titleKey` | `descriptionKey`. Keep at least one approved hobby for release. |
 | Future plan | `id`, `kind` (career or learning), `descriptionKey` | `titleKey`. Phrase goals as future plans. |
-| Professional link | `id`, `kind`, `labelKey`, `href` | `contextKey` when a link needs a more specific accessible name. Use approved HTTPS destinations or an approved professional `mailto:` address. Contact needs at least one working approved destination. |
+| Professional link | `id`, `kind`, `labelKey`, `href` | `contextKey` when a link needs a more specific accessible name; `detailKey` for the displayed username or address. Kinds include Telegram. Use approved HTTPS destinations or an approved professional `mailto:` address. Contact needs at least one working approved destination. |
 | Media asset | `id`, local imported asset, `width`, `height`, `purpose` (informative or decorative) | `altKey` required for informative media, empty alternative for decorative media. `captionKey`, `creditKey` where useful or required. Track source, license and permissions in the inventory. |
 
 ## Approval, validation and fallback
@@ -31,3 +31,7 @@ These field contracts began in Phase 01 and now describe the implemented TypeScr
 ## December 4 implementation update
 
 The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.
+
+## Phase 03.1 display selection
+
+Six selected learning records are shown, grouped by study status. Participation and certificate records remain distinct but are joined once per event by achievementId. Four authorized contacts use detailKey and approved destinations. The final approvedLocales list remains empty pending actual consolidated review.

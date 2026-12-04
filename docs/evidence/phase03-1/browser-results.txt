@@ -1,0 +1,21 @@
+Actual final Chrome run, 2026-12-04
+Command (frontend/): PLAYWRIGHT_CHANNEL=chrome npx playwright test --reporter=line
+
+[1/17] tests/portfolio.smoke.spec.ts:9:1 › the static review renders, opens a direct fragment, and navigates each section
+[2/17] tests/portfolio.smoke.spec.ts:42:1 › the small mobile menu supports skip, keyboard navigation, dismissal and heading focus
+[3/17] tests/portfolio.smoke.spec.ts:67:1 › all three languages update text and metadata, preserve the section and persist
+[4/17] tests/portfolio.smoke.spec.ts:99:1 › theme follows the system, remembers an explicit choice, and respects reduced motion
+[5/17] tests/portfolio.smoke.spec.ts:119:1 › invalid stored preference values use supported defaults
+[6/17] tests/portfolio.smoke.spec.ts:132:1 › blocked storage keeps language and theme controls usable and localizes the status
+[7/17] tests/portfolio.smoke.spec.ts:151:1 › content and controls fit from 320px to large desktop in every locale
+[8/17] tests/refinement.spec.ts:13:3 › refined grids, direct fragment and theme actions at 320px in every locale and theme
+[9/17] tests/refinement.spec.ts:13:3 › refined grids, direct fragment and theme actions at 375px in every locale and theme
+[10/17] tests/refinement.spec.ts:13:3 › refined grids, direct fragment and theme actions at 390px in every locale and theme
+[11/17] tests/refinement.spec.ts:13:3 › refined grids, direct fragment and theme actions at 768px in every locale and theme
+[12/17] tests/refinement.spec.ts:13:3 › refined grids, direct fragment and theme actions at 1024px in every locale and theme
+[13/17] tests/refinement.spec.ts:13:3 › refined grids, direct fragment and theme actions at 1440px in every locale and theme
+[14/17] tests/refinement.spec.ts:70:1 › approved contact destinations, project links and keyboard actions stay usable
+[15/17] tests/teacher.spec.ts:9:3 › official markers, local assets and languages at 375px
+[16/17] tests/teacher.spec.ts:9:3 › official markers, local assets and languages at 1440px
+[17/17] tests/teacher.spec.ts:56:1 › 375px menu marker opens visible navigation and escapes to its trigger
+17 passed (14.1s)

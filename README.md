@@ -9,13 +9,14 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 ## Links
 
 - [Repository](https://github.com/bdaniyar/tsis01-24B031718)
-- [Phase 03 review and actual checks](docs/phase-03/VERIFICATION_RESULTS.md)
+- [Current Phase 03.1 review and actual checks](docs/phase-03-1/VERIFICATION_RESULTS.md)
+- [Historical Phase 03 checks](docs/phase-03/VERIFICATION_RESULTS.md)
 - [Full content for one owner review](docs/content/OWNER_REVIEW_DRAFT.md)
 - [Sources and licenses](LICENSES.md)
 
 ## Scope
 
-A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Owner-supplied facts and contributions are populated. Final translation review, comprehensive testing, peer review, hosting and submission remain pending.
+A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Final translation review, comprehensive testing, peer review, hosting and submission remain pending.
 
 ## How to run
 
@@ -35,6 +36,7 @@ Open http://127.0.0.1:5173/. This is the consolidated content review.
 | npm run preview:review | Serve the review at http://127.0.0.1:4173/. |
 | PLAYWRIGHT_CHANNEL=chrome npm run test:smoke | Run retained Phase 02 flows, adapted to real language buttons and content. |
 | PLAYWRIGHT_CHANNEL=chrome npm run test:teacher | Run the new official marker and 375px compatibility suite. |
+| cd frontend && PLAYWRIGHT_CHANNEL=chrome npx playwright test | Run all 17 retained and refinement scenarios. |
 | npm run check:submission | Validate schemas, IDs, evidence paths and phase status. |
 | npm run build | Validate owner-approved content and final locale review, then promote static files to root src/. Incomplete approval blocks output. |
 

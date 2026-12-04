@@ -1,0 +1,28 @@
+{
+  "date": "2026-12-04",
+  "browser": "158.0.8127.89",
+  "links": [
+    {
+      "url": "https://github.com/bdaniyar",
+      "error": "TimeoutError",
+      "finalURL": "about:blank"
+    },
+    {
+      "url": "https://github.com/bdaniyar/oqyai",
+      "error": "TimeoutError",
+      "finalURL": "about:blank"
+    },
+    {
+      "url": "https://www.linkedin.com/in/bdaniyar/",
+      "status": 999,
+      "finalURL": "https://www.linkedin.com/in/bdaniyar",
+      "title": ""
+    },
+    {
+      "url": "https://t.me/brdaniyar",
+      "status": 200,
+      "finalURL": "https://t.me/brdaniyar",
+      "title": "Telegram: Contact @brdaniyar"
+    }
+  ]
+}
