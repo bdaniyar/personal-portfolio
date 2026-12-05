@@ -36,6 +36,7 @@ export function App() {
     if (!query) return
     const update = () => setPreferredTheme(query.matches ? 'dark' : 'light')
     query.addEventListener('change', update)
+    update()
     return () => query.removeEventListener('change', update)
   }, [])
 
