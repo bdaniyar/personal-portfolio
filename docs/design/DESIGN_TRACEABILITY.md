@@ -1,6 +1,6 @@
 # Design traceability matrix
 
-This matrix preserves the Phase 00 links between requirements, stories, acceptance criteria and tests. Tests listed together for a shared criterion remain linked. The design responses are proposed. TC-10 has a local PASS; the other 22 complete acceptance tests remain `NOT_RUN` in the [test plan](../testing/TEST_PLAN.md).
+This matrix preserves the Phase 00 links between requirements, stories, acceptance criteria and tests. Tests listed together for a shared criterion remain linked. The table preserves the Phase 01 design snapshot; its proposed components are historical planning, not current execution status. The [current test plan](../testing/TEST_PLAN.md) and [Phase 04.4 report](../phase-04-4/REVIEW_REPORT.md) record 17 PASS / 0 FAIL / 6 PENDING complete cases. Historical wireframes, ADRs and execution reports remain intact.
 
 | Requirement | User stories | Acceptance criteria | Planned components | Design response | Design evidence | ADRs | Existing planned tests |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -39,4 +39,4 @@ The official guide supersedes the language-select design with visible pressed-st
 
 ## Phase 03.1 owner-feedback refinement
 
-[ADR-006](decisions/ADR-006-owner-ui-refinement.md) and the [current design system](DESIGN_SYSTEM.md) supersede the historical component layout and color choices above. All requirement, story and criterion IDs remain. New local regression probes cover equal card rows, selected content, approved contact destinations, action-based theme controls and direct-fragment clearance in all six viewport sizes. Full Phase 04 acceptance remains pending.
+[ADR-006](decisions/ADR-006-owner-ui-refinement.md) and the [current design system](DESIGN_SYSTEM.md) supersede the historical component layout and color choices above. All requirement, story and criterion IDs remain. New local regression probes cover equal card rows, selected content, approved contact destinations, action-based theme controls and direct-fragment clearance in all six viewport sizes. Current execution status belongs to the test plan linked above; peer, missing browser/device and hosted portions remain pending.

@@ -1,0 +1,8 @@
+{
+  "scope": "One supported installed Firefox headless retry during Phase 04.2",
+  "browserRevision": 1572,
+  "launchSucceeded": false,
+  "observedError": "Could not find profile folder",
+  "privateOriginalSHA256": "1d254cb749ad8b9b9d8c195d1877b417ac731351d0bb42a633174b7bed973f85",
+  "disposition": "Environment unavailable; no Firefox app compatibility claim; no identical repeated retries."
+}

@@ -1,0 +1,34 @@
+{
+  "configuration": "App-scoped macOS AppleKeyboardUIMode=2; restored after probe",
+  "states": [
+    {
+      "key": "Tab",
+      "active": {
+        "tag": "BUTTON",
+        "text": "One"
+      }
+    },
+    {
+      "key": "Tab",
+      "active": {
+        "tag": "BUTTON",
+        "text": "Two"
+      }
+    },
+    {
+      "key": "Tab",
+      "active": {
+        "tag": "BODY",
+        "text": "SkipOneTwoTarget"
+      }
+    },
+    {
+      "key": "Shift+Tab",
+      "active": {
+        "tag": "BUTTON",
+        "text": "Two"
+      }
+    }
+  ],
+  "applicationSkip": false
+}

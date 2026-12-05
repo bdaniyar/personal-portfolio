@@ -1,6 +1,6 @@
 # ADR-006 — Refine the portfolio from owner usability feedback
 
-Status: Implemented under the owner’s Phase 03.1 instructions. Teacher feedback and final translation approval remain pending.
+Status: Implemented under the owner’s Phase 03.1 instructions. Teacher feedback remains pending. The owner subsequently approved current EN/RU/KK publication in Phase 04.2; no separate native-speaker review is claimed.
 
 Context: The owner inspected the local portfolio and found the green palette, abstract illustrations, long project text, repeated event content and split heading columns distracting. The request also authorizes four professional contacts and the newly public personal OqyAI repository.
 

@@ -1,0 +1,50 @@
+{
+  "scope": "Sanitized summary derived from actual private Playwright JSON. No retries or hidden exclusions.",
+  "privateOriginalSHA256": "ec459b8b4e7044d1a867c700b595db92d0e07b2bc899bbcff2484d3cbbf072dd",
+  "stats": {
+    "startTime": "2026-12-04T17:25:56.766Z",
+    "duration": 20506.494,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 320px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4022,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 320px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4559,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 390px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3903,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 390px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4076,
+      "errors": []
+    }
+  ]
+}

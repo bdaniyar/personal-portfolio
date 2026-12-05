@@ -1,27 +1,33 @@
 # Acceptance test ID mapping
 
-Official IDs reserve one execution per criterion. T-13 records the actual local persistence execution; other rows remain planned. Extra checker probes use the Phase 03 report.
+T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current executed local results (16 PASS, 0 FAIL). T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The three pending composite criteria remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
 
 | Official ID | Criterion | Original tests | Status |
 | --- | --- | --- | --- |
-| T-01 | AC-01 | TC-02 | Planned |
-| T-02 | AC-02 | TC-03 | Planned |
-| T-03 | AC-03 | TC-04 | Planned |
-| T-04 | AC-04 | TC-04 | Planned |
-| T-05 | AC-05 | TC-05 | Planned |
-| T-06 | AC-06 | TC-06, TC-19, TC-23 | Planned |
-| T-07 | AC-07 | TC-04 | Planned |
-| T-08 | AC-08 | TC-06, TC-21, TC-23 | Planned |
-| T-09 | AC-09 | TC-01, TC-02, TC-11 | Planned |
-| T-10 | AC-10 | TC-09, TC-22 | Planned |
-| T-11 | AC-11 | TC-08, TC-22 | Planned |
-| T-12 | AC-12 | TC-07, TC-22 | Planned |
-| T-13 | AC-13 | TC-10 | PASS · local review, December 4 |
-| T-14 | AC-14 | TC-01, TC-12 | Planned |
-| T-15 | AC-15 | TC-14 | Planned |
-| T-16 | AC-16 | TC-12, TC-13 | Planned |
-| T-17 | AC-17 | TC-15 | Planned |
-| T-18 | AC-18 | TC-16, TC-17 | Planned |
-| T-19 | AC-19 | TC-18, TC-19, TC-20, TC-21 | Planned |
+| T-01 | AC-01 | TC-02 | PASS · local candidate |
+| T-02 | AC-02 | TC-03 | PASS · local candidate |
+| T-03 | AC-03 | TC-04 | PASS · local candidate |
+| T-04 | AC-04 | TC-04 | PASS · local candidate |
+| T-05 | AC-05 | TC-05 | PASS · local candidate |
+| T-06 | AC-06 | TC-06, TC-19, TC-23 | PASS · local candidate |
+| T-07 | AC-07 | TC-04 | PASS · local candidate |
+| T-08 | AC-08 | TC-06, TC-21, TC-23 | PENDING · absent from CSV |
+| T-09 | AC-09 | TC-01, TC-02, TC-11 | PASS · local candidate |
+| T-10 | AC-10 | TC-09, TC-22 | PASS · local candidate |
+| T-11 | AC-11 | TC-08, TC-22 | PASS · local candidate |
+| T-12 | AC-12 | TC-07, TC-22 | PASS · local candidate |
+| T-13 | AC-13 | TC-10 | PASS · local candidate |
+| T-14; latest T-24 | AC-14 | TC-01, TC-12 and debugging traversal | PASS latest; historical T-14 FAIL retained |
+| T-15 | AC-15 | TC-14 | PASS · local candidate |
+| T-16 | AC-16 | TC-12, TC-13 | PASS · local candidate |
+| T-17 | AC-17 | TC-15 | PASS · local candidate |
+| T-18 | AC-18 | TC-16, TC-17 | PENDING · absent from CSV |
+| T-19 | AC-19 | TC-18, TC-19, TC-20, TC-21 | PENDING · absent from CSV |
 
-The official tests.csv contains executed acceptance records only. One local review record is present. TC-10 is PASS for the executed persistence behavior; the other 22 baseline tests remain NOT_RUN until their complete criteria are checked. Final production acceptance is pending.
+T-20 through T-23 retain the actual Phase 04.1 supplemental executions. T-24 records the AC-14 retest; T-25 through T-30 record actual accessibility, production security, clean production build, owner approval, production performance and narrow production privacy checks. Empty ac_id for extras follows the official guide.
+
+T-31–33 add actual Phase 04.3 menu-mode, render/content-preservation and clean-production regression evidence.
+
+T-34–39 append genuine Phase 04.4 focus/status/date/binary-checker/final-regression/performance executions.
+
+The CSV has 36 historical/executed records: 35 PASS and the retained historical T-14 FAIL. This is not 36 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-4/REVIEW_REPORT.md).

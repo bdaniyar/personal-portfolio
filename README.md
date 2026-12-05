@@ -1,6 +1,6 @@
 # TSIS #01 personal website
 
-Boranov Daniyar’s professional portfolio for Python backend development and the KBTU Software Engineering assignment. The public content covers projects, education, selected coursework, skills, participation certificates, interests, plans and GitHub contact in kk, ru and en.
+Boranov Daniyar’s professional portfolio for Python backend development and the KBTU Software Engineering assignment. The public content covers projects, education, selected coursework, skills, participation certificates, interests, plans and four approved professional contacts in kk, ru and en.
 
 ## Student
 
@@ -9,18 +9,23 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 ## Links
 
 - [Repository](https://github.com/bdaniyar/tsis01-24B031718)
+- [Current Phase 04.4 independent review and readiness](docs/phase-04-4/REVIEW_REPORT.md)
+- [Phase 05 deployment handoff](docs/phase-04-4/DEPLOYMENT_HANDOFF.md)
+- [Historical Phase 04.3 refactoring and regression](docs/phase-04-3/REFACTORING_REPORT.md)
+- [Historical Phase 04.2 debugging](docs/phase-04-2/VERIFICATION_RESULTS.md)
+- [Historical Phase 04.1 testing](docs/phase-04/VERIFICATION_RESULTS.md)
 - [Current Phase 03.1 review and actual checks](docs/phase-03-1/VERIFICATION_RESULTS.md)
 - [Historical Phase 03 checks](docs/phase-03/VERIFICATION_RESULTS.md)
-- [Full content for one owner review](docs/content/OWNER_REVIEW_DRAFT.md)
+- [Owner-approved content preview](docs/content/OWNER_REVIEW_DRAFT.md)
 - [Sources and licenses](LICENSES.md)
 
 ## Scope
 
-A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Final translation review, comprehensive testing, peer review, hosting and submission remain pending.
+A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Phase 04.2 fixes and real owner EN/RU/KK publication approval are recorded; both interface defects remain verified fixed. Phase 04.3 aligns menu state, centralizes static lookups and scopes Tailwind source scanning without changing approved presentation. Production builds and reproduces locally. Phase 04.4 preserves a genuine independent read-only review, implements verified corrections and records delegated decisions. Human peer testing, missing browser/device checks, teacher supervision, hosting and final submission remain pending.
 
 ## How to run
 
-Use Node 22.12+ and npm.
+Use Node 22.19+ and npm (Lighthouse’s minimum; actual tested Node 22.22.0).
 
 ```sh
 npm --prefix frontend ci
@@ -34,25 +39,30 @@ Open http://127.0.0.1:5173/. This is the consolidated content review.
 | npm run typecheck | Check TypeScript and test sources. |
 | npm run build:review | Build local review files under frontend/dist-review/. |
 | npm run preview:review | Serve the review at http://127.0.0.1:4173/. |
-| PLAYWRIGHT_CHANNEL=chrome npm run test:smoke | Run retained Phase 02 flows, adapted to real language buttons and content. |
-| PLAYWRIGHT_CHANNEL=chrome npm run test:teacher | Run the new official marker and 375px compatibility suite. |
-| cd frontend && PLAYWRIGHT_CHANNEL=chrome npx playwright test | Run all 17 retained and refinement scenarios. |
+| npm run test:smoke -- --project=chrome | Run retained smoke flows in installed Chrome. |
+| npm run test:teacher -- --project=chrome | Run official marker and 375px compatibility checks in Chrome. |
+| npm run test:quality -- --project=chrome --project=webkit | Run all 44 current scenarios per selected engine; Chrome/WebKit pass with native platform keyboard shortcuts. |
+| npm run test:quality | Attempt all three configured engines; Firefox could not launch in the recorded environment. |
+| PORTFOLIO_TEST_TARGET=production npm run test:quality -- --project=chrome --project=webkit | Build and test actual root static production output on a test-managed server. |
+| node scripts/measure-performance.mjs --output .private/next-performance | Measure three cold mobile runs against the identifiable static candidate on 4173; choose a new output path to retain older reports. |
+| python3 scripts/audit-source.py --output .private/next-source-audit.json | Run the bounded public source/history/archive privacy scan; preserve historical report paths. |
+| python3 -m unittest discover -s scripts/tests -v | Exercise real submission/privacy checkers in an isolated local clone; synthetic assets never enter the site. |
 | npm run check:submission | Validate schemas, IDs, evidence paths and phase status. |
 | npm run build | Validate owner-approved content and final locale review, then promote static files to root src/. Incomplete approval blocks output. |
 
-Playwright can use installed Chrome as above, or its Chromium installed through `cd frontend && npx playwright install chromium`.
+The configured Chrome project uses installed Chrome. Install the other engines with `cd frontend && npx playwright install firefox webkit`. The test runner starts its own static server and needs port 4173 free; stop a manually running preview first. Mobile widths use desktop emulation. [Actual commands and environment limits](docs/phase-04-4/REVIEW_REPORT.md) distinguish recorded failures from missing environments.
 
 ## Repository map
 
 | Path | Purpose |
 | --- | --- |
 | frontend/ | Editable application, public assets, package lock and browser tests |
-| src/ | Final static upload layout. Production entry pending approval. |
+| src/ | Validated static production candidate; generated with npm run build; not deployed. |
 | docs/01_requirements.md through docs/08_checkpoints.md | Official working sources |
 | docs/requirements.csv, docs/tests.csv | Exact machine-readable schemas |
 | docs/design/, docs/diagrams/ | Detailed design, editable UML, sitemap and wireframes |
 | docs/evidence/ | Public-safe screenshots, redacted initial prompt and original source snapshot |
-| ai/ | Recovered real exchanges and explicitly pending future exchange templates |
+| ai/ | Nine genuine exchanges covering all six required activity categories |
 | submission/ | Text hand-in drafts. Final PDFs and slides follow testing and deployment. |
 
 The actual platform is OpenAI Codex. A shareable public project URL is unavailable and needs teacher clarification. The original source tag is `v0.1.0-initial-ai-generated`. The final `v1.0` tag is reserved for submission.

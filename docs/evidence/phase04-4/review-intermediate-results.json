@@ -1,0 +1,635 @@
+{
+  "privateOriginalSHA256": "5ddc66f004bd9e2f9291dea9405b4961229caeb73e237d9ba595d878a4a90a32",
+  "stats": {
+    "startTime": "2026-12-04T20:31:26.299Z",
+    "duration": 147288.785,
+    "expected": 85,
+    "skipped": 0,
+    "unexpected": 3,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 7535,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4026,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 320px in all locales",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 3989,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 320px in all locales",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4151,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 3865,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4026,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 390px in all locales",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 3844,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 390px in all locales",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4053,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 908,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 877,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 340,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 418,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 760,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 814,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 956,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1103,
+      "errors": []
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1094,
+      "errors": []
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1189,
+      "errors": []
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1092,
+      "errors": []
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1100,
+      "errors": []
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 9599,
+      "errors": []
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 10429,
+      "errors": []
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1647,
+      "errors": []
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1266,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 308,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 379,
+      "errors": []
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 319,
+      "errors": []
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 374,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 995,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1296,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 325,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 418,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 4,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1364,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "browser": "webkit",
+      "status": "failed",
+      "durationMs": 5395,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  locator('#projects-heading')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" locator('#projects-heading') with timeout 5000ms\n  - waiting for locator('#projects-heading')\n    14 × locator resolved to <h2 tabindex=\"-1\" id=\"projects-heading\" data-section-heading=\"true\">Selected projects</h2>\n       - unexpected value \"inactive\"\n\n\n  49 |       await page.keyboard.press('Space')\n  50 |       await page.locator('#compact-sections a[href=\"#projects\"]').click()\n> 51 |       await expect(page.locator('#projects-heading')).toBeFocused()\n     |                                                       ^\n  52 |       const heading = await page.locator('#projects-heading').boundingBox()\n  53 |       const header = await page.locator('header').boundingBox()\n  54 |       expect(heading!.y).toBeGreaterThanOrEqual(header!.height)\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 420,
+      "errors": []
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 728,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 3161,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4144,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across text size changes",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1773,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across text size changes",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 2481,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across viewport changes",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1811,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across viewport changes",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 2328,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across container size changes",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1796,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across container size changes",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 2010,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1028,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1050,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 336,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "browser": "webkit",
+      "status": "failed",
+      "durationMs": 5350,
+      "errors": [
+        "Error: expect(page).toHaveURL(expected) failed\n\nExpected pattern: /#learning$/\nReceived string:  \"http://127.0.0.1:4173/#main\"\nTimeout: 5000ms\n\nCall log:\n  - Expect \"toHaveURL\" with timeout 5000ms\n    14 × locator resolved to <html lang=\"en\" data-theme=\"light\">…</html>\n       - unexpected value \"http://127.0.0.1:4173/#main\"\n\n\n  61 |   await page.keyboard.press('Enter')\n  62 |   await page.locator('#compact-sections a[href=\"#learning\"]').click()\n> 63 |   await expect(page).toHaveURL(/#learning$/)\n     |                      ^\n  64 |   await expect(page.locator('#learning-heading')).toBeFocused()\n  65 |   await expect(page.locator('#compact-sections')).toBeHidden()\n  66 | })\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 435,
+      "errors": []
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 678,
+      "errors": []
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 243,
+      "errors": []
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 343,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 229,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 283,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 280,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 291,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 879,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1145,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 800,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 972,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 786,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 929,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 785,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 969,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 801,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 945,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 789,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 929,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 820,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 974,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 205,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 277,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 375px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1108,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 375px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1274,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 1440px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 997,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 1440px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1070,
+      "errors": []
+    },
+    {
+      "title": "IR-044-02 every supported learning status renders exactly once in an isolated fixture",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 273,
+      "errors": []
+    },
+    {
+      "title": "IR-044-02 every supported learning status renders exactly once in an isolated fixture",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 272,
+      "errors": []
+    },
+    {
+      "title": "IR-044-05 impossible calendar dates fail the gate and never normalize into another date",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 34,
+      "errors": []
+    },
+    {
+      "title": "IR-044-05 impossible calendar dates fail the gate and never normalize into another date",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 17,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1065,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1114,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1075,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1150,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 276,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "browser": "webkit",
+      "status": "failed",
+      "durationMs": 5303,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  locator('#education-heading')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" locator('#education-heading') with timeout 5000ms\n  - waiting for locator('#education-heading')\n    14 × locator resolved to <h2 tabindex=\"-1\" id=\"education-heading\" data-section-heading=\"true\">Education</h2>\n       - unexpected value \"inactive\"\n\n\n  64 |   await expect(menu).toHaveAttribute('aria-expanded','true')\n  65 |   await page.locator('#compact-sections a[href=\"#education\"]').click()\n> 66 |   await expect(page.locator('#education-heading')).toBeFocused()\n     |                                                    ^\n  67 |   await menu.click()\n  68 |   await page.keyboard.press('Escape')\n  69 |   await expect(menu).toBeFocused()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    }
+  ]
+}

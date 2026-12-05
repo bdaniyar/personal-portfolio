@@ -19,7 +19,9 @@ for (const width of [375,1440]) {
     for (const locale of locales) {
       const button = page.getByTestId('lang-'+locale)
       await expect(button).toHaveText(locale.toUpperCase())
-      await button.click()
+      // Preserve the focus requirement through real keyboard activation across engines.
+      await button.focus()
+      await page.keyboard.press('Space')
       await expect(button).toBeFocused()
       await expect(button).toHaveAttribute('aria-pressed','true')
       await expect(page.locator('html')).toHaveAttribute('lang',locale)

@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "outcomes": [
+    {
+      "url": "https://github.com/bdaniyar",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar",
+      "title": "bdaniyar (Daniyar) · GitHub"
+    },
+    {
+      "url": "https://github.com/bdaniyar/hotel-booking-api",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/hotel-booking-api",
+      "title": "GitHub - bdaniyar/hotel-booking-api · GitHub"
+    },
+    {
+      "url": "https://github.com/bdaniyar/interview-trainer",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/interview-trainer",
+      "title": "GitHub - bdaniyar/interview-trainer: Pythoria — interactive Python Backend interview trainer built with FastAPI, React, and PostgreSQL. Features isolated Docker sandboxes, SQL transaction labs, Monaco editor, and automated pytest grading. · GitHub"
+    },
+    {
+      "url": "https://github.com/bdaniyar/oqyai",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/oqyai",
+      "title": "GitHub - bdaniyar/oqyai: Órleu Hack 2026 — Adaptive AI Learning Platform · GitHub"
+    },
+    {
+      "url": "https://www.linkedin.com/in/bdaniyar/",
+      "status": 999,
+      "finalURL": "https://www.linkedin.com/in/bdaniyar",
+      "title": ""
+    },
+    {
+      "url": "https://t.me/brdaniyar",
+      "status": 200,
+      "finalURL": "https://t.me/brdaniyar",
+      "title": "Telegram: Contact @brdaniyar"
+    }
+  ]
+}

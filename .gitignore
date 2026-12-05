@@ -18,6 +18,7 @@ secrets.json
 node_modules/
 dist/
 coverage/
+__pycache__/
 playwright-report/
 test-results/
 tmp/

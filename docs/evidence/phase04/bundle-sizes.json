@@ -1,0 +1,25 @@
+{
+  "scope": "Local review assets; gzip estimates are not measured server transfer sizes",
+  "assets": {
+    "index.html": {
+      "bytes": 736,
+      "gzipEstimateBytes": 413
+    },
+    "THIRD_PARTY_NOTICES.txt": {
+      "bytes": 7048,
+      "gzipEstimateBytes": 974
+    },
+    "favicon.svg": {
+      "bytes": 307,
+      "gzipEstimateBytes": 233
+    },
+    "assets/index-BE86wuDB.css": {
+      "bytes": 15267,
+      "gzipEstimateBytes": 4362
+    },
+    "assets/index-C4WdYkHp.js": {
+      "bytes": 347828,
+      "gzipEstimateBytes": 105611
+    }
+  }
+}

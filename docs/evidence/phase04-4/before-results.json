@@ -1,0 +1,49 @@
+{
+  "privateOriginalSHA256": "b04c927ac2435e8e572195ee07bd3dfe79310bf7b3e4a4894f6c303dd9e59911",
+  "stats": {
+    "startTime": "2026-12-04T20:29:29.910Z",
+    "duration": 33718.379,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 4,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 375px",
+      "browser": "chrome",
+      "status": "failed",
+      "durationMs": 6305,
+      "errors": [
+        "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  getByTestId('menu')\nExpected: \"false\"\nReceived: \"true\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" getByTestId('menu') with timeout 5000ms\n  - waiting for getByTestId('menu')\n    14 × locator resolved to <button type=\"button\" aria-label=\"Menu\" data-testid=\"menu\" aria-expanded=\"true\" aria-controls=\"compact-sections\" class=\"control disclosure-button\">…</button>\n       - unexpected value \"true\"\n\n\n  36 |         const next = compact ? page.locator('.hero-actions a[href=\"#projects\"]') : page.getByTestId('lang-en')\n  37 |         await expect(next).toBeFocused()\n> 38 |         await expect(trigger).toHaveAttribute('aria-expanded', 'false')\n     |                               ^\n  39 |         await expect(panel).toBeHidden()\n  40 |         expect(await next.evaluate(element => {\n  41 |           const box = element.getBoundingClientRect()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 1440px",
+      "browser": "chrome",
+      "status": "failed",
+      "durationMs": 5453,
+      "errors": [
+        "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('[aria-controls=wide-sections]')\nExpected: \"false\"\nReceived: \"true\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('[aria-controls=wide-sections]') with timeout 5000ms\n  - waiting for locator('[aria-controls=wide-sections]')\n    14 × locator resolved to <button type=\"button\" aria-expanded=\"true\" aria-controls=\"wide-sections\" class=\"control disclosure-button\">…</button>\n       - unexpected value \"true\"\n\n\n  36 |         const next = compact ? page.locator('.hero-actions a[href=\"#projects\"]') : page.getByTestId('lang-en')\n  37 |         await expect(next).toBeFocused()\n> 38 |         await expect(trigger).toHaveAttribute('aria-expanded', 'false')\n     |                               ^\n  39 |         await expect(panel).toBeHidden()\n  40 |         expect(await next.evaluate(element => {\n  41 |           const box = element.getBoundingClientRect()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "IR-044-02 every supported learning status renders exactly once in an isolated fixture",
+      "browser": "chrome",
+      "status": "failed",
+      "durationMs": 5491,
+      "errors": [
+        "Error: expect(locator).toHaveCount(expected) failed\n\nLocator:  locator('.learning-grid article')\nExpected: 3\nReceived: 2\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveCount\" locator('.learning-grid article') with timeout 5000ms\n  - waiting for locator('.learning-grid article')\n    14 × locator resolved to 2 elements\n       - unexpected value \"2\"\n\n\n  73 |       expect(validateContent(portfolio, catalogs, true)).toEqual([])\n  74 |       await page.setContent(render())\n> 75 |       await expect(page.locator('.learning-grid article')).toHaveCount(3)\n     |                                                            ^\n  76 |       await expect(page.locator('.group-heading').first()).toHaveText(catalogs[locale]['learning.status.completed'])\n  77 |       for (const entry of fixture) await expect(page.getByRole('heading', { name: catalogs[locale][entry.titleKey], exact: true })).toHaveCount(1)\n  78 |       portfolio.learning = original\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "IR-044-05 impossible calendar dates fail the gate and never normalize into another date",
+      "browser": "chrome",
+      "status": "failed",
+      "durationMs": 27,
+      "errors": [
+        "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: \"\"\nReceived: \"<time dateTime=\\\"2026-02-31\\\">Mar 3, 2026</time>\"\n\n  92 |   const issue = `Invalid calendar date: ${portfolio.education[0].id}.startDate.`\n  93 |   for (const value of ['2026-02-31', '2025-02-29', '1900-02-29', '2026-04-31', '2026-13-01', '2026-00-01', '2026-01-00', 'not-a-date', '2026-2-01']) {\n> 94 |     expect(renderToStaticMarkup(createElement(VerifiedDate, { value, locale: 'en' }))).toBe('')\n     |                                                                                        ^\n  95 |     expect(issuesFor(value)).toContain(issue)\n  96 |   }\n  97 |   for (const value of ['2024', '2028', '2024-02-29', '2000-02-29', '2026-04-30']) {\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    }
+  ]
+}

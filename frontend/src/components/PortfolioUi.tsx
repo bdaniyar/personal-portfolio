@@ -1,6 +1,7 @@
 import { useState } from 'react'
 import type { ReactNode } from 'react'
 import type { Language, MediaAsset, ProfessionalLink } from '../content/model'
+import { validContentDate } from '../content/dates'
 import { useCopy } from '../i18n'
 import type { SectionId } from '../lib/navigation'
 import { localImagePath, safeDestination } from '../lib/destinations'
@@ -61,8 +62,8 @@ export function MediaFrame({ asset, loading = 'lazy' }: { asset?: MediaAsset; lo
 }
 
 export function VerifiedDate({ value, locale }: { value: string; locale: Language }) {
+  if (!validContentDate(value)) return null
   if (/^\d{4}$/.test(value)) return <time dateTime={value}>{value}</time>
   const date = new Date(value + 'T00:00:00Z')
-  if (!/^\d{4}-\d{2}-\d{2}$/.test(value) || Number.isNaN(date.getTime())) return null
   return <time dateTime={value}>{new Intl.DateTimeFormat(locale, { dateStyle: 'medium', timeZone: 'UTC' }).format(date)}</time>
 }

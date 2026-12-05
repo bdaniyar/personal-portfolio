@@ -73,7 +73,7 @@ tests = read_csv("docs/tests.csv", "test_id,ac_id,category,steps,expected,actual
 require(len({row["test_id"] for row in tests}) == len(tests), "Duplicate test ID")
 for row in tests:
     require(bool(re.fullmatch(r"T-\d{2}", row["test_id"])), "Invalid official test ID")
-    require(by_id.get(row["ac_id"], {}).get("type") == "AC", "Test references an unknown criterion")
+    require(not row["ac_id"] or by_id.get(row["ac_id"], {}).get("type") == "AC", "Test references an unknown criterion")
     require(row["result"] in {"PASS", "FAIL"}, "Official CSV allows only executed PASS or FAIL")
     require(bool(row["actual"].strip()) and bool(row["steps"].strip()), "Test lacks actual observations or steps")
     require(bool(re.fullmatch(r"\d{4}-\d{2}-\d{2}", row["date"])), "Invalid test date")
@@ -86,8 +86,9 @@ for language, catalog in catalogs.items():
 
 for path in list((root / "frontend/src").rglob("*")) + list((root / "frontend/public").rglob("*")):
     if path.is_file():
-        text = path.read_text(encoding="utf-8")
-        require(metadata["student_id"] not in text and metadata["group"] not in text, f"Submission identifier in site source: {path.relative_to(root)}")
+        # Scan every file, including raster bytes; image metadata/visible content also need asset review.
+        content = path.read_bytes()
+        require(metadata["student_id"].encode("utf-8") not in content and metadata["group"].encode("utf-8") not in content, f"Submission identifier in site source: {path.relative_to(root)}")
 
 # Check current documentation links. Archived transcripts preserve historical links.
 documents = [root / "README.md", root / "AGENTS.md"]
@@ -105,4 +106,4 @@ if errors:
     print("\n".join(errors))
     raise SystemExit(1)
 print(f"PASS: official working schemas; {len(requirements)} baseline IDs; {len(tests)} executed acceptance record(s); {len(catalogs['en'])} keys per locale; current documentation links.")
-print("Final release remains pending: consolidated locale review, Phase 04 quality/peer/AI evidence, supervision, deployment and final hand-in.")
+print("Working-source validation is not final acceptance; consult the current test plan, checkpoints and deployment handoff for remaining release work.")

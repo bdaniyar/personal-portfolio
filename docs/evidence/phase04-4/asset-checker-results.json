@@ -1,0 +1,40 @@
+{
+  "date": "2026-12-05",
+  "method": "Four unittest cases execute actual Python checker/auditor subprocesses in a temporary local Git clone. Synthetic PNG/text assets are removed with that clone and never enter the working website.",
+  "results": [
+    {
+      "phase": "before",
+      "sourceCommit": "893e551 + new regression fixtures",
+      "passed": 2,
+      "failed": 2,
+      "privateLogSHA256": "7e74ab8e1a086a2876bb61641e433dd97f554664685151de3e128d65b740590d",
+      "tests": [
+        "test_binary_metadata_identifier_remains_rejected (test_submission_assets.SubmissionAssets.test_binary_metadata_identifier_remains_rejected)",
+        "test_image_metadata_requires_separate_review (test_submission_assets.SubmissionAssets.test_image_metadata_requires_separate_review)",
+        "test_text_identifier_remains_rejected (test_submission_assets.SubmissionAssets.test_text_identifier_remains_rejected)",
+        "test_valid_binary_png_does_not_crash (test_submission_assets.SubmissionAssets.test_valid_binary_png_does_not_crash)"
+      ]
+    },
+    {
+      "phase": "final",
+      "sourceCommit": "c60187c (checker unchanged since c96f4eb)",
+      "passed": 4,
+      "failed": 0,
+      "privateLogSHA256": "881be3255a642671e0f726d0ede5bb49f1823399fd05609fc69755871f6bb74f",
+      "tests": [
+        "test_binary_metadata_identifier_remains_rejected (test_submission_assets.SubmissionAssets.test_binary_metadata_identifier_remains_rejected)",
+        "test_image_metadata_requires_separate_review (test_submission_assets.SubmissionAssets.test_image_metadata_requires_separate_review)",
+        "test_text_identifier_remains_rejected (test_submission_assets.SubmissionAssets.test_text_identifier_remains_rejected)",
+        "test_valid_binary_png_does_not_crash (test_submission_assets.SubmissionAssets.test_valid_binary_png_does_not_crash)"
+      ]
+    }
+  ],
+  "beforeFailure": "UTF-8 decoding of PNG signature raises UnicodeDecodeError; binary identifier fixture also crashes before diagnostic.",
+  "finalScope": [
+    "Valid binary PNG does not crash schema validation.",
+    "Submission identifier in text remains rejected.",
+    "Submission identifier in PNG tEXt bytes remains rejected without decoding failure.",
+    "Benign PNG tEXt chunk still triggers separate metadata audit failure."
+  ],
+  "limits": "Byte scanning is not ownership, visible-image OCR or full metadata privacy review. Production public-asset registration remains separate."
+}

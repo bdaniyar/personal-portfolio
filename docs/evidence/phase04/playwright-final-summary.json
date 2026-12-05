@@ -1,0 +1,613 @@
+{
+  "scope": "Sanitized summary derived from actual private Playwright JSON. No retries or hidden exclusions.",
+  "privateOriginalSHA256": "fddbe0d32429c6ec39679ce392bd898a0d3d6cbc8f6f88d7f91fd04b6dbbe07d",
+  "stats": {
+    "startTime": "2026-12-04T17:14:59.036Z",
+    "duration": 109376.552,
+    "expected": 58,
+    "skipped": 0,
+    "unexpected": 6,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3579,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3946,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3858,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4102,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 537,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 857,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 359,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 381,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 780,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 835,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 997,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1164,
+      "errors": []
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 889,
+      "errors": []
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1159,
+      "errors": []
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 878,
+      "errors": []
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1099,
+      "errors": []
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 8851,
+      "errors": []
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 10445,
+      "errors": []
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1723,
+      "errors": [
+        "Error: 200% text en\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 1280\nReceived: 1372\n\n  188 |     for (const box of structure.controls) { expect(box.width).toBeGreaterThanOrEqual(44); expect(box.height).toBeGreaterThanOrEqual(44) }\n  189 |     await page.evaluate(() => { document.documentElement.style.fontSize = '200%' })\n> 190 |     expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), `200% text ${locale}`).toBe(1280)\n      |                                                                                                         ^\n  191 |     await testInfo.attach(`text-200-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  192 |     await page.evaluate(() => { document.documentElement.style.fontSize = '' })\n  193 |     await page.setViewportSize({ width: 320, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: Home touch width at 320px / en\n\nexpect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 44\nReceived:    32\n\n  195 |     await expect(page.locator('footer [data-section=privacy]')).toBeVisible()\n  196 |     const homeTarget = await page.locator('.wordmark').boundingBox()\n> 197 |     expect.soft(homeTarget!.width, `Home touch width at 320px / ${locale}`).toBeGreaterThanOrEqual(44)\n      |                                                                             ^\n  198 |     expect.soft(homeTarget!.height).toBeGreaterThanOrEqual(44)\n  199 |     await testInfo.attach(`reflow-equivalent-400-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  200 |     await page.setViewportSize({ width: 1280, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 200% text ru\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 1280\nReceived: 1510\n\n  188 |     for (const box of structure.controls) { expect(box.width).toBeGreaterThanOrEqual(44); expect(box.height).toBeGreaterThanOrEqual(44) }\n  189 |     await page.evaluate(() => { document.documentElement.style.fontSize = '200%' })\n> 190 |     expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), `200% text ${locale}`).toBe(1280)\n      |                                                                                                         ^\n  191 |     await testInfo.attach(`text-200-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  192 |     await page.evaluate(() => { document.documentElement.style.fontSize = '' })\n  193 |     await page.setViewportSize({ width: 320, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: Home touch width at 320px / ru\n\nexpect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 44\nReceived:    32\n\n  195 |     await expect(page.locator('footer [data-section=privacy]')).toBeVisible()\n  196 |     const homeTarget = await page.locator('.wordmark').boundingBox()\n> 197 |     expect.soft(homeTarget!.width, `Home touch width at 320px / ${locale}`).toBeGreaterThanOrEqual(44)\n      |                                                                             ^\n  198 |     expect.soft(homeTarget!.height).toBeGreaterThanOrEqual(44)\n  199 |     await testInfo.attach(`reflow-equivalent-400-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  200 |     await page.setViewportSize({ width: 1280, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 200% text kk\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 1280\nReceived: 1456\n\n  188 |     for (const box of structure.controls) { expect(box.width).toBeGreaterThanOrEqual(44); expect(box.height).toBeGreaterThanOrEqual(44) }\n  189 |     await page.evaluate(() => { document.documentElement.style.fontSize = '200%' })\n> 190 |     expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), `200% text ${locale}`).toBe(1280)\n      |                                                                                                         ^\n  191 |     await testInfo.attach(`text-200-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  192 |     await page.evaluate(() => { document.documentElement.style.fontSize = '' })\n  193 |     await page.setViewportSize({ width: 320, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: Home touch width at 320px / kk\n\nexpect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 44\nReceived:    32\n\n  195 |     await expect(page.locator('footer [data-section=privacy]')).toBeVisible()\n  196 |     const homeTarget = await page.locator('.wordmark').boundingBox()\n> 197 |     expect.soft(homeTarget!.width, `Home touch width at 320px / ${locale}`).toBeGreaterThanOrEqual(44)\n      |                                                                             ^\n  198 |     expect.soft(homeTarget!.height).toBeGreaterThanOrEqual(44)\n  199 |     await testInfo.attach(`reflow-equivalent-400-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  200 |     await page.setViewportSize({ width: 1280, height: 900 })\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 6459,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  locator('.skip-link')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"soft toBeFocused\" locator('.skip-link') with timeout 5000ms\n  - waiting for locator('.skip-link')\n    14 × locator resolved to <a href=\"#main\" class=\"skip-link button button-primary\">Skip to content</a>\n       - unexpected value \"inactive\"\n\n\n  168 |   await page.goto('/')\n  169 |   await page.keyboard.press('Tab')\n> 170 |   await expect.soft(page.locator('.skip-link')).toBeFocused()\n      |                                                 ^\n  171 |   // Continue collecting observations even if the platform's default Tab policy skips links.\n  172 |   await page.locator('.skip-link').focus()\n  173 |   const outline = await page.locator('.skip-link').evaluate(item => ({ style: getComputedStyle(item).outlineStyle, width: parseFloat(getComputedStyle(item).outlineWidth) }))\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 200% text en\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 1280\nReceived: 1372\n\n  188 |     for (const box of structure.controls) { expect(box.width).toBeGreaterThanOrEqual(44); expect(box.height).toBeGreaterThanOrEqual(44) }\n  189 |     await page.evaluate(() => { document.documentElement.style.fontSize = '200%' })\n> 190 |     expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), `200% text ${locale}`).toBe(1280)\n      |                                                                                                         ^\n  191 |     await testInfo.attach(`text-200-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  192 |     await page.evaluate(() => { document.documentElement.style.fontSize = '' })\n  193 |     await page.setViewportSize({ width: 320, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: Home touch width at 320px / en\n\nexpect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 44\nReceived:    32\n\n  195 |     await expect(page.locator('footer [data-section=privacy]')).toBeVisible()\n  196 |     const homeTarget = await page.locator('.wordmark').boundingBox()\n> 197 |     expect.soft(homeTarget!.width, `Home touch width at 320px / ${locale}`).toBeGreaterThanOrEqual(44)\n      |                                                                             ^\n  198 |     expect.soft(homeTarget!.height).toBeGreaterThanOrEqual(44)\n  199 |     await testInfo.attach(`reflow-equivalent-400-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  200 |     await page.setViewportSize({ width: 1280, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 200% text ru\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 1280\nReceived: 1510\n\n  188 |     for (const box of structure.controls) { expect(box.width).toBeGreaterThanOrEqual(44); expect(box.height).toBeGreaterThanOrEqual(44) }\n  189 |     await page.evaluate(() => { document.documentElement.style.fontSize = '200%' })\n> 190 |     expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), `200% text ${locale}`).toBe(1280)\n      |                                                                                                         ^\n  191 |     await testInfo.attach(`text-200-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  192 |     await page.evaluate(() => { document.documentElement.style.fontSize = '' })\n  193 |     await page.setViewportSize({ width: 320, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: Home touch width at 320px / ru\n\nexpect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 44\nReceived:    32\n\n  195 |     await expect(page.locator('footer [data-section=privacy]')).toBeVisible()\n  196 |     const homeTarget = await page.locator('.wordmark').boundingBox()\n> 197 |     expect.soft(homeTarget!.width, `Home touch width at 320px / ${locale}`).toBeGreaterThanOrEqual(44)\n      |                                                                             ^\n  198 |     expect.soft(homeTarget!.height).toBeGreaterThanOrEqual(44)\n  199 |     await testInfo.attach(`reflow-equivalent-400-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  200 |     await page.setViewportSize({ width: 1280, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 200% text kk\n\nexpect(received).toBe(expected) // Object.is equality\n\nExpected: 1280\nReceived: 1456\n\n  188 |     for (const box of structure.controls) { expect(box.width).toBeGreaterThanOrEqual(44); expect(box.height).toBeGreaterThanOrEqual(44) }\n  189 |     await page.evaluate(() => { document.documentElement.style.fontSize = '200%' })\n> 190 |     expect.soft(await page.evaluate(() => document.documentElement.scrollWidth), `200% text ${locale}`).toBe(1280)\n      |                                                                                                         ^\n  191 |     await testInfo.attach(`text-200-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  192 |     await page.evaluate(() => { document.documentElement.style.fontSize = '' })\n  193 |     await page.setViewportSize({ width: 320, height: 900 })\n    at [REDACTED_LOCAL_PATH]",
+        "Error: Home touch width at 320px / kk\n\nexpect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 44\nReceived:    32\n\n  195 |     await expect(page.locator('footer [data-section=privacy]')).toBeVisible()\n  196 |     const homeTarget = await page.locator('.wordmark').boundingBox()\n> 197 |     expect.soft(homeTarget!.width, `Home touch width at 320px / ${locale}`).toBeGreaterThanOrEqual(44)\n      |                                                                             ^\n  198 |     expect.soft(homeTarget!.height).toBeGreaterThanOrEqual(44)\n  199 |     await testInfo.attach(`reflow-equivalent-400-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  200 |     await page.setViewportSize({ width: 1280, height: 900 })\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 357,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 558,
+      "errors": []
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 297,
+      "errors": []
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 384,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 985,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1294,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 326,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 377,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1014,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1139,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 295,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5239,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByRole('link', { name: 'Skip to content' })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByRole('link', { name: 'Skip to content' }) with timeout 5000ms\n  - waiting for getByRole('link', { name: 'Skip to content' })\n    14 × locator resolved to <a href=\"#main\" class=\"skip-link button button-primary\">Skip to content</a>\n       - unexpected value \"inactive\"\n\n\n  44 |   await page.goto('/')\n  45 |   await page.keyboard.press('Tab')\n> 46 |   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused()\n     |                                                                     ^\n  47 |   await page.keyboard.press('Enter')\n  48 |   await expect(page.getByRole('main')).toBeFocused()\n  49 |\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 509,
+      "errors": []
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5475,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-ru')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-ru') with timeout 5000ms\n  - waiting for getByTestId('lang-ru')\n    14 × locator resolved to <button lang=\"ru\" type=\"button\" title=\"Русский\" aria-pressed=\"true\" data-testid=\"lang-ru\" class=\"language-button\">RU</button>\n       - unexpected value \"inactive\"\n\n\n  85 |     await expect(page).toHaveURL(/#learning$/)\n  86 |     await expect(learning).toBeInViewport()\n> 87 |     await expect(page.getByTestId(`lang-${lang}`)).toBeFocused()\n     |                                                    ^\n  88 |   }\n  89 |\n  90 |   await page.getByTestId('lang-ru').click()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 236,
+      "errors": []
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 478,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 203,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 291,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 273,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 315,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 845,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1166,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 855,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 930,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 814,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 940,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 797,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 950,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 808,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 971,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 807,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 996,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 800,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1006,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 195,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 278,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1097,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5803,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-kk')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-kk') with timeout 5000ms\n  - waiting for getByTestId('lang-kk')\n    14 × locator resolved to <button lang=\"kk\" type=\"button\" title=\"Қазақша\" aria-pressed=\"true\" data-testid=\"lang-kk\" class=\"language-button\">KK</button>\n       - unexpected value \"inactive\"\n\n\n  21 |       await expect(button).toHaveText(locale.toUpperCase())\n  22 |       await button.click()\n> 23 |       await expect(button).toBeFocused()\n     |                            ^\n  24 |       await expect(button).toHaveAttribute('aria-pressed','true')\n  25 |       await expect(page.locator('html')).toHaveAttribute('lang',locale)\n  26 |       await expect(page).toHaveTitle(new RegExp(names[locale]))\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1106,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5995,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-kk')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-kk') with timeout 5000ms\n  - waiting for getByTestId('lang-kk')\n    14 × locator resolved to <button lang=\"kk\" type=\"button\" title=\"Қазақша\" aria-pressed=\"true\" data-testid=\"lang-kk\" class=\"language-button\">KK</button>\n       - unexpected value \"inactive\"\n\n\n  21 |       await expect(button).toHaveText(locale.toUpperCase())\n  22 |       await button.click()\n> 23 |       await expect(button).toBeFocused()\n     |                            ^\n  24 |       await expect(button).toHaveAttribute('aria-pressed','true')\n  25 |       await expect(page.locator('html')).toHaveAttribute('lang',locale)\n  26 |       await expect(page).toHaveTitle(new RegExp(names[locale]))\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 283,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 459,
+      "errors": []
+    }
+  ]
+}

@@ -1,29 +1,7 @@
 # Deployment and launch
 
-## Hosting platforms (all must use HTTPS)
+InfinityFree free-subdomain HTTPS deployment remains **NOT_RUN**. [Phase 04.4 handoff](phase-04-4/DEPLOYMENT_HANDOFF.md) identifies the tested source, five production files, checksums, upload root, safe Git integration plan and exact hosted checks.
 
-InfinityFree free subdomain is planned. GitHub source uses HTTPS. No deployment has been performed in Phase 03.
+The public URL and launch date remain pending. submission.json and the demo file retain their official placeholder; no URL or hosting success is invented. v1.0 is reserved and has not been created. No hosting credentials belong in source or AI evidence.
 
-## Public URL
-
-PENDING. submission.json and the demo file retain the official https:// placeholder.
-
-## Release tag
-
-v1.0 is reserved for the final release. It has not been created.
-
-## Launch date
-
-PENDING.
-
-## Screenshots
-
-Local review screenshots are in [Phase 03 evidence](phase-03/VERIFICATION_RESULTS.md). Hosted screenshots are pending.
-
-## Checks on hosted site
-
-PENDING for Phase 05. Include all languages, desktop, 375px mobile, assets, navigation and links.
-
-## Hosting limitations
-
-Confirm actual host behavior, TLS, upload location and paths in Phase 05.
+Upload only the validated contents of root src/ into the site's htdocs when Phase 05 is authorized. No backend runtime or route rewrites are required. Hosted screenshots, HTTPS/asset/navigation/language/contact/privacy checks and the final browser/device matrix follow the handoff, with actual observations recorded before final acceptance.

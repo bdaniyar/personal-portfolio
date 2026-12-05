@@ -1,0 +1,34 @@
+{
+  "configuration": "App-scoped macOS WebKitTabToLinksPreferenceKey=true; restored after probe",
+  "states": [
+    {
+      "key": "Tab",
+      "active": {
+        "tag": "BODY",
+        "text": "SkipOneTwoTarget"
+      }
+    },
+    {
+      "key": "Alt+Tab",
+      "active": {
+        "tag": "A",
+        "text": "Skip"
+      }
+    },
+    {
+      "key": "Tab",
+      "active": {
+        "tag": "BODY",
+        "text": "SkipOneTwoTarget"
+      }
+    },
+    {
+      "key": "Shift+Tab",
+      "active": {
+        "tag": "BODY",
+        "text": "SkipOneTwoTarget"
+      }
+    }
+  ],
+  "applicationSkip": false
+}

@@ -1,0 +1,362 @@
+[
+  {
+    "browser": "chrome",
+    "locale": "en",
+    "theme": "light",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "en",
+    "theme": "dark",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "ru",
+    "theme": "light",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "ru",
+    "theme": "dark",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "kk",
+    "theme": "light",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "kk",
+    "theme": "dark",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "en",
+    "theme": "light",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "en",
+    "theme": "dark",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "ru",
+    "theme": "light",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "ru",
+    "theme": "dark",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "kk",
+    "theme": "light",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "kk",
+    "theme": "dark",
+    "change": "text size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "en",
+    "theme": "light",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "en",
+    "theme": "dark",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "ru",
+    "theme": "light",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "ru",
+    "theme": "dark",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "kk",
+    "theme": "light",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "kk",
+    "theme": "dark",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "en",
+    "theme": "light",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "en",
+    "theme": "dark",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "ru",
+    "theme": "light",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "ru",
+    "theme": "dark",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "kk",
+    "theme": "light",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "kk",
+    "theme": "dark",
+    "change": "viewport",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "en",
+    "theme": "light",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "en",
+    "theme": "dark",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "ru",
+    "theme": "light",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "ru",
+    "theme": "dark",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "kk",
+    "theme": "light",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "chrome",
+    "locale": "kk",
+    "theme": "dark",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "en",
+    "theme": "light",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "en",
+    "theme": "dark",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "ru",
+    "theme": "light",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "ru",
+    "theme": "dark",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "kk",
+    "theme": "light",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  },
+  {
+    "browser": "webkit",
+    "locale": "kk",
+    "theme": "dark",
+    "change": "container size",
+    "bothDirectionsClosed": true,
+    "noReopenOnReturn": true,
+    "sameModePreserved": true,
+    "escapeFocusPreserved": true
+  }
+]

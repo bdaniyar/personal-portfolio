@@ -1,0 +1,36 @@
+{
+  "browserName": "webkit",
+  "platform": "darwin",
+  "tab": "Alt+Tab",
+  "reverse": "Alt+Shift+Tab",
+  "observations": [
+    {
+      "selector": ".skip-link",
+      "key": "Alt+Tab"
+    },
+    {
+      "selector": ".wordmark",
+      "key": "Alt+Tab"
+    },
+    {
+      "selector": "[data-testid=lang-en]",
+      "key": "Alt+Tab"
+    },
+    {
+      "selector": "[data-testid=lang-ru]",
+      "key": "Alt+Tab"
+    },
+    {
+      "selector": "[data-testid=lang-kk]",
+      "key": "Alt+Tab"
+    },
+    {
+      "selector": "[data-testid=theme]",
+      "key": "Alt+Tab"
+    },
+    {
+      "selector": "[data-testid=menu]",
+      "key": "Alt+Tab"
+    }
+  ]
+}

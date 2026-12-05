@@ -1,0 +1,26 @@
+{
+  "date": "2026-12-05",
+  "generatedAtUTC": "2026-12-04T19:23:38.985888+00:00",
+  "tool": "scripts/audit-source.py",
+  "candidateBase": "f733de1e075cde10a7789eab44eb300ef164b1cf",
+  "workingFiles": 339,
+  "reachableGitBlobs": 439,
+  "textItemsScanned": 624,
+  "patterns": [
+    "private-key",
+    "github-token",
+    "llm-key",
+    "aws-key",
+    "private-local-path",
+    "restricted-source-url"
+  ],
+  "findings": [],
+  "imageMetadataChunks": [],
+  "requirementsUnchanged": true,
+  "requirementsSHA256": "dbc63b0b4012847f8793ab2542f56aabeb28efa6a071ea8ee8e78aa3e9144e4f",
+  "limitations": [
+    "Pattern scan is not proof that no secret exists.",
+    "Approved public professional email and links are intentional.",
+    "Local review assets were inspected; final production assets require approval and a later build."
+  ]
+}

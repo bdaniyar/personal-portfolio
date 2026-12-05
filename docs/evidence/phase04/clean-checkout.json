@@ -1,0 +1,41 @@
+{
+  "date": "2026-12-04",
+  "sourceCommit": "a30128e3ac0323cc7284fa44fa595d6ff753f09a",
+  "commands": [
+    {
+      "command": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "ci"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build:review"
+      ],
+      "exitCode": 0
+    },
+    {
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 1
+    }
+  ],
+  "reviewAssetsEqual": true,
+  "reviewAssets": {
+    "index.html": "665050705bcdd3ec5ced53224f47d9413042171294072ddd8c9c2c650437f125",
+    "THIRD_PARTY_NOTICES.txt": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3",
+    "favicon.svg": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460",
+    "assets/index-BE86wuDB.css": "09230c15ffdaa38dc5c101ddc79bfef44d0bd4d62aded7edba7fc7bf145cfb50",
+    "assets/index-C4WdYkHp.js": "f71cc8e5530f0373426a2a80b2c3386d31df29021588bf599b7b0278ac6bb39d"
+  },
+  "productionBlockedByUnreviewedLocales": true,
+  "rootIndexExists": false
+}

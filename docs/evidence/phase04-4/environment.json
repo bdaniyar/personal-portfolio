@@ -1,0 +1,19 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Almaty",
+  "node": "v22.22.0",
+  "npm": "10.9.4",
+  "macOS": "27.2.1",
+  "chrome": "158.0.8127.108",
+  "versions": {
+    "@playwright/test": "1.65.1",
+    "axe-core": "4.14.1",
+    "lighthouse": "13.7.0",
+    "react": "19.3.1",
+    "vite": "8.4.0",
+    "typescript": "5.9.3"
+  },
+  "webkitEngine": "27.2",
+  "sourceCommit": "c60187c8cb37400310cad30b4a0eb660990e9c60",
+  "limits": "Desktop automation/emulated widths; native Chrome Tab and macOS WebKit Option+Tab. No actual Safari/Edge, Firefox, physical device, human peer or hosted claim."
+}

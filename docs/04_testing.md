@@ -1,17 +1,9 @@
 # Testing, security and quality
 
-## Automated checks
+[Current Phase 04.4 review/results](phase-04-4/REVIEW_REPORT.md): final 88/88 review scenarios,30/30 production scenarios,4/4 checker subprocess tests, teacher3/3 per engine, zero axe violations in 30 sampled states with 6 documented menu contrast incompletes. All earlier coverage is retained. Accepted/corrected findings have actual before/failure and final verification. Five production files reproduce from clean c60187c source.
 
-Current Phase 03.1 [verification](phase-03-1/VERIFICATION_RESULTS.md) records review checks against a static file server. [tests.csv](tests.csv) contains one executed local acceptance record for language persistence. It has no unexecuted rows; final production acceptance remains pending. [TC to T mapping](testing/OFFICIAL_TEST_MAPPING.md) preserves the planned coverage.
+The [official review table](05_ai_review.md) records4 Accepted/1 Corrected/2 Rejected delegated engineering decisions. [Historical Phase 04.3](phase-04-3/REFACTORING_REPORT.md), [Phase 04.2](phase-04-2/VERIFICATION_RESULTS.md) and [Phase 04.1](phase-04/VERIFICATION_RESULTS.md) remain unchanged. Fresh Phase 04.4 Lighthouse median is100/903.191ms; all three runs including slower run1 are retained. Fresh npm full/runtime audits report0 vulnerabilities; source scan is bounded, not a universal privacy/security guarantee.
 
-## Manual user testing
+The [23-case plan](testing/TEST_PLAN.md) remains17 PASS/0 FAIL/6 PENDING; [19 criteria](requirements/TRACEABILITY_MATRIX.md) remain16 local PASS/3 PENDING. [tests.csv](tests.csv) has 36 genuine historical/executed rows, including historical T-14 FAIL, retests and supplements. [Mapping](testing/OFFICIAL_TEST_MAPPING.md) distinguishes these from complete-case counts. All 59 baseline records are byte-identical.
 
-PENDING for Phase 04. Screenshots inspected by the assistant do not count as testing with another person.
-
-## Defects and corrections
-
-The header, control and layout outcomes are recorded in the Phase 03 verification report. The original Phase 03 report remains historical evidence. Historical [Phase 02 findings](implementation/INITIAL_GENERATION_REVIEW.md) remain available.
-
-## HTTPS, input validation, secrets, authentication, failure handling, backup
-
-Hosted HTTPS is pending. The local app has no forms or authentication. It validates stored preferences, uses local assets and approved HTTPS outbound links, and retains Git history. Complete security and dependability review belongs to Phase 04.
+Publication approval persists; owner evaluation of AI output is separate. Human [peer testing](testing/PEER_TEST_PROTOCOL.md), missing browsers/devices, LinkedIn's999 restriction, teacher checkpoints and hosted HTTPS/final privacy verification remain incomplete. [Phase 05handoff](phase-04-4/DEPLOYMENT_HANDOFF.md) lists exact remaining checks. No deployment/tag/final submission files were created.

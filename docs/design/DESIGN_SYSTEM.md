@@ -56,3 +56,7 @@ The common content width is 1120px. Gutters range from 16px to 48px. Sections us
 - Theme action: a Sun means switch to light; a Moon means switch to dark. A localized accessible name and title describe the next action. System preference, explicit choice, persistence and blocked-storage fallback remain.
 
 The sticky header publishes its measured height to CSS. Native anchors and direct fragments use that height plus 24px of scroll margin. Language changes preserve section position and focused language button. Reduced motion removes non-essential transitions.
+
+## Phase 04.2 responsive correction
+
+Header navigation now uses a container query at 80rem, so its switch to the compact menu follows the root text size as well as available inline space. Viewport media-query rem units are tied to the initial font size and caused the confirmed 200% root-font overflow at 1280px. The Home anchor itself now has 44px minimum width and height, with a 4px default header gap to retain the 320px layout. No content or visual identity was redesigned. [Debugging results](../phase-04-2/VERIFICATION_RESULTS.md).

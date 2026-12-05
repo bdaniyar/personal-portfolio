@@ -1,0 +1,986 @@
+{
+  "scope": "Sanitized summary derived from actual private Playwright JSON. No retries or hidden exclusions.",
+  "privateOriginalSHA256": "a98728382719e6057bc5658f61257173185a831d3a80a9029cba0effc57e59b5",
+  "stats": {
+    "startTime": "2026-12-04T17:06:44.242Z",
+    "duration": 161450.669,
+    "expected": 52,
+    "skipped": 0,
+    "unexpected": 44,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4029,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=98937\n[pid=98937][err] *** You are running in headless mode.\n[pid=98937][err] Could not find profile folder.\n[pid=98937] <process did exit: exitCode=1, signal=null>\n[pid=98937] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=98937\n  - [pid=98937][err] *** You are running in headless mode.\n  - [pid=98937][err] Could not find profile folder.\n  - [pid=98937] <process did exit: exitCode=1, signal=null>\n  - [pid=98937] starting temporary directories cleanup\n  - [pid=98937] <gracefully close start>\n  - [pid=98937] <kill>\n  - [pid=98937] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=98937] finished temporary directories cleanup\n  - [pid=98937] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 1440px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 5778,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3866,
+      "errors": []
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=98977\n[pid=98977][err] *** You are running in headless mode.\n[pid=98977][err] Could not find profile folder.\n[pid=98977] <process did exit: exitCode=1, signal=null>\n[pid=98977] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=98977\n  - [pid=98977][err] *** You are running in headless mode.\n  - [pid=98977][err] Could not find profile folder.\n  - [pid=98977] <process did exit: exitCode=1, signal=null>\n  - [pid=98977] starting temporary directories cleanup\n  - [pid=98977] <gracefully close start>\n  - [pid=98977] <kill>\n  - [pid=98977] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=98977] finished temporary directories cleanup\n  - [pid=98977] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-01 navigation, direct fragments and keyboard focus at 375px in all locales",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 4080,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 543,
+      "errors": []
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=98986\n[pid=98986][err] *** You are running in headless mode.\n[pid=98986][err] Could not find profile folder.\n[pid=98986] <process did exit: exitCode=1, signal=null>\n[pid=98986] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=98986\n  - [pid=98986][err] *** You are running in headless mode.\n  - [pid=98986][err] Could not find profile folder.\n  - [pid=98986] <process did exit: exitCode=1, signal=null>\n  - [pid=98986] starting temporary directories cleanup\n  - [pid=98986] <gracefully close start>\n  - [pid=98986] <kill>\n  - [pid=98986] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=98986] finished temporary directories cleanup\n  - [pid=98986] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-02 home and TC-03 exact owner education facts in every locale",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 868,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 342,
+      "errors": []
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=98988\n[pid=98988][err] *** You are running in headless mode.\n[pid=98988][err] Could not find profile folder.\n[pid=98988] <process did exit: exitCode=1, signal=null>\n[pid=98988] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=98988\n  - [pid=98988][err] *** You are running in headless mode.\n  - [pid=98988][err] Could not find profile folder.\n  - [pid=98988] <process did exit: exitCode=1, signal=null>\n  - [pid=98988] starting temporary directories cleanup\n  - [pid=98988] <gracefully close start>\n  - [pid=98988] <kill>\n  - [pid=98988] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=98988] finished temporary directories cleanup\n  - [pid=98988] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-04 selected learning, participation, hobbies and future plans match the owner scope",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 412,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 755,
+      "errors": []
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99019\n[pid=99019][err] *** You are running in headless mode.\n[pid=99019][err] Could not find profile folder.\n[pid=99019] <process did exit: exitCode=1, signal=null>\n[pid=99019] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99019\n  - [pid=99019][err] *** You are running in headless mode.\n  - [pid=99019][err] Could not find profile folder.\n  - [pid=99019] <process did exit: exitCode=1, signal=null>\n  - [pid=99019] starting temporary directories cleanup\n  - [pid=99019] <gracefully close start>\n  - [pid=99019] <kill>\n  - [pid=99019] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99019] finished temporary directories cleanup\n  - [pid=99019] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-05 projects retain purpose, stack, contribution and concise skill evidence",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 830,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1353,
+      "errors": []
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99022\n[pid=99022][err] *** You are running in headless mode.\n[pid=99022][err] Could not find profile folder.\n[pid=99022] <process did exit: exitCode=1, signal=null>\n[pid=99022] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99022\n  - [pid=99022][err] *** You are running in headless mode.\n  - [pid=99022][err] Could not find profile folder.\n  - [pid=99022] <process did exit: exitCode=1, signal=null>\n  - [pid=99022] starting temporary directories cleanup\n  - [pid=99022] <gracefully close start>\n  - [pid=99022] <kill>\n  - [pid=99022] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99022] finished temporary directories cleanup\n  - [pid=99022] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-07 language en switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5359,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-en')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-en') with timeout 5000ms\n  - waiting for getByTestId('lang-en')\n    14 × locator resolved to <button lang=\"en\" type=\"button\" title=\"English\" aria-pressed=\"true\" data-testid=\"lang-en\" class=\"language-button\">EN</button>\n       - unexpected value \"inactive\"\n\n\n  123 |       await expect(page).toHaveTitle(new RegExp(locale === 'en' ? 'Boranov Daniyar' : 'Боранов Данияр'))\n  124 |       await expect(page).toHaveURL(new RegExp(`#${id}$`))\n> 125 |       await expect(page.getByTestId(`lang-${locale}`)).toBeFocused()\n      |                                                        ^\n  126 |       await expect(page.locator(`#${id}-heading`)).toBeInViewport()\n  127 |       expect(await page.locator('main').innerText()).not.toBe(previous)\n  128 |       expect(await page.locator('main').innerText()).not.toMatch(/OWNER_INPUT_REQUIRED|REVIEW_REQUIRED|content\\.unavailable/)\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1295,
+      "errors": []
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99026\n[pid=99026][err] *** You are running in headless mode.\n[pid=99026][err] Could not find profile folder.\n[pid=99026] <process did exit: exitCode=1, signal=null>\n[pid=99026] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99026\n  - [pid=99026][err] *** You are running in headless mode.\n  - [pid=99026][err] Could not find profile folder.\n  - [pid=99026] <process did exit: exitCode=1, signal=null>\n  - [pid=99026] starting temporary directories cleanup\n  - [pid=99026] <gracefully close start>\n  - [pid=99026] <kill>\n  - [pid=99026] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99026] finished temporary directories cleanup\n  - [pid=99026] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-08 language ru switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5680,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-ru')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-ru') with timeout 5000ms\n  - waiting for getByTestId('lang-ru')\n    14 × locator resolved to <button lang=\"ru\" type=\"button\" title=\"Русский\" aria-pressed=\"true\" data-testid=\"lang-ru\" class=\"language-button\">RU</button>\n       - unexpected value \"inactive\"\n\n\n  123 |       await expect(page).toHaveTitle(new RegExp(locale === 'en' ? 'Boranov Daniyar' : 'Боранов Данияр'))\n  124 |       await expect(page).toHaveURL(new RegExp(`#${id}$`))\n> 125 |       await expect(page.getByTestId(`lang-${locale}`)).toBeFocused()\n      |                                                        ^\n  126 |       await expect(page.locator(`#${id}-heading`)).toBeInViewport()\n  127 |       expect(await page.locator('main').innerText()).not.toBe(previous)\n  128 |       expect(await page.locator('main').innerText()).not.toMatch(/OWNER_INPUT_REQUIRED|REVIEW_REQUIRED|content\\.unavailable/)\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1210,
+      "errors": []
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99055\n[pid=99055][err] *** You are running in headless mode.\n[pid=99055][err] Could not find profile folder.\n[pid=99055] <process did exit: exitCode=1, signal=null>\n[pid=99055] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99055\n  - [pid=99055][err] *** You are running in headless mode.\n  - [pid=99055][err] Could not find profile folder.\n  - [pid=99055] <process did exit: exitCode=1, signal=null>\n  - [pid=99055] starting temporary directories cleanup\n  - [pid=99055] <gracefully close start>\n  - [pid=99055] <kill>\n  - [pid=99055] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99055] finished temporary directories cleanup\n  - [pid=99055] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-09 language kk switches from every essential section",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5512,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-kk')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-kk') with timeout 5000ms\n  - waiting for getByTestId('lang-kk')\n    14 × locator resolved to <button lang=\"kk\" type=\"button\" title=\"Қазақша\" aria-pressed=\"true\" data-testid=\"lang-kk\" class=\"language-button\">KK</button>\n       - unexpected value \"inactive\"\n\n\n  123 |       await expect(page).toHaveTitle(new RegExp(locale === 'en' ? 'Boranov Daniyar' : 'Боранов Данияр'))\n  124 |       await expect(page).toHaveURL(new RegExp(`#${id}$`))\n> 125 |       await expect(page.getByTestId(`lang-${locale}`)).toBeFocused()\n      |                                                        ^\n  126 |       await expect(page.locator(`#${id}-heading`)).toBeInViewport()\n  127 |       expect(await page.locator('main').innerText()).not.toBe(previous)\n  128 |       expect(await page.locator('main').innerText()).not.toMatch(/OWNER_INPUT_REQUIRED|REVIEW_REQUIRED|content\\.unavailable/)\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 8374,
+      "errors": [
+        "Error: 1440/en/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.06,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#18181b\",\n+               \"fontSize\": \"10.5pt (14px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.06 (foreground color: #18181b, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<header class=\\\"site-header\\\">\",\n+                 \"target\": Array [\n+                   \"header\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.06 (foreground color: #18181b, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<span>Sections</span>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \"button[aria-controls=\\\"wide-sections\\\"] > span\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.06,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#18181b\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.06 (foreground color: #18181b, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"en\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 79px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.06 (foreground color: #18181b, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Contact</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/ru/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -   1\n+ Received  + 128\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 3.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#8d8d8f\",\n+               \"fontSize\": \"10.5pt (14px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<header class=\\\"site-header\\\">\",\n+                 \"target\": Array [\n+                   \"header\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<span>Разделы</span>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \"button[aria-controls=\\\"wide-sections\\\"] > span\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#5d8ce3\",\n+               \"contrastRatio\": 1.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#808182\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.17 (foreground color: #808182, background color: #5d8ce3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.17 (foreground color: #808182, background color: #5d8ce3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 3.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#8d8d8f\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"ru\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 79px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Связаться</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/ru/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -   1\n+ Received  + 128\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.71,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#3c3c3f\",\n+               \"fontSize\": \"10.5pt (14px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<header class=\\\"site-header\\\">\",\n+                 \"target\": Array [\n+                   \"header\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<span>Разделы</span>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \"button[aria-controls=\\\"wide-sections\\\"] > span\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#386bce\",\n+               \"contrastRatio\": 3.53,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#d8d8d8\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.71,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#3c3c3f\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"ru\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 79px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Связаться</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/kk/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -   1\n+ Received  + 128\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 3.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#8d8d8f\",\n+               \"fontSize\": \"10.5pt (14px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<header class=\\\"site-header\\\">\",\n+                 \"target\": Array [\n+                   \"header\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<span>Бөлімдер</span>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \"button[aria-controls=\\\"wide-sections\\\"] > span\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#5d8ce3\",\n+               \"contrastRatio\": 1.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#808182\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.17 (foreground color: #808182, background color: #5d8ce3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.17 (foreground color: #808182, background color: #5d8ce3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 3.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#8d8d8f\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"kk\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 79px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Байланысу</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/kk/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -   1\n+ Received  + 128\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.71,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#3c3c3f\",\n+               \"fontSize\": \"10.5pt (14px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<header class=\\\"site-header\\\">\",\n+                 \"target\": Array [\n+                   \"header\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<span>Бөлімдер</span>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \"button[aria-controls=\\\"wide-sections\\\"] > span\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#386bce\",\n+               \"contrastRatio\": 3.53,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#d8d8d8\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.71,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#3c3c3f\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"kk\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 79px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Байланысу</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/en/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#5d8ce3\",\n+               \"contrastRatio\": 1.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#808182\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.17 (foreground color: #808182, background color: #5d8ce3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.17 (foreground color: #808182, background color: #5d8ce3, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 3.17,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#8d8d8f\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"en\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.17 (foreground color: #8d8d8f, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Contact</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/en/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#386bce\",\n+               \"contrastRatio\": 3.53,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#d8d8d8\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.71,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#3c3c3f\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"en\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Contact</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/ru/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 58\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 1.47,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#d0d0d1\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.47 (foreground color: #d0d0d1, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"ru\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.47 (foreground color: #d0d0d1, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Связаться</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/ru/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#386bce\",\n+               \"contrastRatio\": 3.53,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#d8d8d8\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.53 (foreground color: #d8d8d8, background color: #386bce, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.71,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#3c3c3f\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"ru\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.71 (foreground color: #3c3c3f, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Связаться</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/kk/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 58\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 1.47,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#d0d0d1\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.47 (foreground color: #d0d0d1, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"kk\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.47 (foreground color: #d0d0d1, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Байланысу</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/kk/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 58\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#5786e0\",\n+               \"contrastRatio\": 1.11,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#8f9091\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.11 (foreground color: #8f9091, background color: #5786e0, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.11 (foreground color: #8f9091, background color: #5786e0, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99061\n[pid=99061][err] *** You are running in headless mode.\n[pid=99061][err] Could not find profile folder.\n[pid=99061] <process did exit: exitCode=1, signal=null>\n[pid=99061] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99061\n  - [pid=99061][err] *** You are running in headless mode.\n  - [pid=99061][err] Could not find profile folder.\n  - [pid=99061] <process did exit: exitCode=1, signal=null>\n  - [pid=99061] starting temporary directories cleanup\n  - [pid=99061] <gracefully close start>\n  - [pid=99061] <kill>\n  - [pid=99061] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99061] finished temporary directories cleanup\n  - [pid=99061] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-12 axe full-page and expanded-menu scans across all locales and both themes",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 9935,
+      "errors": [
+        "Error: 1440/en/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 58\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#6693e9\",\n+               \"contrastRatio\": 1.73,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#6b6c6d\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.73 (foreground color: #6b6c6d, background color: #6693e9, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.73 (foreground color: #6b6c6d, background color: #6693e9, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/ru/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 58\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#497ad7\",\n+               \"contrastRatio\": 1.93,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#b0b1b1\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.93 (foreground color: #b0b1b1, background color: #497ad7, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.93 (foreground color: #b0b1b1, background color: #497ad7, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/ru/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 58\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#5a89e1\",\n+               \"contrastRatio\": 1.01,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#88898a\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.01 (foreground color: #88898a, background color: #5a89e1, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.01 (foreground color: #88898a, background color: #5a89e1, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/kk/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -   1\n+ Received  + 128\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 2.09,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#afafb0\",\n+               \"fontSize\": \"10.5pt (14px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.09 (foreground color: #afafb0, background color: #fafafa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<header class=\\\"site-header\\\">\",\n+                 \"target\": Array [\n+                   \"header\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.09 (foreground color: #afafb0, background color: #fafafa, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<span>Бөлімдер</span>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \"button[aria-controls=\\\"wide-sections\\\"] > span\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#6d99ec\",\n+               \"contrastRatio\": 2.36,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#5b5c5d\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.36 (foreground color: #5b5c5d, background color: #6d99ec, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.36 (foreground color: #5b5c5d, background color: #6d99ec, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 2.09,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#afafb0\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.09 (foreground color: #afafb0, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"kk\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 79px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.09 (foreground color: #afafb0, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Байланысу</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 1440/kk/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -   1\n+ Received  + 128\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.97,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#454547\",\n+               \"fontSize\": \"10.5pt (14px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.97 (foreground color: #454547, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<header class=\\\"site-header\\\">\",\n+                 \"target\": Array [\n+                   \"header\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.97 (foreground color: #454547, background color: #101113, font size: 10.5pt (14px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<span>Бөлімдер</span>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \"button[aria-controls=\\\"wide-sections\\\"] > span\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#3c6fd0\",\n+               \"contrastRatio\": 3.07,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#cfcfcf\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.07 (foreground color: #cfcfcf, background color: #3c6fd0, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.07 (foreground color: #cfcfcf, background color: #3c6fd0, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 1.97,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#454547\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.97 (foreground color: #454547, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"kk\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 79px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.97 (foreground color: #454547, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Байланысу</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/en/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#608ee5\",\n+               \"contrastRatio\": 1.31,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#7a7b7c\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.31 (foreground color: #7a7b7c, background color: #608ee5, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.31 (foreground color: #7a7b7c, background color: #608ee5, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 2.97,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#929294\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.97 (foreground color: #929294, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"en\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.97 (foreground color: #929294, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Contact</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/en/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#5383dd\",\n+               \"contrastRatio\": 1.3,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#99999a\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.3 (foreground color: #99999a, background color: #5383dd, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.3 (foreground color: #99999a, background color: #5383dd, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">View projects</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 4.16,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#767678\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 4.16 (foreground color: #767678, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"en\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 4.16 (foreground color: #767678, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Contact</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/ru/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#6d99ec\",\n+               \"contrastRatio\": 2.36,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#5b5c5d\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.36 (foreground color: #5b5c5d, background color: #6d99ec, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.36 (foreground color: #5b5c5d, background color: #6d99ec, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 2.09,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#afafb0\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.09 (foreground color: #afafb0, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"ru\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.09 (foreground color: #afafb0, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Связаться</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/ru/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#3e70d1\",\n+               \"contrastRatio\": 2.88,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#cacacb\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.88 (foreground color: #cacacb, background color: #3e70d1, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.88 (foreground color: #cacacb, background color: #3e70d1, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Смотреть проекты</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#101113\",\n+               \"contrastRatio\": 2.1,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#49494b\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 2.1 (foreground color: #49494b, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"ru\\\" data-theme=\\\"dark\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 2.1 (foreground color: #49494b, background color: #101113, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Связаться</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/kk/light\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 93\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#5a89e2\",\n+               \"contrastRatio\": 1.04,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#878788\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 1.04 (foreground color: #878788, background color: #5a89e2, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 1.04 (foreground color: #878788, background color: #5a89e2, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#fafafa\",\n+               \"contrastRatio\": 3.43,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#878789\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.43 (foreground color: #878789, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<html lang=\\\"kk\\\" data-theme=\\\"light\\\" style=\\\"--header-height: 73px;\\\">\",\n+                 \"target\": Array [\n+                   \"html\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.43 (foreground color: #878789, background color: #fafafa, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-secondary\\\" href=\\\"#contact\\\">Байланысу</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-secondary\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]",
+        "Error: 375/kk/dark\n\nexpect(received).toEqual(expected) // deep equality\n\n- Expected  -  1\n+ Received  + 58\n\n- Array []\n+ Array [\n+   Object {\n+     \"description\": \"Ensure the contrast between foreground and background colors meets WCAG 2 AA minimum contrast ratio thresholds\",\n+     \"help\": \"Elements must meet minimum color contrast ratio thresholds\",\n+     \"helpUrl\": \"https://dequeuniversity.com/rules/axe/4.14/color-contrast?application=playwright\",\n+     \"id\": \"color-contrast\",\n+     \"impact\": \"serious\",\n+     \"nodes\": Array [\n+       Object {\n+         \"all\": Array [],\n+         \"any\": Array [\n+           Object {\n+             \"data\": Object {\n+               \"bgColor\": \"#729ef0\",\n+               \"contrastRatio\": 3.06,\n+               \"expectedContrastRatio\": \"4.5:1\",\n+               \"fgColor\": \"#4f4f51\",\n+               \"fontSize\": \"11.3pt (15px)\",\n+               \"fontWeight\": \"normal\",\n+               \"messageKey\": null,\n+             },\n+             \"id\": \"color-contrast\",\n+             \"impact\": \"serious\",\n+             \"message\": \"Element has insufficient color contrast of 3.06 (foreground color: #4f4f51, background color: #729ef0, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+             \"relatedNodes\": Array [\n+               Object {\n+                 \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+                 \"target\": Array [\n+                   \".button-primary.button[href$=\\\"#projects\\\"]\",\n+                 ],\n+               },\n+             ],\n+           },\n+         ],\n+         \"failureSummary\": \"Fix any of the following:\n+   Element has insufficient color contrast of 3.06 (foreground color: #4f4f51, background color: #729ef0, font size: 11.3pt (15px), font weight: normal). Expected contrast ratio of 4.5:1\",\n+         \"html\": \"<a class=\\\"button button-primary\\\" href=\\\"#projects\\\">Жобаларды көру</a>\",\n+         \"impact\": \"serious\",\n+         \"none\": Array [],\n+         \"target\": Array [\n+           \".button-primary.button[href$=\\\"#projects\\\"]\",\n+         ],\n+       },\n+     ],\n+     \"tags\": Array [\n+       \"cat.color\",\n+       \"wcag2aa\",\n+       \"wcag143\",\n+       \"TTv5\",\n+       \"TT13.c\",\n+       \"EN-301-549\",\n+       \"EN-9.1.4.3\",\n+       \"ACT\",\n+       \"RGAAv4\",\n+       \"RGAA-3.2.1\",\n+     ],\n+   },\n+ ]\n\n  144 |         await testInfo.attach(`axe-${width}-${locale}-${theme}`, { body: JSON.stringify(result), contentType: 'application/json' })\n  145 |         summary.push({ width, locale, theme, passes: result.passes.length, incomplete: result.incomplete.map(item => item.id), violations: result.violations })\n> 146 |         expect.soft(result.violations, `${width}/${locale}/${theme}`).toEqual([])\n      |                                                                       ^\n  147 |       }\n  148 |       if (width === 375) {\n  149 |         await page.getByTestId('menu').click()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 396,
+      "errors": [
+        "Error: expect(received).toBe(expected) // Object.is equality\n\nExpected: 1280\nReceived: 1372\n\n  180 |     for (const box of structure.controls) { expect(box.width).toBeGreaterThanOrEqual(44); expect(box.height).toBeGreaterThanOrEqual(44) }\n  181 |     await page.evaluate(() => { document.documentElement.style.fontSize = '200%' })\n> 182 |     expect(await page.evaluate(() => document.documentElement.scrollWidth)).toBe(1280)\n      |                                                                             ^\n  183 |     await testInfo.attach(`text-200-${locale}`, { body: await page.screenshot({ fullPage: true }), contentType: 'image/png' })\n  184 |     await page.evaluate(() => { document.documentElement.style.fontSize = '' })\n  185 |     await page.setViewportSize({ width: 320, height: 900 })\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99068\n[pid=99068][err] *** You are running in headless mode.\n[pid=99068][err] Could not find profile folder.\n[pid=99068] <process did exit: exitCode=1, signal=null>\n[pid=99068] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99068\n  - [pid=99068][err] *** You are running in headless mode.\n  - [pid=99068][err] Could not find profile folder.\n  - [pid=99068] <process did exit: exitCode=1, signal=null>\n  - [pid=99068] starting temporary directories cleanup\n  - [pid=99068] <gracefully close start>\n  - [pid=99068] <kill>\n  - [pid=99068] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99068] finished temporary directories cleanup\n  - [pid=99068] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-12 semantic headings, visible keyboard focus, touch targets and text resize/reflow",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5375,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  locator('.skip-link')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" locator('.skip-link') with timeout 5000ms\n  - waiting for locator('.skip-link')\n    14 × locator resolved to <a href=\"#main\" class=\"skip-link button button-primary\">Skip to content</a>\n       - unexpected value \"inactive\"\n\n\n  162 |   await page.goto('/')\n  163 |   await page.keyboard.press('Tab')\n> 164 |   await expect(page.locator('.skip-link')).toBeFocused()\n      |                                            ^\n  165 |   const outline = await page.locator('.skip-link').evaluate(item => ({ style: getComputedStyle(item).outlineStyle, width: parseFloat(getComputedStyle(item).outlineWidth) }))\n  166 |   expect(outline.style).toBe('solid')\n  167 |   expect(outline.width).toBeGreaterThanOrEqual(2)\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 312,
+      "errors": [
+        "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 4.5\nReceived:    1.5079175747560918\n\n  213 |     const buttonMinimum=Math.min(...['accent','accent-hover','accent-active'].map(key=>contrast(colors['on-accent'],colors[key])))\n  214 |     const focusMinimum=Math.min(...neutral.map(bg=>contrast(colors.focus,bg)))\n> 215 |     expect(textMinimum).toBeGreaterThanOrEqual(4.5); expect(buttonMinimum).toBeGreaterThanOrEqual(4.5);expect(focusMinimum).toBeGreaterThanOrEqual(3)\n      |                         ^\n  216 |     observations.push({theme,colors,textMinimum,buttonMinimum,focusMinimum})\n  217 |     await page.reload();await expect(page.locator('html')).toHaveAttribute('data-theme',theme)\n  218 |   }\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99075\n[pid=99075][err] *** You are running in headless mode.\n[pid=99075][err] Could not find profile folder.\n[pid=99075] <process did exit: exitCode=1, signal=null>\n[pid=99075] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99075\n  - [pid=99075][err] *** You are running in headless mode.\n  - [pid=99075][err] Could not find profile folder.\n  - [pid=99075] <process did exit: exitCode=1, signal=null>\n  - [pid=99075] starting temporary directories cleanup\n  - [pid=99075] <gracefully close start>\n  - [pid=99075] <kill>\n  - [pid=99075] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99075] finished temporary directories cleanup\n  - [pid=99075] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 446,
+      "errors": [
+        "Error: expect(received).toBeGreaterThanOrEqual(expected)\n\nExpected: >= 4.5\nReceived:    1.5079175747560918\n\n  213 |     const buttonMinimum=Math.min(...['accent','accent-hover','accent-active'].map(key=>contrast(colors['on-accent'],colors[key])))\n  214 |     const focusMinimum=Math.min(...neutral.map(bg=>contrast(colors.focus,bg)))\n> 215 |     expect(textMinimum).toBeGreaterThanOrEqual(4.5); expect(buttonMinimum).toBeGreaterThanOrEqual(4.5);expect(focusMinimum).toBeGreaterThanOrEqual(3)\n      |                         ^\n  216 |     observations.push({theme,colors,textMinimum,buttonMinimum,focusMinimum})\n  217 |     await page.reload();await expect(page.locator('html')).toHaveAttribute('data-theme',theme)\n  218 |   }\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 414,
+      "errors": []
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99107\n[pid=99107][err] *** You are running in headless mode.\n[pid=99107][err] Could not find profile folder.\n[pid=99107] <process did exit: exitCode=1, signal=null>\n[pid=99107] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99107\n  - [pid=99107][err] *** You are running in headless mode.\n  - [pid=99107][err] Could not find profile folder.\n  - [pid=99107] <process did exit: exitCode=1, signal=null>\n  - [pid=99107] starting temporary directories cleanup\n  - [pid=99107] <gracefully close start>\n  - [pid=99107] <kill>\n  - [pid=99107] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99107] finished temporary directories cleanup\n  - [pid=99107] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-14 reduced motion leaves navigation and preferences usable",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 510,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1063,
+      "errors": []
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99109\n[pid=99109][err] *** You are running in headless mode.\n[pid=99109][err] Could not find profile folder.\n[pid=99109] <process did exit: exitCode=1, signal=null>\n[pid=99109] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99109\n  - [pid=99109][err] *** You are running in headless mode.\n  - [pid=99109][err] Could not find profile folder.\n  - [pid=99109] <process did exit: exitCode=1, signal=null>\n  - [pid=99109] starting temporary directories cleanup\n  - [pid=99109] <gracefully close start>\n  - [pid=99109] <kill>\n  - [pid=99109] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99109] finished temporary directories cleanup\n  - [pid=99109] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-15 isolated unsupported preferences, denied storage and optional favicon failure",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1292,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 309,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99120\n[pid=99120][err] *** You are running in headless mode.\n[pid=99120][err] Could not find profile folder.\n[pid=99120] <process did exit: exitCode=1, signal=null>\n[pid=99120] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99120\n  - [pid=99120][err] *** You are running in headless mode.\n  - [pid=99120][err] Could not find profile folder.\n  - [pid=99120] <process did exit: exitCode=1, signal=null>\n  - [pid=99120] starting temporary directories cleanup\n  - [pid=99120] <gracefully close start>\n  - [pid=99120] <kill>\n  - [pid=99120] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99120] finished temporary directories cleanup\n  - [pid=99120] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 424,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "file": "acceptance.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "file": "acceptance.spec.ts",
+      "browser": "firefox",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 6,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "file": "acceptance.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1012,
+      "errors": []
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 0,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99129\n[pid=99129][err] *** You are running in headless mode.\n[pid=99129][err] Could not find profile folder.\n[pid=99129] <process did exit: exitCode=1, signal=null>\n[pid=99129] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99129\n  - [pid=99129][err] *** You are running in headless mode.\n  - [pid=99129][err] Could not find profile folder.\n  - [pid=99129] <process did exit: exitCode=1, signal=null>\n  - [pid=99129] starting temporary directories cleanup\n  - [pid=99129] <gracefully close start>\n  - [pid=99129] <kill>\n  - [pid=99129] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99129] finished temporary directories cleanup\n  - [pid=99129] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "the static review renders, opens a direct fragment, and navigates each section",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1077,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 319,
+      "errors": []
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99158\n[pid=99158][err] *** You are running in headless mode.\n[pid=99158][err] Could not find profile folder.\n[pid=99158] <process did exit: exitCode=1, signal=null>\n[pid=99158] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99158\n  - [pid=99158][err] *** You are running in headless mode.\n  - [pid=99158][err] Could not find profile folder.\n  - [pid=99158] <process did exit: exitCode=1, signal=null>\n  - [pid=99158] starting temporary directories cleanup\n  - [pid=99158] <gracefully close start>\n  - [pid=99158] <kill>\n  - [pid=99158] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99158] finished temporary directories cleanup\n  - [pid=99158] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "the small mobile menu supports skip, keyboard navigation, dismissal and heading focus",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5247,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByRole('link', { name: 'Skip to content' })\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByRole('link', { name: 'Skip to content' }) with timeout 5000ms\n  - waiting for getByRole('link', { name: 'Skip to content' })\n    14 × locator resolved to <a href=\"#main\" class=\"skip-link button button-primary\">Skip to content</a>\n       - unexpected value \"inactive\"\n\n\n  44 |   await page.goto('/')\n  45 |   await page.keyboard.press('Tab')\n> 46 |   await expect(page.getByRole('link', { name: 'Skip to content' })).toBeFocused()\n     |                                                                     ^\n  47 |   await page.keyboard.press('Enter')\n  48 |   await expect(page.getByRole('main')).toBeFocused()\n  49 |\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 514,
+      "errors": []
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99160\n[pid=99160][err] *** You are running in headless mode.\n[pid=99160][err] Could not find profile folder.\n[pid=99160] <process did exit: exitCode=1, signal=null>\n[pid=99160] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99160\n  - [pid=99160][err] *** You are running in headless mode.\n  - [pid=99160][err] Could not find profile folder.\n  - [pid=99160] <process did exit: exitCode=1, signal=null>\n  - [pid=99160] starting temporary directories cleanup\n  - [pid=99160] <gracefully close start>\n  - [pid=99160] <kill>\n  - [pid=99160] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99160] finished temporary directories cleanup\n  - [pid=99160] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "all three languages update text and metadata, preserve the section and persist",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5485,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-ru')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-ru') with timeout 5000ms\n  - waiting for getByTestId('lang-ru')\n    14 × locator resolved to <button lang=\"ru\" type=\"button\" title=\"Русский\" aria-pressed=\"true\" data-testid=\"lang-ru\" class=\"language-button\">RU</button>\n       - unexpected value \"inactive\"\n\n\n  85 |     await expect(page).toHaveURL(/#learning$/)\n  86 |     await expect(learning).toBeInViewport()\n> 87 |     await expect(page.getByTestId(`lang-${lang}`)).toBeFocused()\n     |                                                    ^\n  88 |   }\n  89 |\n  90 |   await page.getByTestId('lang-ru').click()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 241,
+      "errors": []
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99162\n[pid=99162][err] *** You are running in headless mode.\n[pid=99162][err] Could not find profile folder.\n[pid=99162] <process did exit: exitCode=1, signal=null>\n[pid=99162] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99162\n  - [pid=99162][err] *** You are running in headless mode.\n  - [pid=99162][err] Could not find profile folder.\n  - [pid=99162] <process did exit: exitCode=1, signal=null>\n  - [pid=99162] starting temporary directories cleanup\n  - [pid=99162] <gracefully close start>\n  - [pid=99162] <kill>\n  - [pid=99162] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99162] finished temporary directories cleanup\n  - [pid=99162] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "theme follows the system, remembers an explicit choice, and respects reduced motion",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 460,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 197,
+      "errors": []
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99164\n[pid=99164][err] *** You are running in headless mode.\n[pid=99164][err] Could not find profile folder.\n[pid=99164] <process did exit: exitCode=1, signal=null>\n[pid=99164] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99164\n  - [pid=99164][err] *** You are running in headless mode.\n  - [pid=99164][err] Could not find profile folder.\n  - [pid=99164] <process did exit: exitCode=1, signal=null>\n  - [pid=99164] starting temporary directories cleanup\n  - [pid=99164] <gracefully close start>\n  - [pid=99164] <kill>\n  - [pid=99164] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99164] finished temporary directories cleanup\n  - [pid=99164] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "invalid stored preference values use supported defaults",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 292,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 268,
+      "errors": []
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99193\n[pid=99193][err] *** You are running in headless mode.\n[pid=99193][err] Could not find profile folder.\n[pid=99193] <process did exit: exitCode=1, signal=null>\n[pid=99193] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99193\n  - [pid=99193][err] *** You are running in headless mode.\n  - [pid=99193][err] Could not find profile folder.\n  - [pid=99193] <process did exit: exitCode=1, signal=null>\n  - [pid=99193] starting temporary directories cleanup\n  - [pid=99193] <gracefully close start>\n  - [pid=99193] <kill>\n  - [pid=99193] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99193] finished temporary directories cleanup\n  - [pid=99193] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "blocked storage keeps language and theme controls usable and localizes the status",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 295,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 894,
+      "errors": []
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99195\n[pid=99195][err] *** You are running in headless mode.\n[pid=99195][err] Could not find profile folder.\n[pid=99195] <process did exit: exitCode=1, signal=null>\n[pid=99195] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99195\n  - [pid=99195][err] *** You are running in headless mode.\n  - [pid=99195][err] Could not find profile folder.\n  - [pid=99195] <process did exit: exitCode=1, signal=null>\n  - [pid=99195] starting temporary directories cleanup\n  - [pid=99195] <gracefully close start>\n  - [pid=99195] <kill>\n  - [pid=99195] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99195] finished temporary directories cleanup\n  - [pid=99195] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "content and controls fit from 320px to large desktop in every locale",
+      "file": "portfolio.smoke.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1178,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 786,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99197\n[pid=99197][err] *** You are running in headless mode.\n[pid=99197][err] Could not find profile folder.\n[pid=99197] <process did exit: exitCode=1, signal=null>\n[pid=99197] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99197\n  - [pid=99197][err] *** You are running in headless mode.\n  - [pid=99197][err] Could not find profile folder.\n  - [pid=99197] <process did exit: exitCode=1, signal=null>\n  - [pid=99197] starting temporary directories cleanup\n  - [pid=99197] <gracefully close start>\n  - [pid=99197] <kill>\n  - [pid=99197] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99197] finished temporary directories cleanup\n  - [pid=99197] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 320px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 928,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 781,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99199\n[pid=99199][err] *** You are running in headless mode.\n[pid=99199][err] Could not find profile folder.\n[pid=99199] <process did exit: exitCode=1, signal=null>\n[pid=99199] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99199\n  - [pid=99199][err] *** You are running in headless mode.\n  - [pid=99199][err] Could not find profile folder.\n  - [pid=99199] <process did exit: exitCode=1, signal=null>\n  - [pid=99199] starting temporary directories cleanup\n  - [pid=99199] <gracefully close start>\n  - [pid=99199] <kill>\n  - [pid=99199] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99199] finished temporary directories cleanup\n  - [pid=99199] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 375px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 933,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 787,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99229\n[pid=99229][err] *** You are running in headless mode.\n[pid=99229][err] Could not find profile folder.\n[pid=99229] <process did exit: exitCode=1, signal=null>\n[pid=99229] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99229\n  - [pid=99229][err] *** You are running in headless mode.\n  - [pid=99229][err] Could not find profile folder.\n  - [pid=99229] <process did exit: exitCode=1, signal=null>\n  - [pid=99229] starting temporary directories cleanup\n  - [pid=99229] <gracefully close start>\n  - [pid=99229] <kill>\n  - [pid=99229] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99229] finished temporary directories cleanup\n  - [pid=99229] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 390px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 966,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 811,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99231\n[pid=99231][err] *** You are running in headless mode.\n[pid=99231][err] Could not find profile folder.\n[pid=99231] <process did exit: exitCode=1, signal=null>\n[pid=99231] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99231\n  - [pid=99231][err] *** You are running in headless mode.\n  - [pid=99231][err] Could not find profile folder.\n  - [pid=99231] <process did exit: exitCode=1, signal=null>\n  - [pid=99231] starting temporary directories cleanup\n  - [pid=99231] <gracefully close start>\n  - [pid=99231] <kill>\n  - [pid=99231] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99231] finished temporary directories cleanup\n  - [pid=99231] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 768px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 962,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 881,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99233\n[pid=99233][err] *** You are running in headless mode.\n[pid=99233][err] Could not find profile folder.\n[pid=99233] <process did exit: exitCode=1, signal=null>\n[pid=99233] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99233\n  - [pid=99233][err] *** You are running in headless mode.\n  - [pid=99233][err] Could not find profile folder.\n  - [pid=99233] <process did exit: exitCode=1, signal=null>\n  - [pid=99233] starting temporary directories cleanup\n  - [pid=99233] <gracefully close start>\n  - [pid=99233] <kill>\n  - [pid=99233] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99233] finished temporary directories cleanup\n  - [pid=99233] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1024px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 973,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 860,
+      "errors": []
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99235\n[pid=99235][err] *** You are running in headless mode.\n[pid=99235][err] Could not find profile folder.\n[pid=99235] <process did exit: exitCode=1, signal=null>\n[pid=99235] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99235\n  - [pid=99235][err] *** You are running in headless mode.\n  - [pid=99235][err] Could not find profile folder.\n  - [pid=99235] <process did exit: exitCode=1, signal=null>\n  - [pid=99235] starting temporary directories cleanup\n  - [pid=99235] <gracefully close start>\n  - [pid=99235] <kill>\n  - [pid=99235] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99235] finished temporary directories cleanup\n  - [pid=99235] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "refined grids, direct fragment and theme actions at 1440px in every locale and theme",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1032,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "file": "refinement.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 202,
+      "errors": []
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "file": "refinement.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99265\n[pid=99265][err] *** You are running in headless mode.\n[pid=99265][err] Could not find profile folder.\n[pid=99265] <process did exit: exitCode=1, signal=null>\n[pid=99265] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99265\n  - [pid=99265][err] *** You are running in headless mode.\n  - [pid=99265][err] Could not find profile folder.\n  - [pid=99265] <process did exit: exitCode=1, signal=null>\n  - [pid=99265] starting temporary directories cleanup\n  - [pid=99265] <gracefully close start>\n  - [pid=99265] <kill>\n  - [pid=99265] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99265] finished temporary directories cleanup\n  - [pid=99265] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "approved contact destinations, project links and keyboard actions stay usable",
+      "file": "refinement.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 277,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1125,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "file": "teacher.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99267\n[pid=99267][err] *** You are running in headless mode.\n[pid=99267][err] Could not find profile folder.\n[pid=99267] <process did exit: exitCode=1, signal=null>\n[pid=99267] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99267\n  - [pid=99267][err] *** You are running in headless mode.\n  - [pid=99267][err] Could not find profile folder.\n  - [pid=99267] <process did exit: exitCode=1, signal=null>\n  - [pid=99267] starting temporary directories cleanup\n  - [pid=99267] <gracefully close start>\n  - [pid=99267] <kill>\n  - [pid=99267] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99267] finished temporary directories cleanup\n  - [pid=99267] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5794,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-kk')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-kk') with timeout 5000ms\n  - waiting for getByTestId('lang-kk')\n    14 × locator resolved to <button lang=\"kk\" type=\"button\" title=\"Қазақша\" aria-pressed=\"true\" data-testid=\"lang-kk\" class=\"language-button\">KK</button>\n       - unexpected value \"inactive\"\n\n\n  21 |       await expect(button).toHaveText(locale.toUpperCase())\n  22 |       await button.click()\n> 23 |       await expect(button).toBeFocused()\n     |                            ^\n  24 |       await expect(button).toHaveAttribute('aria-pressed','true')\n  25 |       await expect(page.locator('html')).toHaveAttribute('lang',locale)\n  26 |       await expect(page).toHaveTitle(new RegExp(names[locale]))\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 1151,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "file": "teacher.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99269\n[pid=99269][err] *** You are running in headless mode.\n[pid=99269][err] Could not find profile folder.\n[pid=99269] <process did exit: exitCode=1, signal=null>\n[pid=99269] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99269\n  - [pid=99269][err] *** You are running in headless mode.\n  - [pid=99269][err] Could not find profile folder.\n  - [pid=99269] <process did exit: exitCode=1, signal=null>\n  - [pid=99269] starting temporary directories cleanup\n  - [pid=99269] <gracefully close start>\n  - [pid=99269] <kill>\n  - [pid=99269] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99269] finished temporary directories cleanup\n  - [pid=99269] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 5968,
+      "errors": [
+        "Error: expect(locator).toBeFocused() failed\n\nLocator:  getByTestId('lang-kk')\nExpected: focused\nReceived: inactive\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toBeFocused\" getByTestId('lang-kk') with timeout 5000ms\n  - waiting for getByTestId('lang-kk')\n    14 × locator resolved to <button lang=\"kk\" type=\"button\" title=\"Қазақша\" aria-pressed=\"true\" data-testid=\"lang-kk\" class=\"language-button\">KK</button>\n       - unexpected value \"inactive\"\n\n\n  21 |       await expect(button).toHaveText(locale.toUpperCase())\n  22 |       await button.click()\n> 23 |       await expect(button).toBeFocused()\n     |                            ^\n  24 |       await expect(button).toHaveAttribute('aria-pressed','true')\n  25 |       await expect(page.locator('html')).toHaveAttribute('lang',locale)\n  26 |       await expect(page).toHaveTitle(new RegExp(names[locale]))\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "file": "teacher.spec.ts",
+      "browser": "chrome",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 288,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "file": "teacher.spec.ts",
+      "browser": "firefox",
+      "outcome": "unexpected",
+      "status": "failed",
+      "durationMs": 1,
+      "errors": [
+        "Error: browserType.launch: Failed to launch the browser process.\nBrowser logs:\n\n<launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n<launched> pid=99271\n[pid=99271][err] *** You are running in headless mode.\n[pid=99271][err] Could not find profile folder.\n[pid=99271] <process did exit: exitCode=1, signal=null>\n[pid=99271] starting temporary directories cleanup\nCall log:\n  - <launching> [REDACTED_LOCAL_PATH] -no-remote -headless -profile [REDACTED_TEMP_PATH] -juggler-pipe -silent\n  - <launched> pid=99271\n  - [pid=99271][err] *** You are running in headless mode.\n  - [pid=99271][err] Could not find profile folder.\n  - [pid=99271] <process did exit: exitCode=1, signal=null>\n  - [pid=99271] starting temporary directories cleanup\n  - [pid=99271] <gracefully close start>\n  - [pid=99271] <kill>\n  - [pid=99271] <skipped force kill spawnedProcess.killed=false processClosed=true>\n  - [pid=99271] finished temporary directories cleanup\n  - [pid=99271] <gracefully close end>\n"
+      ]
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "file": "teacher.spec.ts",
+      "browser": "webkit",
+      "outcome": "expected",
+      "status": "passed",
+      "durationMs": 528,
+      "errors": []
+    }
+  ]
+}

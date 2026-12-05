@@ -1,0 +1,31 @@
+{
+  "viewport": 1280,
+  "fontSize": "200%",
+  "scrollWidth": 1372,
+  "overflow": [
+    {
+      "tag": "DIV",
+      "class": "header-tools flex items-center",
+      "left": 1115.5625,
+      "right": 1372.40625
+    },
+    {
+      "tag": "DIV",
+      "class": "language-control",
+      "left": 1115.5625,
+      "right": 1309.21875
+    },
+    {
+      "tag": "BUTTON",
+      "class": "language-button",
+      "left": 1244.25,
+      "right": 1306.21875
+    },
+    {
+      "tag": "BUTTON",
+      "class": "control theme-control",
+      "left": 1328.40625,
+      "right": 1372.40625
+    }
+  ]
+}

@@ -1,0 +1,36 @@
+{
+  "date": "2026-12-04",
+  "authenticated": false,
+  "results": [
+    {
+      "url": "https://github.com/bdaniyar",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar"
+    },
+    {
+      "url": "https://github.com/bdaniyar/hotel-booking-api",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/hotel-booking-api"
+    },
+    {
+      "url": "https://github.com/bdaniyar/interview-trainer",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/interview-trainer"
+    },
+    {
+      "url": "https://github.com/bdaniyar/oqyai",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/oqyai"
+    },
+    {
+      "url": "https://www.linkedin.com/in/bdaniyar/",
+      "status": 999,
+      "finalURL": "https://www.linkedin.com/in/bdaniyar"
+    },
+    {
+      "url": "https://t.me/brdaniyar",
+      "status": 200,
+      "finalURL": "https://t.me/brdaniyar"
+    }
+  ]
+}

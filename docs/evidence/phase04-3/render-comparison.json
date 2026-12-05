@@ -1,0 +1,233 @@
+{
+  "method": "Actual full-page screenshots; decode PNG filters to RGBA using Python stdlib, compare every pixel excluding PNG metadata; same viewport/locale/theme and reduced motion. Raw captures remain private.",
+  "results": [
+    {
+      "browser": "chrome",
+      "width": 320,
+      "locale": "kk",
+      "theme": "dark",
+      "beforeSize": [
+        320,
+        9805
+      ],
+      "afterSize": [
+        320,
+        9805
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "d92a08056719d53b3881ed32c1b632c9f4cdc68abf9b481d9ea667902e93306d",
+      "afterPixelsSHA256": "d92a08056719d53b3881ed32c1b632c9f4cdc68abf9b481d9ea667902e93306d",
+      "scrollWidth": 320
+    },
+    {
+      "browser": "chrome",
+      "width": 375,
+      "locale": "ru",
+      "theme": "light",
+      "beforeSize": [
+        375,
+        8905
+      ],
+      "afterSize": [
+        375,
+        8905
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "c18797a6db5a3d1e81cb8da61a419cbd98e7ba06b49e937df32686880cbe0c0d",
+      "afterPixelsSHA256": "c18797a6db5a3d1e81cb8da61a419cbd98e7ba06b49e937df32686880cbe0c0d",
+      "scrollWidth": 375
+    },
+    {
+      "browser": "chrome",
+      "width": 390,
+      "locale": "en",
+      "theme": "light",
+      "beforeSize": [
+        390,
+        8418
+      ],
+      "afterSize": [
+        390,
+        8418
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "cfadd96a8c3e8458615420166278334d7c9a5ec9c60a4eb041b24f1c002ddaa7",
+      "afterPixelsSHA256": "cfadd96a8c3e8458615420166278334d7c9a5ec9c60a4eb041b24f1c002ddaa7",
+      "scrollWidth": 390
+    },
+    {
+      "browser": "chrome",
+      "width": 768,
+      "locale": "kk",
+      "theme": "dark",
+      "beforeSize": [
+        768,
+        5642
+      ],
+      "afterSize": [
+        768,
+        5642
+      ],
+      "samePixels": false,
+      "markupEqual": true,
+      "beforePixelsSHA256": "986a4f4607a55ec6df7629839a09f0a27ac06db24a5fc260f4ed2b73681eee55",
+      "afterPixelsSHA256": "59e02f259529abad4788822039dfb193d457d30868a516c7ff29d290e55fac25",
+      "scrollWidth": 768
+    },
+    {
+      "browser": "chrome",
+      "width": 1024,
+      "locale": "ru",
+      "theme": "light",
+      "beforeSize": [
+        1024,
+        5282
+      ],
+      "afterSize": [
+        1024,
+        5282
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "1b66c372160ae3b33b5125e6c134173d71452fffb0843eca52547aa42b667b67",
+      "afterPixelsSHA256": "1b66c372160ae3b33b5125e6c134173d71452fffb0843eca52547aa42b667b67",
+      "scrollWidth": 1024
+    },
+    {
+      "browser": "chrome",
+      "width": 1440,
+      "locale": "en",
+      "theme": "dark",
+      "beforeSize": [
+        1440,
+        5243
+      ],
+      "afterSize": [
+        1440,
+        5243
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "c6d8e01ddb75c9160b84be2ea6303acab82424295fe6cca99179628bf5c5d0d7",
+      "afterPixelsSHA256": "c6d8e01ddb75c9160b84be2ea6303acab82424295fe6cca99179628bf5c5d0d7",
+      "scrollWidth": 1440
+    },
+    {
+      "browser": "webkit",
+      "width": 320,
+      "locale": "kk",
+      "theme": "dark",
+      "beforeSize": [
+        320,
+        9805
+      ],
+      "afterSize": [
+        320,
+        9805
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "53d37ad8c5a198ec1c9b56deacea0e623b8f30585d767674f8d2618aa9ba6f91",
+      "afterPixelsSHA256": "53d37ad8c5a198ec1c9b56deacea0e623b8f30585d767674f8d2618aa9ba6f91",
+      "scrollWidth": 320
+    },
+    {
+      "browser": "webkit",
+      "width": 375,
+      "locale": "ru",
+      "theme": "light",
+      "beforeSize": [
+        375,
+        8905
+      ],
+      "afterSize": [
+        375,
+        8905
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "0ad1e4bd467a6dd9fcb868a69209242f624630614f9d1f4fafe009f146a5023c",
+      "afterPixelsSHA256": "0ad1e4bd467a6dd9fcb868a69209242f624630614f9d1f4fafe009f146a5023c",
+      "scrollWidth": 375
+    },
+    {
+      "browser": "webkit",
+      "width": 390,
+      "locale": "en",
+      "theme": "light",
+      "beforeSize": [
+        390,
+        8418
+      ],
+      "afterSize": [
+        390,
+        8418
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "5b0007e41b4d386da9910d62f328702c4fefc2a9b2defd2f5878f265b126639a",
+      "afterPixelsSHA256": "5b0007e41b4d386da9910d62f328702c4fefc2a9b2defd2f5878f265b126639a",
+      "scrollWidth": 390
+    },
+    {
+      "browser": "webkit",
+      "width": 768,
+      "locale": "kk",
+      "theme": "dark",
+      "beforeSize": [
+        768,
+        5642
+      ],
+      "afterSize": [
+        768,
+        5642
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "a92c2b603997c88cc6704dbfa5a6a1aab482e169d79d20b4d796140227ffb6ac",
+      "afterPixelsSHA256": "a92c2b603997c88cc6704dbfa5a6a1aab482e169d79d20b4d796140227ffb6ac",
+      "scrollWidth": 768
+    },
+    {
+      "browser": "webkit",
+      "width": 1024,
+      "locale": "ru",
+      "theme": "light",
+      "beforeSize": [
+        1024,
+        5282
+      ],
+      "afterSize": [
+        1024,
+        5282
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "9e3c57667fe3654bfbee5f3791aa94a0feb54905cfc8e49d66bf7b50059c90e2",
+      "afterPixelsSHA256": "9e3c57667fe3654bfbee5f3791aa94a0feb54905cfc8e49d66bf7b50059c90e2",
+      "scrollWidth": 1024
+    },
+    {
+      "browser": "webkit",
+      "width": 1440,
+      "locale": "en",
+      "theme": "dark",
+      "beforeSize": [
+        1440,
+        5243
+      ],
+      "afterSize": [
+        1440,
+        5243
+      ],
+      "samePixels": true,
+      "markupEqual": true,
+      "beforePixelsSHA256": "f68d996604309723b1db09c60137baf54c6d471b84fafdb2e98997ba39f0425f",
+      "afterPixelsSHA256": "f68d996604309723b1db09c60137baf54c6d471b84fafdb2e98997ba39f0425f",
+      "scrollWidth": 1440
+    }
+  ]
+}
