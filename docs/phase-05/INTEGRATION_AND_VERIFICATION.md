@@ -78,3 +78,7 @@ Only after real hosted success should site_url/demo/launch metadata and hosted a
 - TC-23/AC-08: final deployed network/storage/provider-cookie/privacy and redirects NOT_RUN. The updated disclosure is prepared from real host infrastructure observations, not a fabricated deployed-site PASS.
 
 All five actual teacher checkpoints, Codex public-project-reference/raw-evidence handoff clarification and later final submission remain separate owner/teacher actions. Phase 06 input evidence is prepared, but hosted and required manual acceptance are not complete. Work stops short of final PDFs/slides/reflection, v1.0 and form submission.
+
+## Upload control availability at handoff
+
+A final read-only attempt to use the previously open Safari File Manager could not bind its window: native calls returned timeoutReached, and inventory reported the browser access host unavailable. No upload or File Manager modification occurred. [Availability record](../evidence/phase05/upload-control-availability.json). The owner can upload the prepared five-file archive without sharing credentials; actual hosted verification follows once the portfolio replaces the welcome page. The earlier native Safari local smoke is a separate, genuinely completed observation and is not erased or extended by this later control limitation.
