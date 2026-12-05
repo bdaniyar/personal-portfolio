@@ -34,4 +34,6 @@ T-40 records the genuine Phase 05integration themeFAIL; T-41 its successful rete
 
 T-46 retains the initial hosted harness FAIL; T-47 records actual successful hosted TC-21/23 retests, T-08 the genuine contact/privacy criterion, and T-48 limited actual Safari hosted smoke.
 
-The CSV has46 historical/executed records:43PASS and retained T-14/T-40/T-46 FAIL rows. This is not46 complete cases. The latest23-case plan has19PASS,0FAIL and4PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-05/INTEGRATION_AND_VERIFICATION.md).
+T-49 records the successful Telegram follow-up after the initial navigation timeout; T-50 records the owner's subsequent actual manual LinkedIn success, completing TC-06. Its automated999 remains historical and is not changed to200.
+
+The CSV has48 historical/executed records:45PASS and retained T-14/T-40/T-46 FAIL rows. This is not48 complete cases. The latest23-case plan has20PASS,0FAIL and3PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-05/INTEGRATION_AND_VERIFICATION.md).

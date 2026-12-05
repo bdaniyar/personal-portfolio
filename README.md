@@ -10,6 +10,7 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 
 - [Live portfolio](https://bdaniyar.freedev.app/)
 - [Actual hosted verification](docs/phase-05/HOSTED_VERIFICATION.md)
+- [Phase05 verification review PR#7](https://github.com/bdaniyar/tsis01-24B031718/pull/7)
 - [Repository](https://github.com/bdaniyar/tsis01-24B031718)
 - [Current Phase 05 integration and verified upload](docs/phase-05/INTEGRATION_AND_VERIFICATION.md)
 - [Exact InfinityFree upload files](docs/phase-05/UPLOAD_CHECKLIST.md)
@@ -25,7 +26,7 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 
 ## Scope
 
-A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Phase 04.2 fixes and real owner EN/RU/KK publication approval are recorded; both interface defects remain verified fixed. Phase 04.3 aligns menu state, centralizes static lookups and scopes Tailwind source scanning without changing approved presentation. Production builds and reproduces locally. Phase 04.4 preserves a genuine independent read-only review, implements verified corrections and records delegated decisions. The owner approved the engineering results; PRs #4/#5 and the focused deployment corrections #6 are merged. Finalmain ee6488f is verified. The owner uploaded the five-file candidate to https://bdaniyar.freedev.app/ on December5,2026. All remote hashes match source; actual hosted checks pass14/14. Acceptance is19/23 PASS with4pending cases and17/19 PASS with2pending criteria. Human peer, missing devices/browsers, restricted external destinations, teacher supervision and final submission remain pending.
+A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Phase 04.2 fixes and real owner EN/RU/KK publication approval are recorded; both interface defects remain verified fixed. Phase 04.3 aligns menu state, centralizes static lookups and scopes Tailwind source scanning without changing approved presentation. Production builds and reproduces locally. Phase 04.4 preserves a genuine independent read-only review, implements verified corrections and records delegated decisions. The owner approved the engineering results; PRs #4/#5 and the focused deployment corrections #6 are merged. Finalmain ee6488f is verified. The owner uploaded the five-file candidate to https://bdaniyar.freedev.app/ on December5,2026. All remote hashes match source; actual hosted checks pass14/14. Acceptance is20/23 PASS with3pending cases and17/19 PASS with2pending criteria. Human peer, missing devices/browsers, teacher supervision and final submission remain pending.
 
 ## How to run
 

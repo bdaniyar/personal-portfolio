@@ -1,0 +1,18 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Almaty",
+  "siteURL": "https://bdaniyar.freedev.app/",
+  "approvedDestination": "https://www.linkedin.com/in/bdaniyar/",
+  "source": "Actual owner message in this conversation after hosted automated testing.",
+  "exactOwnerStatement": "линкедин открывается я проверил ",
+  "reportedOutcome": "LinkedIn opens successfully in the owner manual check.",
+  "status": "PASS - owner-reported manual destination check",
+  "browserVersion": null,
+  "device": null,
+  "httpStatus": null,
+  "limitations": [
+    "No browser/device/version or HTTP status was supplied; none is inferred.",
+    "Automated HTTP999/sign-in-wall result remains preserved as an environment/service restriction.",
+    "Owner link checking is not an independent peer session, physical-device evidence or teacher observation."
+  ]
+}

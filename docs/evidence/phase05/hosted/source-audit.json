@@ -1,11 +1,11 @@
 {
   "date": "2026-12-05",
-  "generatedAtUTC": "2026-12-05T09:33:54.891560+00:00",
+  "generatedAtUTC": "2026-12-05T09:43:51.883134+00:00",
   "tool": "scripts/audit-source.py",
   "candidateBase": "f733de1e075cde10a7789eab44eb300ef164b1cf",
-  "workingFiles": 481,
-  "reachableGitBlobs": 673,
-  "textItemsScanned": 991,
+  "workingFiles": 489,
+  "reachableGitBlobs": 718,
+  "textItemsScanned": 1041,
   "patterns": [
     "private-key",
     "github-token",

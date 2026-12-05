@@ -60,9 +60,9 @@ The stable hosted visits have no failed requests, HTTP errors, console/page erro
 
 ## Acceptance and remaining manual work
 
-**23 cases:19 PASS /0 FAIL /4 PENDING. 19 criteria:17 PASS /0 FAIL /2 PENDING.** TC-21/23 and AC-08 now have actual hosted evidence. Browser groups/supplemental rows do not inflate case counts. The official CSV has46 real records (43PASS/3historicalFAIL), retaining every old byte, initial failure and successful retest.
+**23 cases:20 PASS /0 FAIL /3 PENDING. 19 criteria:17 PASS /0 FAIL /2 PENDING.** TC-21/23 and AC-08 now have actual hosted evidence. Browser groups/supplemental rows do not inflate case counts. The official CSV has48 real records (45PASS/3historicalFAIL), retaining every old byte, initial failure and successful retest.
 
-- TC-06: actual hosted clicks reach the three public project repositories and GitHub profile with200. LinkedIn remains999/sign-in wall; Telegram's browser click is incomplete despite its earlier HTTPS200. No email/message sent.
+- TC-06: actual hosted clicks reach the three public project repositories and GitHub profile with200. The owner subsequently confirmed successful manual LinkedIn opening; automated999/sign-in-wall results remain historical. TC-06 is complete. Telegram's initial DOM-completion timeout was followed by an actual hosted-card verification:200, correct contact title and approved handle. No email/message sent.
 - TC-11: emulated layouts pass; physical mobile/tablet portion NOT_RUN.
 - TC-17/AC-18: one real independent participant still needed; local performance subcheck passes. [Live-site six-task protocol](../testing/PEER_TEST_PROTOCOL.md).
 - TC-18/AC-19: Chrome/WebKit and limited actual Safari desktop observations do not complete Firefox, Edge, physical iOS/Android or actual teacher review. The known failed Firefox setup was not repeatedly retried; Edge was unavailable.

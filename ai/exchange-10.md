@@ -338,6 +338,10 @@ Prioritize completing the mandatory assignment before the deadline.
   {
     "timestamp": "2026-12-05T09:01:24.478Z",
     "text": "Загружено. ZIP успешно распакован в /htdocs.\n\n[https://bdaniyar.freedev.app/](https://bdaniyar.freedev.app/)\n\nПродолжай Phase 05, проверь контрольные суммы загруженных файлов и выполни все hosted tests.\n"
+  },
+  {
+    "timestamp": "2026-12-05T09:40:10.100Z",
+    "text": "линкедин открывается я проверил \n"
   }
 ]
 ````
@@ -498,6 +502,26 @@ SHA-256 всех пяти загруженных файлов совпали в 
 Обновлены `submission.json`, demo/source-файлы, тест-план, traceability и privacy statement. В отчёте сохранены исходный неуспешный прогон и ретесты. Код сайта и загруженная сборка не менялись — повторная загрузка не нужна.
 
 
+---
+
+Повторная production-сборка прошла и воспроизвела те же пять файлов. Перед публикацией скриншотов удалён один EXIF-блок из копии; пиксели и приватный оригинал сохранены. Аудит больше не находит метаданных в публичных PNG или совпадений с проверяемыми шаблонами секретов. Сохраняю результаты в Git и готовлю PR.
+
+
+---
+
+Telegram удалось подтвердить отдельной проверкой: HTTP 200, правильный `@brdaniyar` и страница контакта. Первоначальный тайм-аут сохранён в отчёте. Из внешних ссылок неподтверждённым остаётся LinkedIn с ответом 999. [PR #7](https://github.com/bdaniyar/tsis01-24B031718/pull/7) открыт для ревью.
+
+
+---
+
+Запишу вашу ручную проверку LinkedIn в evidence и закрою TC-06. Автоматический ответ 999 останется в истории. Приёмка теперь: **20 PASS / 3 PENDING из 23**; оставшиеся проверки — устройства, независимый участник и браузерная матрица.
+
+
+---
+
+Ручная проверка LinkedIn внесена в отчёт с указанием, что её выполнили вы. Браузер и устройство не указаны, поэтому новых результатов в матрицу совместимости не добавляю. Все доступные hosted-проверки завершены; сохраняю окончательные результаты и обновляю PR #7.
+
+
 ````
 
 ### Hosted final response prepared for delivery
@@ -505,18 +529,18 @@ SHA-256 всех пяти загруженных файлов совпали в 
 This delivery copy is explicitly prepared before the final commit/push and must be compared with actual chat after receipt. The earlier delivered preparation response remains unchanged in the actual-response block and private FINAL_PREPARATION_RESPONSE.md. Missing human/device/teacher observations are not claimed complete.
 
 ````text
-Проверил [опубликованный сайт](https://bdaniyar.freedev.app/).
+Учёл вашу проверку LinkedIn: **TC-06 закрыт**. Проверил [опубликованный сайт](https://bdaniyar.freedev.app/).
 
-- **5/5 файлов:** SHA-256, размеры и MIME совпадают с production-сборкой. [Полный список](docs/phase-05/UPLOAD_CHECKLIST.md).
+- **5/5 файлов:** SHA-256, размеры и MIME совпадают с production-сборкой. [Полный список]([REDACTED_LOCAL_PATH]).
 - **Hosted tests: 14/14 PASS** в Chrome/WebKit. Проверены 10 разделов, EN/RU/KK, метаданные, темы, сохранение настроек, меню, клавиатура, фокус и ширины 320/375/1440 px.
 - Axe: **0 нарушений в 6 состояниях**, с 6 неполными проверками контраста. Есть ограниченная проверка в настоящем Safari.
 - PR #4/#5/#6 объединены; опубликован исходник `ee6488f`. Интеграционные проверки: **90/90**, production: **34/34**, Python: **4/4**. Сборка воспроизводится.
 
-HTTPS действителен. Хостинг использует технический cookie `__test`, отражённый в privacy statement. Автоматического HTTP→HTTPS перенаправления и HSTS нет.
+HTTPS действителен. Хостинг использует технический cookie `__test` без Secure/HttpOnly, отражённый в privacy statement. LocalStorage содержит только `portfolio.locale` и `portfolio.theme`. Автоматического HTTP→HTTPS перенаправления и HSTS нет.
 
-Приёмка: **19 PASS / 4 PENDING из 23**; критерии: **17 PASS / 2 PENDING из 19**. Остались физические устройства, независимый участник, полная браузерная матрица и внешние ограничения: LinkedIn 999, неполностью подтверждённый переход Telegram. Нужны реальные наблюдения преподавателя.
+Приёмка: **20 PASS / 3 PENDING из 23**; критерии: **17 PASS / 2 PENDING из 19**. Остались физические устройства, независимый участник, полная браузерная матрица. Telegram подтверждён отдельной проверкой, LinkedIn — вашей ручной проверкой; автоматический 999 сохранён в истории. Нужны реальные наблюдения преподавателя.
 
-[Отчёт, контрольные суммы и скриншоты](docs/phase-05/HOSTED_VERIFICATION.md) сохранены; официальные metadata и demo обновлены. Данные готовы для Phase 06 с указанными ручными проверками. Финальный `v1.0` и документы Phase 06 ещё не создавались.
+[Отчёт, контрольные суммы и скриншоты]([REDACTED_LOCAL_PATH]) сохранены; официальные metadata и demo обновлены в [PR #7](https://github.com/bdaniyar/tsis01-24B031718/pull/7), открытом для ревью. Данные готовы для Phase 06 с указанными ручными проверками. Финальный `v1.0` и документы Phase 06 ещё не создавались.
 
 ````
 
@@ -526,7 +550,7 @@ Guarded normal PR4/5/6 merges; real owner engineering/review evaluation; theme t
 
 ## Problems found
 
-Initial integration exposed the theme startup race; controlled fixture failed both engines before correction. Initial hosted run13PASS/1FAIL counted client-cancelled favicon requests during rapid document replacement. Independent stable favicon visit succeeded. Initial screenshots caught theme-transition colors. Public-copy metadata audit found an eXIf chunk in one WebKit screenshot. LinkedIn remains999; Telegram browser destination completion was not established; actual Safari hosted keyboard attempt was interrupted by native input failure/session reset. HTTP does not automatically redirect to HTTPS and provider cookie flags lack Secure/HttpOnly.
+Initial integration exposed the theme startup race; controlled fixture failed both engines before correction. Initial hosted run13PASS/1FAIL counted client-cancelled favicon requests during rapid document replacement. Independent stable favicon visit succeeded. Initial screenshots caught theme-transition colors. Public-copy metadata audit found an eXIf chunk in one WebKit screenshot. LinkedIn automation returned999; the owner later reported successful manual opening, completing TC-06; Telegram initially timed out waiting for DOM completion, then a document-commit/rendered-handle follow-up verified the expected contact with200; actual Safari hosted keyboard attempt was interrupted by native input failure/session reset. HTTP does not automatically redirect to HTTPS and provider cookie flags lack Secure/HttpOnly.
 
 ## Changes made
 

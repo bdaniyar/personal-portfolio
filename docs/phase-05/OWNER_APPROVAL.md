@@ -31,3 +31,7 @@ On December5,2026 (Asia/Almaty), the owner wrote:
 > Продолжай Phase 05, проверь контрольные суммы загруженных файлов и выполни все hosted tests.
 
 This confirms owner-performed upload and authorizes hosted verification. It supersedes the earlier not-yet-uploaded status, without inventing an exact upload time, teacher review, independent participant or approval of every new Phase05 output. [Actual remote checks and results](HOSTED_VERIFICATION.md).
+
+## Actual owner LinkedIn check
+
+On December5,2026 the owner reported: “линкедин открывается я проверил”. This confirms successful manual opening of the approved LinkedIn link and completes the remaining TC-06 destination check. The earlier automated999 is retained. No browser/version/device/HTTP status was supplied; no independent peer, teacher or device-matrix result is inferred. [Structured receipt](../evidence/phase05/hosted/owner-linkedin-check.json).

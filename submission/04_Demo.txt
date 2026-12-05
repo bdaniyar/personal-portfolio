@@ -3,6 +3,6 @@ Commit: ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e
 Test credentials: not required
 Known limitations:
 Owner reported upload December 5, 2026 (Asia/Almaty); all five file hashes match source. Actual hosted Chrome/WebKit checks: 14/14 PASS.
-Physical devices, independent peer, remaining browser matrix and teacher observation are pending. LinkedIn returns 999/sign-in wall; Telegram browser navigation remains incomplete.
+Physical devices, independent peer, remaining browser matrix and teacher observation are pending. Automated LinkedIn requests return999/sign-in wall; the owner confirmed successful manual opening. Telegram contact was successfully verified in a follow-up.
 HTTPS is valid; HTTP is also served without forced HTTPS/HSTS. Provider uses a technical browser-check cookie without Secure/HttpOnly. No app accounts or analytics.
 The commit above identifies the actual deployed candidate. Final v1.0 is reserved for the complete Phase 06 submission and has not been created.

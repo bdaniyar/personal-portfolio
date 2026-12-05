@@ -40,16 +40,16 @@
     "colorContrastIncompleteStates": 6
   },
   "caseAdjudication": {
-    "PASS": 19,
+    "PASS": 20,
     "FAIL": 0,
-    "PENDING": 4,
+    "PENDING": 3,
     "total": 23,
     "newlyComplete": [
       "TC-21 (hosted desktop and emulated mobile layouts; physical checks remain TC-11/18)",
-      "TC-23"
+      "TC-23",
+      "TC-06 after subsequent owner-reported successful manual LinkedIn opening; automated999 retained."
     ],
     "pending": [
-      "TC-06 LinkedIn restriction and incomplete Telegram browser navigation",
       "TC-11 physical-device check",
       "TC-17 independent participant",
       "TC-18 incomplete browser/device matrix"
@@ -73,5 +73,7 @@
     "Provider __test cookie is not Secure/HttpOnly; metadata observed only. The app has no sessions or authentication.",
     "No hosted Lighthouse measurement; local integrated median remains separately scoped.",
     "Missing human, physical-device and browser environments are NOT_RUN, not inferred from automation."
-  ]
+  ],
+  "additionalDestinationFollowup": "docs/evidence/phase05/hosted/telegram-followup.json",
+  "ownerLinkedInCheck": "docs/evidence/phase05/hosted/owner-linkedin-check.json"
 }
