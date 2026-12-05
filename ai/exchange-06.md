@@ -749,4 +749,8 @@ Disclosure-local dismissal for real focus departure, with null pointer-transitio
 
 ## Owner evaluation
 
-PENDING actual owner evaluation of this engineering/review output. Routine technical decisions are delegated in the actual prompt; they are not invented owner observations. Existing explicit EN/RU/KK publication approval persists. No separate native-speaker, independent-human usability, teacher, unavailable browser/physical-device or hosted observation is fabricated. Allsixmandatory activity categories now have genuine separate exchanges; final academic evaluations/handoff remain.
+Historical status at Phase 04.4 delivery: PENDING actual owner evaluation of this engineering/review output. Routine technical decisions are delegated in the actual prompt; they are not invented owner observations. Existing explicit EN/RU/KK publication approval persists. No separate native-speaker, independent-human usability, teacher, unavailable browser/physical-device or hosted observation is fabricated. Allsixmandatory activity categories now have genuine separate exchanges; final academic evaluations/handoff remain.
+
+### Actual Phase 05 owner evaluation
+
+On December 5, 2026 the owner explicitly approved the completed engineering work and accepted the 4 Accepted / 1 Corrected / 2 Rejected review decisions. [Actual authorization/evaluation receipt](../docs/phase-05/OWNER_APPROVAL.md). This dated update changes the evaluation status; the historical exact prompt, independent original and actual response blocks above remain unchanged. It is not teacher approval or independent peer testing.

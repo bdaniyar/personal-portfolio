@@ -1,0 +1,21 @@
+# Actual owner engineering evaluation and integration authorization
+
+Received December 5, 2026 (Asia/Almaty) in the attached Phase 05 prompt. Exact untouched private prompt: .private/phase-05/EXACT_PROMPT.md; SHA-256 23335d3dbdb8c2d590fd32e054bae5f0f1184a79571449eb1edfcb321824b550.
+
+The owner explicitly states:
+
+> I approve the completed engineering work and authorize integration of the reviewed Phase 03 and Phase 04 changes into main, subject to normal Git verification and successful checks.
+>
+> My previous EN/RU/KK publication approval remains valid.
+>
+> I accept the genuine agentic review decisions and verified improvements:
+>
+> - 4 Accepted.
+> - 1 Corrected.
+> - 2 Rejected.
+>
+> Record this as actual owner evaluation of the review results, not teacher approval or independent peer testing.
+
+This is actual owner evaluation of the completed review/engineering results, and explicit authorization for the guarded normal merges of PR #4 and the quality PR. It does not invent individual historical AI-exchange ratings, teacher checkpoints, an independent participant, physical-device observations or hosted acceptance. Existing [publication approval](../content/PUBLICATION_APPROVAL.md) persists; no separate native-speaker review is claimed. Final v1.0, submission PDFs/slides/reflection and Microsoft Forms remain outside Phase 05.
+
+The owner subsequently supplied the target https://bdaniyar.freedev.app/ and explicitly confirmed that files were **not yet uploaded**. The address is a deployment target, not evidence of a successfully deployed portfolio. No hosting credential was requested or recorded.

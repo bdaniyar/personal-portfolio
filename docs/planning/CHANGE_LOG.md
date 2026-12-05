@@ -17,3 +17,7 @@ CH-03, December 4, 2026. The owner’s Phase 03.1 review requests neutral blue s
 ## Delegated engineering review
 
 CH-04, December 5, 2026. Phase 04.4 authorizes routine engineering decisions. Independent read-only findings were preserved in 7e9df43 before fixes. [Official decisions](../05_ai_review.md) and [actual regression](../phase-04-4/REVIEW_REPORT.md) record keyboard disclosure dismissal, retained completed-learning support, binary-safe submission checks, strict calendar dates and current documentation. All 59 baselineIDs, approved content and original history/tag remain unchanged. This is engineering review, not teacher feedback, an independent human usability session or owner evaluation.
+
+## Phase05 owner authorization and integration verification
+
+CH-05, December5,2026. The owner explicitly approved the completed engineering/review results and authorized normal integration. PRs#4/#5 retain their verified heads and history; required integrated testing exposed DEP-05-01, corrected through normal PR#6. Finalmain ee6488f passes90/90review and34/34production. Actual host browser-check behavior justifies a technical-cookie privacy clarification in EN/RU/KK. [Approval receipt](../phase-05/OWNER_APPROVAL.md), [exact results](../phase-05/INTEGRATION_AND_VERIFICATION.md), [upload](../phase-05/UPLOAD_CHECKLIST.md). TargetURL known, upload/hosted verification pending. No teacher feedback, independent participant, final release or form submission is inferred.

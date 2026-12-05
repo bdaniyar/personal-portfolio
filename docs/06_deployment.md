@@ -1,7 +1,9 @@
 # Deployment and launch
 
-InfinityFree free-subdomain HTTPS deployment remains **NOT_RUN**. [Phase 04.4 handoff](phase-04-4/DEPLOYMENT_HANDOFF.md) identifies the tested source, five production files, checksums, upload root, safe Git integration plan and exact hosted checks.
+Target supplied by the owner: https://bdaniyar.freedev.app/. **Upload pending; actual hosted portfolio NOT_RUN.** The target currently serves the provider welcome page. Its valid TLS 1.3 certificate is a transport observation, not site acceptance.
 
-The public URL and launch date remain pending. submission.json and the demo file retain their official placeholder; no URL or hosting success is invented. v1.0 is reserved and has not been created. No hosting credentials belong in source or AI evidence.
+[Phase 05 integration/results](phase-05/INTEGRATION_AND_VERIFICATION.md) records merged PRs #4/#5/#6 and final main ee6488f, fresh 90/90 review, 34/34 production,4/4 checker tests and reproduced static files. [Exact upload files/checksums](phase-05/UPLOAD_CHECKLIST.md) identify the five src/ files and local dist/InfinityFree-htdocs.zip, to be placed directly in htdocs/.
 
-Upload only the validated contents of root src/ into the site's htdocs when Phase 05 is authorized. No backend runtime or route rewrites are required. Hosted screenshots, HTTPS/asset/navigation/language/contact/privacy checks and the final browser/device matrix follow the handoff, with actual observations recorded before final acceptance.
+The provider's real technical browser-check cookie is disclosed in EN/RU/KK. Final network/storage/cookies/resources, HTTPS/root/assets/MIME, all locales/sections/controls, keyboard/mobile layout and errors must be checked after upload. A guarded actual-HTTPS runner is prepared; no hosted success or screenshots are invented.
+
+Public release metadata/demo launch date stay pending until actual deployment. v1.0, final PDFs/slides/reflection and Microsoft Forms remain Phase 06 work. No hosting credential belongs in Git or AI evidence. Human peer, missing devices/browsers and teacher/platform-reference clarification remain incomplete.

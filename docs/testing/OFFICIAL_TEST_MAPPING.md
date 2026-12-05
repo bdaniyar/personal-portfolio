@@ -19,7 +19,7 @@ T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current
 | T-13 | AC-13 | TC-10 | PASS · local candidate |
 | T-14; latest T-24 | AC-14 | TC-01, TC-12 and debugging traversal | PASS latest; historical T-14 FAIL retained |
 | T-15 | AC-15 | TC-14 | PASS · local candidate |
-| T-16 | AC-16 | TC-12, TC-13 | PASS · local candidate |
+| T-16; latest T-41 | AC-16 | TC-12, TC-13 and DEP-05 | PASS latest; historical T-40 FAIL retained |
 | T-17 | AC-17 | TC-15 | PASS · local candidate |
 | T-18 | AC-18 | TC-16, TC-17 | PENDING · absent from CSV |
 | T-19 | AC-19 | TC-18, TC-19, TC-20, TC-21 | PENDING · absent from CSV |
@@ -30,4 +30,6 @@ T-31–33 add actual Phase 04.3 menu-mode, render/content-preservation and clean
 
 T-34–39 append genuine Phase 04.4 focus/status/date/binary-checker/final-regression/performance executions.
 
-The CSV has 36 historical/executed records: 35 PASS and the retained historical T-14 FAIL. This is not 36 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-4/REVIEW_REPORT.md).
+T-40 records the genuine Phase 05integration themeFAIL; T-41 its successful retest. T-42–45 record final main regression/build, limited native Safari local smoke, narrowly scoped pre-uploadTLS and fresh local performance.
+
+The CSV has 42 historical/executed records: 40 PASS and retained historical T-14/T-40 FAIL rows. This is not 42 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-05/INTEGRATION_AND_VERIFICATION.md).
