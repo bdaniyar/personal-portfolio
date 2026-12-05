@@ -51,7 +51,7 @@
   "skills.ai": "AI Integration",
   "privacy.site": "This website does not use accounts, analytics or advertising trackers.",
   "privacy.preferences": "Language and theme preferences are stored locally in your browser.",
-  "privacy.hosting": "The hosting provider may process technical request information.",
+  "privacy.hosting": "The hosting provider may check your browser, use a technical cookie and process request information.",
   "privacy.external": "External services have their own privacy policies.",
   "errors.preferencesNotSaved": "This setting applies for this visit. Your browser did not save it.",
   "errors.languageUnavailable": "That language is unavailable. Your current language is still active.",
