@@ -1,6 +1,6 @@
-# Phase 05 integration and upload readiness
+# Phase 05 integration and production verification
 
-December 5, 2026, Asia/Almaty. **Integration and local verification complete; owner upload and hosted portfolio verification pending.** Target https://bdaniyar.freedev.app/ currently shows the InfinityFree welcome page, not the portfolio. A valid certificate and HTTP 200 are not portfolio acceptance. No final v1.0, submission PDFs/slides/reflection or Microsoft Forms submission was created.
+December 5, 2026, Asia/Almaty. **Integration, owner upload and available hosted verification are complete.** The live portfolio at https://bdaniyar.freedev.app/ matches all five production-file hashes. Final actual-HTTPS run: **14/14 PASS**. [Hosted results, screenshots, privacy and limits](HOSTED_VERIFICATION.md). Physical devices, independent participant, incomplete browser matrix and teacher observations remain pending. No final v1.0, submission PDFs/slides/reflection or Microsoft Forms submission was created.
 
 ## Actual authorization and Git integration
 
@@ -20,7 +20,7 @@ The first clean a1adbab run had **87 PASS / 1 FAIL**: WebKit's TC-13 retained li
 
 A deterministic scheduling fixture covers both initial reads and exposes current media at subscription. It fails in both engines before correction. The repair adds exactly one reconciliation call after listener registration in App.tsx; a saved visitor choice still wins. The new case and retained TC-13 pass **12/12 focused repeated executions**. The complete final main suite then passes, including every earlier scenario. [Initial integration failure](../evidence/phase05/review-initial-results.json), [repeat](../evidence/phase05/theme-repeat-results.json), [controlled before](../evidence/phase05/theme-fixture-before-results.json), [after](../evidence/phase05/theme-fixture-after-results.json). This is a correctness fix, not another design/refactoring phase. Code: 9303ef9.
 
-The actual pre-upload host browser check used /aes.js and a technical __test cookie. Only privacy.hosting was updated in EN/RU/KK to explain possible host browser checks, technical cookies and request processing (8805974), under the owner's Phase 05 instruction. No separate human translation review is claimed. All other locale strings, portfolio data/model, CSS, favicon, runtime notice and dependencies remain unchanged. The default welcome page's remote fonts/assets are not described as portfolio requests. Recheck the deployed portfolio before hosted privacy acceptance. [Pre-upload browser observation](../evidence/phase05/pre-upload-browser.json), [preservation/deltas](../evidence/phase05/candidate-preservation.json).
+The actual pre-upload host browser check used /aes.js and a technical __test cookie. Only privacy.hosting was updated in EN/RU/KK to explain possible host browser checks, technical cookies and request processing (8805974), under the owner's Phase 05 instruction. No separate human translation review is claimed. All other locale strings, portfolio data/model, CSS, favicon, runtime notice and dependencies remain unchanged. The default welcome page's remote fonts/assets are not described as portfolio requests. The actual deployed portfolio was subsequently checked; see the hosted report. [Pre-upload browser observation](../evidence/phase05/pre-upload-browser.json), [preservation/deltas](../evidence/phase05/candidate-preservation.json).
 
 ## Fresh final-main results
 
@@ -50,35 +50,23 @@ Fresh local production Lighthouse 13.7.0 used three isolated profiles, storage r
 
 The local median targets pass. Earlier Phase 04.4/04.2 metrics remain historical; no hosted performance or speed improvement is inferred.
 
-## Upload and actual hosted boundary
+## Upload and actual hosted verification
 
-[Exact upload checklist](UPLOAD_CHECKLIST.md) gives each local src/ path, remote htdocs/ path, size and SHA-256. dist/InfinityFree-htdocs.zip contains only those five files and no src/ wrapper. It is a convenient local upload artifact, not a Git release tag or source replacement. No runtime backend, rewrite, credentials, editable sources, documents, private evidence or dependency folder belongs in htdocs.
+The owner reported the ZIP unpacked into /htdocs on December 5, 2026. [Exact upload checklist](UPLOAD_CHECKLIST.md) and [manifest](../evidence/phase05/upload-package.json) retain all five local/remote paths, bytes and SHA-256 values. Chrome and WebKit fetched every actual remote file: all ten engine/file comparisons match source ee6488f, HTTP 200 and expected MIME. No application changes or reupload were required during hosted testing.
 
-The pre-upload certificate verified with the normal trust store, TLS 1.3, ZeroSSL issuer, validity November 4, 2026–February 2, 2027. Root HTTP 200 served the provider welcome page and0 portfolio markers. A fresh browser saw the __test cookie (metadata only, no value retained), /aes.js and provider welcome resources. This does **not** execute TC-21/23 for the portfolio. The owner must finish uploading the prepared contents; no account secret is needed in chat/Git. [Transport observation](../evidence/phase05/pre-upload-probe.json).
+[Full hosted report](HOSTED_VERIFICATION.md) records valid TLS 1.3, correct root/assets, ten fragments, KK/RU/EN content/metadata, themes, persistence, native engine keyboard and menu focus,320/375/1440px layouts, mandatory markers, blocked-storage recovery, network/privacy and screenshots. Final14/14PASS; six axe states have zero violations and six color-contrast incompletes. The initial13PASS/1FAIL caused by client-cancelled background favicons is retained alongside a separate stable probe and strict successful retests. Native Safari supplies an additional limited hosted desktop observation; a later input failure is not a keyboard pass.
 
-Prepared actual-site runner:
-
-```sh
-node scripts/verify-hosted.mjs --url https://bdaniyar.freedev.app/ --output .private/test-evidence/phase05/hosted
-```
-
-It rejects localhost/HTTP substitutes, starts no local server and ignores no certificate errors. It checks actual portfolio identity, all five remote hashes and MIME types, ten direct fragments,320/375px and desktop, all locales/themes/markers, native keyboard/menus/focus, persistence, denied storage, sampled axe, browser errors and actual network/storage/cookie metadata. Raw results/screenshots stay private until reviewed. Syntax/import and HTTPS-input guard are checked; **the hosted suite remains NOT_RUN until the portfolio upload is real**. It is not counted in the local90/34 results. Unexpected provider resources/cookies require factual investigation, not a blanket privacy PASS.
-
-Only after real hosted success should site_url/demo/launch metadata and hosted acceptance be completed. Their release fields remain truthfully pending. No hosted screenshot, upload date or successful portfolio response is invented.
+The stable hosted visits have no failed requests, HTTP errors, console/page errors or mixed content. The actual provider browser check uses /aes.js and __test; app storage has only the two approved preference keys. The EN/RU/KK disclosure matches that behavior. HTTP itself also returns200 without automaticHTTPS redirect/HSTS; provider cookie Secure/HttpOnly flags are absent. These observed hosting limits remain documented.
 
 ## Acceptance and remaining manual work
 
-**23 cases:17 PASS /0 FAIL /6 PENDING. 19 criteria:16 local PASS /0 FAIL /3 PENDING.** Supplemental rows and browser groups do not inflate complete-case counts. Initial failure and successful retest are preserved in the official CSV.
+**23 cases:19 PASS /0 FAIL /4 PENDING. 19 criteria:17 PASS /0 FAIL /2 PENDING.** TC-21/23 and AC-08 now have actual hosted evidence. Browser groups/supplemental rows do not inflate case counts. The official CSV has46 real records (43PASS/3historicalFAIL), retaining every old byte, initial failure and successful retest.
 
-- TC-06: five exact HTTPS destinations return 200; LinkedIn again returns 999. Mailto is inspected, with no email/message sent. [Actual requests](../evidence/phase05/external-destinations.json).
-- TC-11: emulated widths pass; physical mobile portion NOT_RUN.
-- TC-17/AC-18: one real independent participant still needed. [Six-task public-site protocol](../testing/PEER_TEST_PROTOCOL.md) and blank observation card are ready; owner self-testing/AI review are not that person.
-- TC-18/AC-19: actual Safari desktop smoke is now available; broader/hosted Safari, working Firefox, Edge and physical iOS/Android remain incomplete. Edge was not found in the standard system/user application locations; the known broken Firefox setup was not retried.
-- TC-21: actual portfolio HTTPS/assets/navigation/glyphs/device checks NOT_RUN pending upload.
-- TC-23/AC-08: final deployed network/storage/provider-cookie/privacy and redirects NOT_RUN. The updated disclosure is prepared from real host infrastructure observations, not a fabricated deployed-site PASS.
+- TC-06: actual hosted clicks reach the three public project repositories and GitHub profile with200. LinkedIn remains999/sign-in wall; Telegram's browser click is incomplete despite its earlier HTTPS200. No email/message sent.
+- TC-11: emulated layouts pass; physical mobile/tablet portion NOT_RUN.
+- TC-17/AC-18: one real independent participant still needed; local performance subcheck passes. [Live-site six-task protocol](../testing/PEER_TEST_PROTOCOL.md).
+- TC-18/AC-19: Chrome/WebKit and limited actual Safari desktop observations do not complete Firefox, Edge, physical iOS/Android or actual teacher review. The known failed Firefox setup was not repeatedly retried; Edge was unavailable.
 
-All five actual teacher checkpoints, Codex public-project-reference/raw-evidence handoff clarification and later final submission remain separate owner/teacher actions. Phase 06 input evidence is prepared, but hosted and required manual acceptance are not complete. Work stops short of final PDFs/slides/reflection, v1.0 and form submission.
+The previous pre-upload welcome page/TLS observation and upload-control limitation remain immutable historical evidence: [pre-upload transport](../evidence/phase05/pre-upload-probe.json), [unavailable upload control](../evidence/phase05/upload-control-availability.json). The owner subsequently performed the upload. Those earlier records are not current site status and are not erased.
 
-## Upload control availability at handoff
-
-A final read-only attempt to use the previously open Safari File Manager could not bind its window: native calls returned timeoutReached, and inventory reported the browser access host unavailable. No upload or File Manager modification occurred. [Availability record](../evidence/phase05/upload-control-availability.json). The owner can upload the prepared five-file archive without sharing credentials; actual hosted verification follows once the portfolio replaces the welcome page. The earlier native Safari local smoke is a separate, genuinely completed observation and is not erased or extended by this later control limitation.
+Phase06 documentation inputs are ready with explicit manual holds. All five actual teacher checkpoints, Codex public-project-reference/raw-evidence handoff clarification and later final submission remain separate actions. Work stops short of final PDFs/slides/reflection, v1.0 and form submission.

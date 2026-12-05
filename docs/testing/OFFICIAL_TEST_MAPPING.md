@@ -1,6 +1,6 @@
 # Acceptance test ID mapping
 
-T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current executed local results (16 PASS, 0 FAIL). T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The three pending composite criteria remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
+T-01 through T-19 reserve criterion mappings. All19 are mapped;17 have current executed results (17PASS,0FAIL), including actual hosted AC-08/T-08. T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The two pending composite criteria (AC-18/19) remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
 
 | Official ID | Criterion | Original tests | Status |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current
 | T-05 | AC-05 | TC-05 | PASS · local candidate |
 | T-06 | AC-06 | TC-06, TC-19, TC-23 | PASS · local candidate |
 | T-07 | AC-07 | TC-04 | PASS · local candidate |
-| T-08 | AC-08 | TC-06, TC-21, TC-23 | PENDING · absent from CSV |
+| T-08 | AC-08 | TC-06, TC-21, TC-23 | PASS · actual hosted GitHub contact and three-language privacy |
 | T-09 | AC-09 | TC-01, TC-02, TC-11 | PASS · local candidate |
 | T-10 | AC-10 | TC-09, TC-22 | PASS · local candidate |
 | T-11 | AC-11 | TC-08, TC-22 | PASS · local candidate |
@@ -32,4 +32,6 @@ T-34–39 append genuine Phase 04.4 focus/status/date/binary-checker/final-regre
 
 T-40 records the genuine Phase 05integration themeFAIL; T-41 its successful retest. T-42–45 record final main regression/build, limited native Safari local smoke, narrowly scoped pre-uploadTLS and fresh local performance.
 
-The CSV has 42 historical/executed records: 40 PASS and retained historical T-14/T-40 FAIL rows. This is not 42 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-05/INTEGRATION_AND_VERIFICATION.md).
+T-46 retains the initial hosted harness FAIL; T-47 records actual successful hosted TC-21/23 retests, T-08 the genuine contact/privacy criterion, and T-48 limited actual Safari hosted smoke.
+
+The CSV has46 historical/executed records:43PASS and retained T-14/T-40/T-46 FAIL rows. This is not46 complete cases. The latest23-case plan has19PASS,0FAIL and4PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-05/INTEGRATION_AND_VERIFICATION.md).

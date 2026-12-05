@@ -7,11 +7,11 @@ stage: deployment
 ---
 ## Prompt summary
 
-Actual Phase05 integration, deployment preparation and hosted-verification exchange. Completed available integration/correction/regression work; owner upload and real hosted portfolio verification remain pending. This exchange does not fabricate deployment success.
+Actual Phase05 integration, upload preparation and hosted verification. The owner later confirmed that the ZIP was unpacked into /htdocs and explicitly requested remote checksums and all hosted tests. Available hosted checks are now executed; human/device/browser/teacher holds remain explicit.
 
 ## Exact prompt
 
-Untouched private prompt SHA-256: 23335d3dbdb8c2d590fd32e054bae5f0f1184a79571449eb1edfcb321824b550. Exact task text follows; surrounding local paths are redacted publicly. Public formatting normalizes trailing line whitespace.
+Untouched private task SHA-256: 23335d3dbdb8c2d590fd32e054bae5f0f1184a79571449eb1edfcb321824b550. Exact task follows. Public copies redact local paths and normalize trailing whitespace; original private evidence remains authoritative.
 
 ````text
 # Phase 05 — Integration, InfinityFree Deployment and Hosted Verification
@@ -334,13 +334,17 @@ Prioritize completing the mandatory assignment before the deadline.
   {
     "timestamp": "2026-12-05T07:46:10.553Z",
     "text": "<send_user_message_question_reply>\n[{\"questionItemId\":\"[\\\"request_user_input_async\\\",\\\"call_69c39ba199084f09a25765c8eba98e08\\\",0]\",\"question\":\"Когда сайт будет загружен в InfinityFree, пришлите его фактический HTTPS-адрес и сообщите, что файлы уже находятся в htdocs. Пароли и FTP-данные не нужны. Пока я объединяю ветки и готовлю проверенную сборку.\",\"answer\":\"Аккаунт InfinityFree создан. Адрес сайта: [https://bdaniyar.freedev.app/](https://bdaniyar.freedev.app/)\\nФайлы пока не загружены. Продолжай объединение веток, финальные проверки и подготовку production-сборки. Когда сборка будет готова, укажи точные файлы для загрузки в htdocs.\"}]\n</send_user_message_question_reply>\n"
+  },
+  {
+    "timestamp": "2026-12-05T09:01:24.478Z",
+    "text": "Загружено. ZIP успешно распакован в /htdocs.\n\n[https://bdaniyar.freedev.app/](https://bdaniyar.freedev.app/)\n\nПродолжай Phase 05, проверь контрольные суммы загруженных файлов и выполни все hosted tests.\n"
   }
 ]
 ````
 
 ## Complete response
 
-Actual visible commentary through archive time follows. Tool traffic and hidden reasoning are excluded. In particular, no browser inventory, unrelated tab, account identifier, authentication URL, credential or cookie value is copied into public AI evidence. Actual command/browser results are represented by the linked sanitized evidence.
+Actual visible commentary and delivered final messages through archive time follow, including the earlier preparation handoff and later upload continuation. Historical pending statements are retained as historical responses, not current site status. Tool traffic, hidden reasoning, browser inventory, unrelated tabs, account identifiers, authentication URLs, credentials and cookie values are excluded.
 
 ````text
 Прочитаю инструкции Phase 05, проверю состояние Git и подготовленный план интеграции, затем начну разрешённые действия.
@@ -430,13 +434,8 @@ Safari 27.2 прошёл локальную проверку трёх языко
 Управление Safari сейчас возвращает `timeoutReached`, а браузерный host недоступен. Через этот доступ загрузить файлы не получилось; File Manager не изменён. Архив остаётся готовым для вашей загрузки, после которой автоматические HTTPS-проверки можно выполнить отдельно.
 
 
-````
+---
 
-### Final preparation response prepared for delivery
-
-This explicitly labeled delivery copy is prepared before final commit/push. Compare it with actual chat after receipt. Upload/hosted continuation is still pending; the copy does not claim that Phase05 acceptance is complete.
-
-````text
 Интеграция и подготовка сборки завершены. **Phase 05 пока ждёт загрузки файлов и проверки настоящего сайта.**
 
 PR #4 и #5 объединены. Найденная при регрессе ошибка системной темы исправлена через PR #6; также уточнён privacy-текст о техническом cookie хостинга. Текущий `main`: `ee6488f`. Подготовленные отчёты и hosted-runner сохранены в `deploy/phase-05-infinityfree`.
@@ -459,24 +458,84 @@ assets/index-uKvyL59b.css
 
 После загрузки напишите **«загружено»**. Тогда проверю реальные файлы, MIME-типы, навигацию, языки, меню, хранение данных и ресурсы хостинга. Тег `v1.0`, финальные документы и Forms не создавались.
 
+---
+
+Проверю реальные файлы на `https://bdaniyar.freedev.app/`: сверю SHA-256 и MIME-типы, затем выполню hosted-проверки интерфейса, доступности и privacy. По фактическим результатам обновлю отчёты и приёмку.
+
+
+---
+
+SHA-256 всех пяти загруженных файлов совпали в обоих движках; MIME-типы корректны, портфолио открывается по HTTPS. Первый прогон дал 13/14 PASS: Chrome зарегистрировал отменённые запросы favicon при серии быстрых перезагрузок. Проверяю отдельно, повторяется ли это при обычном посещении.
+
+
+---
+
+Отдельное обычное посещение прошло без сетевых сбоев; favicon вернул HTTP 200 и правильный SHA-256. Уточнил проверяющий сценарий: отмены при навигационном стрессе сохраняются отдельно, а стабильное посещение проверяется строго. Финальный hosted-прогон — **14/14 PASS**, axe — 0 нарушений в шести состояниях.
+
+
+---
+
+Контрольные суммы всех пяти опубликованных файлов совпали со сборкой. Переход по GitHub-контакту с сайта тоже прошёл успешно. Сейчас оформляю результаты в документации и отделяю выполненные проверки от тех, для которых нужны реальные устройства или другой участник.
+
+
+---
+
+::browser-complete{title="Проверил сайт в Safari"}
+
+
+---
+
+Повторный hosted-прогон завершился: **14/14 PASS**. В обычном Safari также проверены загрузка сайта, смена языка, меню и сохранение темы после перезагрузки. Хостинг добавляет технический cookie `__test`; это отражено в трёх языках. HTTPS работает, но автоматического перенаправления с HTTP на HTTPS у хостинга сейчас нет.
+
+
+---
+
+В приёмке теперь **19 PASS / 4 PENDING из 23** и **17 PASS / 2 PENDING из 19**. Открыты проверка на физических устройствах, независимый участник, оставшаяся браузерная матрица и внешние ссылки с ограничениями. LinkedIn снова вернул 999; переход Telegram не удалось подтвердить полностью.
+
+
+---
+
+Обновлены `submission.json`, demo/source-файлы, тест-план, traceability и privacy statement. В отчёте сохранены исходный неуспешный прогон и ретесты. Код сайта и загруженная сборка не менялись — повторная загрузка не нужна.
+
+
+````
+
+### Hosted final response prepared for delivery
+
+This delivery copy is explicitly prepared before the final commit/push and must be compared with actual chat after receipt. The earlier delivered preparation response remains unchanged in the actual-response block and private FINAL_PREPARATION_RESPONSE.md. Missing human/device/teacher observations are not claimed complete.
+
+````text
+Проверил [опубликованный сайт](https://bdaniyar.freedev.app/).
+
+- **5/5 файлов:** SHA-256, размеры и MIME совпадают с production-сборкой. [Полный список](docs/phase-05/UPLOAD_CHECKLIST.md).
+- **Hosted tests: 14/14 PASS** в Chrome/WebKit. Проверены 10 разделов, EN/RU/KK, метаданные, темы, сохранение настроек, меню, клавиатура, фокус и ширины 320/375/1440 px.
+- Axe: **0 нарушений в 6 состояниях**, с 6 неполными проверками контраста. Есть ограниченная проверка в настоящем Safari.
+- PR #4/#5/#6 объединены; опубликован исходник `ee6488f`. Интеграционные проверки: **90/90**, production: **34/34**, Python: **4/4**. Сборка воспроизводится.
+
+HTTPS действителен. Хостинг использует технический cookie `__test`, отражённый в privacy statement. Автоматического HTTP→HTTPS перенаправления и HSTS нет.
+
+Приёмка: **19 PASS / 4 PENDING из 23**; критерии: **17 PASS / 2 PENDING из 19**. Остались физические устройства, независимый участник, полная браузерная матрица и внешние ограничения: LinkedIn 999, неполностью подтверждённый переход Telegram. Нужны реальные наблюдения преподавателя.
+
+[Отчёт, контрольные суммы и скриншоты](docs/phase-05/HOSTED_VERIFICATION.md) сохранены; официальные metadata и demo обновлены. Данные готовы для Phase 06 с указанными ручными проверками. Финальный `v1.0` и документы Phase 06 ещё не создавались.
+
 ````
 
 ## Output used
 
-Normal guarded merges of PRs4/5/6; real owner review-evaluation receipt; corrected theme subscription timing and trilingual technical-cookie disclosure; verified integrated main/build hashes; five-file upload archive; actual-HTTPS verification runner and independent-human task card.
+Guarded normal PR4/5/6 merges; real owner engineering/review evaluation; theme timing correction; accurate trilingual host-cookie disclosure; fresh integrated build/regression; five-file ZIP; real HTTPS hash/MIME/UI/privacy verifier; hosted evidence/screenshots; updated official metadata/demo/test/traceability sources and live-site peer card.
 
 ## Problems found
 
-Initial integrated main87PASS/1FAIL in system-theme behavior; isolated retry reproduced1/5; controlled bootstrap/App snapshots failed both engines. Hosting target initially serves a welcome page with a provider technical cookie and external welcome resources. Native Safari URL typeText entry initially failed; a verified pasted address reached the intended local portfolio. No hosting/peer/physical success is inferred from these preparations.
+Initial integration exposed the theme startup race; controlled fixture failed both engines before correction. Initial hosted run13PASS/1FAIL counted client-cancelled favicon requests during rapid document replacement. Independent stable favicon visit succeeded. Initial screenshots caught theme-transition colors. Public-copy metadata audit found an eXIf chunk in one WebKit screenshot. LinkedIn remains999; Telegram browser destination completion was not established; actual Safari hosted keyboard attempt was interrupted by native input failure/session reset. HTTP does not automatically redirect to HTTPS and provider cookie flags lack Secure/HttpOnly.
 
 ## Changes made
 
-Reconcile current system media state after listener registration; preserve explicit saved choice. Add a meaningful timing regression. Update only privacy.hosting in EN/RU/KK under the actual Phase05 instruction and observed provider behavior. Keep portfolio data/model/dependencies, CSS/favicon/notices and59baseline IDs intact. Prepare exact static upload, hashes, public-site checks and truthful current records. Historical actual response blocks remain intact; owner-evaluation updates are separate dated metadata.
+One system-media reconciliation call and meaningful regression; hosting disclosure only in three locale keys before upload. During hosted work only the verifier/documentation/evidence changed: keep exact navigation cancellations separately, strictly verify an independent stable visit, wait for theme transitions before screenshots, remove only metadata chunks from the reviewed public PNG copy while retaining IDAT bytes and untouched private original. Update actual deployment sources without changing app assets, baseline IDs, old CSV bytes, historical responses or approvals.
 
 ## Verification sources
 
-[Integration and exact results](../docs/phase-05/INTEGRATION_AND_VERIFICATION.md), [upload paths/hashes](../docs/phase-05/UPLOAD_CHECKLIST.md), [actual owner approval](../docs/phase-05/OWNER_APPROVAL.md), [fresh main commands](../docs/evidence/phase05/integrated-verification.json), [initial failure](../docs/evidence/phase05/review-initial-results.json), [final90scenarios](../docs/evidence/phase05/review-results.json), [production34](../docs/evidence/phase05/production-results.json), [nativeSafari limits](../docs/evidence/phase05/native-safari.json), [pre-upload transport](../docs/evidence/phase05/pre-upload-probe.json), [fresh local performance](../docs/evidence/phase05/performance/summary.json). Raw logs, screenshots and exact prompts/responses remain private.
+[Integration and fresh90/34 results](../docs/phase-05/INTEGRATION_AND_VERIFICATION.md), [actual hosted report](../docs/phase-05/HOSTED_VERIFICATION.md), [remote files and hashes](../docs/phase-05/UPLOAD_CHECKLIST.md), [initial hosted failure](../docs/evidence/phase05/hosted/initial-results.json), [stable probe](../docs/evidence/phase05/hosted/stable-favicon-probe.json), [final14/14](../docs/evidence/phase05/hosted/final-results.json), [actual contact navigation](../docs/evidence/phase05/hosted/contact-destination.json), [bounded Safari scope](../docs/evidence/phase05/hosted/native-safari.json), [reviewed captures](../docs/evidence/phase05/hosted/screenshots.json), [owner receipt](../docs/phase-05/OWNER_APPROVAL.md). Six hosted axe states have zero violations and six contrast incompletes; they do not certify WCAG. Raw logs/screenshots and exact evidence remain private.
 
 ## Owner evaluation
 
-The actual Phase05 prompt approves the completed prior engineering/review and4Accepted/1Corrected/2Rejected decisions. Do not transfer that approval into fabricated teacher, peer or native-speaker evidence. Evaluation of this new Phase05 output remains pending. The owner supplied https://bdaniyar.freedev.app/ and said files were not uploaded; later completion is not inferred from elapsed time. Hosted suites remain NOT_RUN until actual portfolio upload. The six mandatory activity categories already have genuine exchanges; this is an additional real deployment exchange.
+The actual Phase05 prompt approves the preceding engineering/review and4Accepted/1Corrected/2Rejected decisions. Existing content publication approval persists; no separate native-speaker review is claimed. The owner actually confirmed upload and requested checksums/hosted verification. That does not invent approval of every new Phase05 output, an independent participant, teacher feedback or physical-device testing. Evaluation of the new Phase05 output and remaining marked individual exchange evaluations remain pending. Final v1.0, PDFs/slides/reflection and form submission are outside this phase.

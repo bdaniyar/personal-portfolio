@@ -1,7 +1,7 @@
 {
   "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
   "targetURL": "https://bdaniyar.freedev.app/",
-  "status": "READY_FOR_OWNER_UPLOAD_NOT_DEPLOYED",
+  "status": "DEPLOYED_REMOTE_BYTES_VERIFIED",
   "files": {
     "THIRD_PARTY_NOTICES.txt": {
       "local": "src/THIRD_PARTY_NOTICES.txt",
@@ -46,5 +46,11 @@
       "index.html"
     ],
     "metadata": "Deterministic archive metadata; archive timestamp is not an upload/deployment date."
-  }
+  },
+  "ownerReportedUploadDate": "2026-12-05",
+  "uploadTimezone": "Asia/Almaty",
+  "exactUploadTime": "Not supplied; not inferred from ZIP timestamp.",
+  "firstHostedVerificationUTC": "2026-12-05T09:01:57.329Z",
+  "finalHostedRunUTC": "2026-12-05T09:11:33.536Z",
+  "evidence": "docs/evidence/phase05/hosted/final-results.json"
 }

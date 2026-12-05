@@ -2,7 +2,7 @@
 
 Status: NOT_RUN. The owner’s earlier layout feedback is not this test. No participant, date, task outcome or success is invented.
 
-Use one real independent participant and the actual uploaded public portfolio at https://bdaniyar.freedev.app/. The target currently shows the hosting welcome page; begin only after upload and portfolio identity are verified. Record the identifiable deployed source/build. Obtain consent for brief anonymous notes; no account credentials, recording, personal email or identity is needed in public evidence. Use a participant code and keep raw observations private. The facilitator must observe without completing tasks for the participant.
+Use one real independent participant and the actual uploaded public portfolio at https://bdaniyar.freedev.app/. The live portfolio and all five production-file hashes were verified on December5,2026. Use deployed source ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e and the [verified build manifest](../evidence/phase05/upload-package.json). Obtain consent for brief anonymous notes; no account credentials, recording, personal email or identity is needed in public evidence. Use a participant code and keep raw observations private. The facilitator must observe without completing tasks for the participant.
 
 Record: actual date/time, facilitator, participant code, candidate commit/build hash, browser/version, physical device or emulation, viewport, starting locale/theme, duration, observed actions, completion and assistance. Leave missing fields blank until the test occurs.
 

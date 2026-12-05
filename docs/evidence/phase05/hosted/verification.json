@@ -1,0 +1,77 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Almaty",
+  "url": "https://bdaniyar.freedev.app/",
+  "deployedSourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "ownerReportedUploadDate": "2026-12-05",
+  "exactUploadTimeKnown": false,
+  "method": "Actual HTTPS browser contexts; no local server and no ignored certificate errors.",
+  "command": "node scripts/verify-hosted.mjs --url https://bdaniyar.freedev.app/ --output .private/test-evidence/phase05/hosted/run-03",
+  "runnerSHA256": "062ec7832d802518b4d19ebb71a07f981c249c76c5d94a15cb236d1af5163be6",
+  "runs": [
+    {
+      "run": "run-01",
+      "date": "2026-12-05T09:01:57.329Z",
+      "pass": 13,
+      "fail": 1
+    },
+    {
+      "run": "run-02",
+      "date": "2026-12-05T09:06:08.153Z",
+      "pass": 14,
+      "fail": 0
+    },
+    {
+      "run": "run-03",
+      "date": "2026-12-05T09:11:33.536Z",
+      "pass": 14,
+      "fail": 0
+    }
+  ],
+  "initialFinding": "HOST-06 Chrome failed on 17 navigation-cancelled background favicons. Independent stable probe returned 200, correct SHA and no failed requests. Harness now retains cancellations separately and strictly verifies a fresh stable visit; application and deployment bytes unchanged.",
+  "captureCorrection": "Initial run-02 screenshots caught transient theme colors; run-03 waits for animations. Accessibility scans already used stable colors. No site CSS change.",
+  "final": {
+    "groups": 14,
+    "pass": 14,
+    "fail": 0,
+    "remoteFilesMatchedPerEngine": 5,
+    "sampledAxeStates": 6,
+    "violations": 0,
+    "colorContrastIncompleteStates": 6
+  },
+  "caseAdjudication": {
+    "PASS": 19,
+    "FAIL": 0,
+    "PENDING": 4,
+    "total": 23,
+    "newlyComplete": [
+      "TC-21 (hosted desktop and emulated mobile layouts; physical checks remain TC-11/18)",
+      "TC-23"
+    ],
+    "pending": [
+      "TC-06 LinkedIn restriction and incomplete Telegram browser navigation",
+      "TC-11 physical-device check",
+      "TC-17 independent participant",
+      "TC-18 incomplete browser/device matrix"
+    ]
+  },
+  "criterionAdjudication": {
+    "PASS": 17,
+    "FAIL": 0,
+    "PENDING": 2,
+    "total": 19,
+    "newlyComplete": [
+      "AC-08 actual GitHub contact navigation plus localized hosted privacy"
+    ],
+    "pending": [
+      "AC-18 independent peer mobile tasks",
+      "AC-19 teacher observation and complete browser/device matrix"
+    ]
+  },
+  "limitations": [
+    "HTTP also serves 200; no automatic HTTP-to-HTTPS redirect or HSTS observed.",
+    "Provider __test cookie is not Secure/HttpOnly; metadata observed only. The app has no sessions or authentication.",
+    "No hosted Lighthouse measurement; local integrated median remains separately scoped.",
+    "Missing human, physical-device and browser environments are NOT_RUN, not inferred from automation."
+  ]
+}

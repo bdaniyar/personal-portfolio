@@ -5,7 +5,6 @@ import { AxeBuilder } from '../frontend/node_modules/@axe-core/playwright/dist/i
 import { parseArgs } from 'node:util'
 import { readFileSync, mkdirSync, writeFileSync } from 'node:fs'
 import { resolve, join } from 'node:path'
-import { createHash } from 'node:crypto'
 
 const { values } = parseArgs({ options: { url: { type: 'string' }, output: { type: 'string', default: '.private/test-evidence/phase05/hosted' } } })
 if (!values.url) throw new Error('Pass the actual uploaded HTTPS URL with --url.')
@@ -98,6 +97,11 @@ for (const name of ['chrome', 'webkit']) {
               expect((await region.innerText()).trim().length).toBeGreaterThan(35)
             }
             expect(new URL(page.url()).hash).toBe(fragment)
+            // Capture the selected theme after its color transitions finish.
+            await page.evaluate(async () => {
+              await new Promise(resolve => requestAnimationFrame(resolve))
+              await Promise.all(document.getAnimations().map(animation => animation.finished.catch(() => undefined)))
+            })
             await page.screenshot({ path: join(output, `${name}-${width}-${locale}-${theme}.png`) })
           }
         }
@@ -163,24 +167,50 @@ for (const name of ['chrome', 'webkit']) {
       } finally { await blocked.close() }
     })
     await check(name, 'HOST-06 actual network storage cookies and localized privacy', async () => {
-      observation.storage = await page.evaluate(() => ({ localKeys: Object.keys(localStorage).sort(), sessionKeys: Object.keys(sessionStorage).sort() }))
-      expect(observation.storage.localKeys).toEqual(['portfolio.locale', 'portfolio.theme'])
-      expect(observation.storage.sessionKeys).toEqual([])
-      observation.cookies = (await context.cookies()).map(({ name, domain, secure, httpOnly, sameSite }) => ({ name, domain, secure, httpOnly, sameSite }))
-      observation.scriptSources = await page.locator('script[src]').evaluateAll(nodes => nodes.map(n => n.src))
-      observation.externalRequests = requests.filter(r => new URL(r.url).origin !== target.origin)
-      expect(observation.externalRequests).toEqual([])
-      expect(requests.every(r => r.url.startsWith('https://'))).toBe(true)
-      expect(failed).toEqual([]); expect(errors).toEqual([]); expect(consoleErrors).toEqual([])
+      // Repeated document replacement may cancel Chrome's background favicon request.
+      // Keep those events; verify the ordinary privacy visit independently and strictly.
+      observation.navigationCancelledFavicons = failed.filter(r => r.url === new URL('favicon.svg', target).href && r.failure === 'net::ERR_ABORTED')
+      expect(failed.filter(r => !observation.navigationCancelledFavicons.includes(r))).toEqual([])
+      expect(errors).toEqual([]); expect(consoleErrors).toEqual([])
       expect(responses.filter(r => r.status >= 400)).toEqual([])
-      for (const locale of ['en', 'ru', 'kk']) {
-        await page.getByTestId(`lang-${locale}`).click()
-        await expect(page.locator('[data-section=privacy]')).toContainText(catalogs[locale]['privacy.hosting'])
-      }
-      await expect(page.locator('form, input[type=password]')).toHaveCount(0)
-      // Technical host cookies are observed separately, never described as app-written preferences.
-      observation.providerReviewRequired = observation.cookies.some(c => c.name !== '__test') || observation.scriptSources.some(src => !Object.keys(manifest.files).some(path => src === new URL(path, target).href))
-      expect(observation.providerReviewRequired, 'Unexpected provider resource/cookie needs factual review').toBe(false)
+      const privacy = await browser.newContext({ viewport: { width: 375, height: 900 }, colorScheme: 'light' })
+      try {
+        const visit = await privacy.newPage(), network = { requests: [], responses: [], failed: [], errors: [], consoleErrors: [] }
+        visit.on('request', r => network.requests.push({ url: r.url(), type: r.resourceType() }))
+        visit.on('response', r => network.responses.push({ url: r.url(), status: r.status() }))
+        visit.on('requestfailed', r => network.failed.push({ url: r.url(), failure: r.failure()?.errorText }))
+        visit.on('pageerror', e => network.errors.push(e.message))
+        visit.on('console', m => { if (m.type() === 'error') network.consoleErrors.push(m.text()) })
+        await visit.goto(target.href, { waitUntil: 'networkidle' })
+        await expect(visit.locator('h1')).toHaveText('Boranov Daniyar')
+        for (const locale of ['en', 'ru', 'kk']) {
+          await visit.getByTestId(`lang-${locale}`).click()
+          await expect(visit.locator('[data-section=privacy]')).toContainText(catalogs[locale]['privacy.hosting'])
+        }
+        await visit.getByTestId('theme').click()
+        observation.storage = await visit.evaluate(() => ({ localKeys: Object.keys(localStorage).sort(), sessionKeys: Object.keys(sessionStorage).sort() }))
+        expect(observation.storage.localKeys).toEqual(['portfolio.locale', 'portfolio.theme'])
+        expect(observation.storage.sessionKeys).toEqual([])
+        observation.cookies = (await privacy.cookies()).map(({ name, domain, secure, httpOnly, sameSite }) => ({ name, domain, secure, httpOnly, sameSite }))
+        observation.scriptSources = await visit.locator('script[src]').evaluateAll(nodes => nodes.map(n => n.src))
+        observation.stableFavicon = await visit.evaluate(async () => {
+          const r = await fetch('/favicon.svg', { cache: 'no-store' }), data = await r.arrayBuffer(), hash = await crypto.subtle.digest('SHA-256', data)
+          return { status: r.status, bytes: data.byteLength, sha256: [...new Uint8Array(hash)].map(x => x.toString(16).padStart(2, '0')).join('') }
+        })
+        expect(observation.stableFavicon.status).toBe(200)
+        expect(observation.stableFavicon.sha256).toBe(manifest.files['favicon.svg'].sha256)
+        await visit.waitForLoadState('networkidle')
+        observation.privacyNetwork = network
+        observation.externalRequests = network.requests.filter(r => new URL(r.url).origin !== target.origin)
+        expect(observation.externalRequests).toEqual([])
+        expect(network.requests.every(r => r.url.startsWith('https://'))).toBe(true)
+        expect(network.failed).toEqual([]); expect(network.errors).toEqual([]); expect(network.consoleErrors).toEqual([])
+        expect(network.responses.filter(r => r.status >= 400)).toEqual([])
+        await expect(visit.locator('form, input[type=password]')).toHaveCount(0)
+        // Technical host cookies are observed separately, never described as app-written preferences.
+        observation.providerReviewRequired = observation.cookies.some(c => c.name !== '__test') || observation.scriptSources.some(src => !Object.keys(manifest.files).some(path => src === new URL(path, target).href))
+        expect(observation.providerReviewRequired, 'Unexpected provider resource/cookie needs factual review').toBe(false)
+      } finally { await privacy.close() }
     })
   } finally {
     writeFileSync(join(output, `${name}-observations.json`), JSON.stringify({ ...observation, requests, responses, failed, errors, consoleErrors, axe }, null, 2) + '\n')

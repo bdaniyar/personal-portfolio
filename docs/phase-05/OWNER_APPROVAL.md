@@ -19,3 +19,15 @@ The owner explicitly states:
 This is actual owner evaluation of the completed review/engineering results, and explicit authorization for the guarded normal merges of PR #4 and the quality PR. It does not invent individual historical AI-exchange ratings, teacher checkpoints, an independent participant, physical-device observations or hosted acceptance. Existing [publication approval](../content/PUBLICATION_APPROVAL.md) persists; no separate native-speaker review is claimed. Final v1.0, submission PDFs/slides/reflection and Microsoft Forms remain outside Phase 05.
 
 The owner subsequently supplied the target https://bdaniyar.freedev.app/ and explicitly confirmed that files were **not yet uploaded**. The address is a deployment target, not evidence of a successfully deployed portfolio. No hosting credential was requested or recorded.
+
+## Subsequent actual upload confirmation
+
+On December5,2026 (Asia/Almaty), the owner wrote:
+
+> Загружено. ZIP успешно распакован в /htdocs.
+>
+> https://bdaniyar.freedev.app/
+>
+> Продолжай Phase 05, проверь контрольные суммы загруженных файлов и выполни все hosted tests.
+
+This confirms owner-performed upload and authorizes hosted verification. It supersedes the earlier not-yet-uploaded status, without inventing an exact upload time, teacher review, independent participant or approval of every new Phase05 output. [Actual remote checks and results](HOSTED_VERIFICATION.md).

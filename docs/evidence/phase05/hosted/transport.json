@@ -1,0 +1,43 @@
+{
+  "checkedAtUTC": "2026-12-05T09:01:58.256440+00:00",
+  "scope": "Post-upload transport; browser checks separately verify actual portfolio and files.",
+  "url": "https://bdaniyar.freedev.app/",
+  "tls": {
+    "verified": true,
+    "protocol": "TLSv1.3",
+    "issuer": [
+      [
+        [
+          "countryName",
+          "AT"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "ZeroSSL GmbH"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "ZeroSSL ECC DV SSL CA 2"
+        ]
+      ]
+    ],
+    "notBefore": "Nov  4 00:00:00 2026 GMT",
+    "notAfter": "Feb  2 23:59:59 2027 GMT"
+  },
+  "https": {
+    "status": 200,
+    "finalURL": "https://bdaniyar.freedev.app/",
+    "contentType": "text/html",
+    "hsts": null
+  },
+  "http": {
+    "status": 200,
+    "finalURL": "http://bdaniyar.freedev.app/",
+    "contentType": "text/html",
+    "hsts": null
+  }
+}

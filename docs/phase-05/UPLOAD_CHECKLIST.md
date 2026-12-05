@@ -1,6 +1,6 @@
 # InfinityFree upload checklist
 
-Target: https://bdaniyar.freedev.app/. Owner confirmed account created and files not uploaded. Source: **ee6488f** on integrated main. **Ready for owner upload: final main passes90/90 review and34/34 production,4/4 Python checker tests and all required build/schema/audit checks**. This is not evidence of hosted portfolio success.
+Target: https://bdaniyar.freedev.app/. Owner reported the ZIP unpacked into /htdocs on December5,2026. Source: **ee6488f** on integrated main. **All five remote SHA-256 values, sizes and MIME types are verified in Chrome/WebKit; actual hosted14/14PASS.** [Hosted report](HOSTED_VERIFICATION.md). The upload instructions below are retained for reproducibility; no replacement upload is needed for these documentation/test-runner changes.
 
 Local paths below are relative to the repository root. The convenient archive is **dist/InfinityFree-htdocs.zip**; it contains exactly the five files below, without a src/ wrapper. Unpack it locally and upload its contents into the selected site’s htdocs/. Keep assets/ intact.
 
@@ -19,6 +19,6 @@ Archive SHA-256: `9a7186a59b66287f0aa258ccf77c5e9e76e23a9b154c28bd63aca9c4674f7e
 3. Upload no frontend/, node_modules/, docs/, ai/, .private/, review build, credentials or source archive. No hosting password belongs in the chat or repository.
 4. Once upload finishes, open the HTTPS root in a fresh browser and confirm that the portfolio replaces the welcome page. Report upload completion; actual hosted regression/privacy verification follows. A HTTP 200 or valid certificate alone does not prove that the portfolio is deployed.
 
-The initial target has verified TLS 1.3 and a provider welcome page with a __test technical browser-check cookie. Its welcome-page fonts/resources are not portfolio resources. The final portfolio uses local bundled resources and an updated hosting-cookie disclosure; recheck the actual deployed network, cookies, redirects and storage.
+Before upload, the target served the provider welcome page; those records remain historical. The uploaded portfolio now serves verified local bundles and an accurate hosting-cookie disclosure. Actual network/storage/cookies/redirects were checked: HTTPS works, HTTP is also served without forced redirect/HSTS, and the technical host cookie lacks Secure/HttpOnly. See the hosted report for precise scope and limitations.
 
 The [manifest](../evidence/phase05/upload-package.json) records every file and archive hash. The final v1.0 tag and submission remain Phase 06 work.
