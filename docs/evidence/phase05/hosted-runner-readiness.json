@@ -1,0 +1,6 @@
+{
+  "syntaxCheck": "PASS",
+  "publicHTTPSOnlyGuard": "PASS",
+  "hostedSuiteExecuted": false,
+  "reason": "Owner has not confirmed file upload; no local substitute."
+}

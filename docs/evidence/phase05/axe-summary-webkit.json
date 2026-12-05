@@ -1,0 +1,128 @@
+[
+  {
+    "width": 1440,
+    "locale": "en",
+    "theme": "light",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "locale": "en",
+    "theme": "dark",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "locale": "ru",
+    "theme": "light",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "locale": "ru",
+    "theme": "dark",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "locale": "kk",
+    "theme": "light",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 1440,
+    "locale": "kk",
+    "theme": "dark",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "en",
+    "theme": "light",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "en",
+    "theme": "dark",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "en",
+    "theme": "dark-menu-open",
+    "passes": 41,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "ru",
+    "theme": "light",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "ru",
+    "theme": "dark",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "ru",
+    "theme": "dark-menu-open",
+    "passes": 41,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "kk",
+    "theme": "light",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "kk",
+    "theme": "dark",
+    "passes": 41,
+    "incomplete": [],
+    "violations": []
+  },
+  {
+    "width": 375,
+    "locale": "kk",
+    "theme": "dark-menu-open",
+    "passes": 41,
+    "incomplete": [
+      "color-contrast"
+    ],
+    "violations": []
+  }
+]

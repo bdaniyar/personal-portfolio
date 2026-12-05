@@ -1,6 +1,6 @@
 # Acceptance test ID mapping
 
-T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current executed local results (16 PASS, 0 FAIL). T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The three pending composite criteria remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
+T-01 through T-19 reserve criterion mappings. All19 are mapped;17 have current executed results (17PASS,0FAIL), including actual hosted AC-08/T-08. T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The two pending composite criteria (AC-18/19) remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
 
 | Official ID | Criterion | Original tests | Status |
 | --- | --- | --- | --- |
@@ -11,7 +11,7 @@ T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current
 | T-05 | AC-05 | TC-05 | PASS · local candidate |
 | T-06 | AC-06 | TC-06, TC-19, TC-23 | PASS · local candidate |
 | T-07 | AC-07 | TC-04 | PASS · local candidate |
-| T-08 | AC-08 | TC-06, TC-21, TC-23 | PENDING · absent from CSV |
+| T-08 | AC-08 | TC-06, TC-21, TC-23 | PASS · actual hosted GitHub contact and three-language privacy |
 | T-09 | AC-09 | TC-01, TC-02, TC-11 | PASS · local candidate |
 | T-10 | AC-10 | TC-09, TC-22 | PASS · local candidate |
 | T-11 | AC-11 | TC-08, TC-22 | PASS · local candidate |
@@ -19,7 +19,7 @@ T-01 through T-19 reserve criterion mappings. All 19 are mapped; 16 have current
 | T-13 | AC-13 | TC-10 | PASS · local candidate |
 | T-14; latest T-24 | AC-14 | TC-01, TC-12 and debugging traversal | PASS latest; historical T-14 FAIL retained |
 | T-15 | AC-15 | TC-14 | PASS · local candidate |
-| T-16 | AC-16 | TC-12, TC-13 | PASS · local candidate |
+| T-16; latest T-41 | AC-16 | TC-12, TC-13 and DEP-05 | PASS latest; historical T-40 FAIL retained |
 | T-17 | AC-17 | TC-15 | PASS · local candidate |
 | T-18 | AC-18 | TC-16, TC-17 | PENDING · absent from CSV |
 | T-19 | AC-19 | TC-18, TC-19, TC-20, TC-21 | PENDING · absent from CSV |
@@ -30,4 +30,10 @@ T-31–33 add actual Phase 04.3 menu-mode, render/content-preservation and clean
 
 T-34–39 append genuine Phase 04.4 focus/status/date/binary-checker/final-regression/performance executions.
 
-The CSV has 36 historical/executed records: 35 PASS and the retained historical T-14 FAIL. This is not 36 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-4/REVIEW_REPORT.md).
+T-40 records the genuine Phase 05integration themeFAIL; T-41 its successful retest. T-42–45 record final main regression/build, limited native Safari local smoke, narrowly scoped pre-uploadTLS and fresh local performance.
+
+T-46 retains the initial hosted harness FAIL; T-47 records actual successful hosted TC-21/23 retests, T-08 the genuine contact/privacy criterion, and T-48 limited actual Safari hosted smoke.
+
+T-49 records the successful Telegram follow-up after the initial navigation timeout; T-50 records the owner's subsequent actual manual LinkedIn success, completing TC-06. Its automated999 remains historical and is not changed to200.
+
+The CSV has48 historical/executed records:45PASS and retained T-14/T-40/T-46 FAIL rows. This is not48 complete cases. The latest23-case plan has20PASS,0FAIL and3PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-05/INTEGRATION_AND_VERIFICATION.md).

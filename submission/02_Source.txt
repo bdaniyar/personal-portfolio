@@ -1,2 +1,5 @@
 Repository: https://github.com/bdaniyar/tsis01-24B031718
+Deployed application source commit: ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e
+Live portfolio: https://bdaniyar.freedev.app/
 Vibe platform project: pending teacher clarification; OpenAI Codex session is private
+Final release: v1.0 reserved for Phase 06; not created yet

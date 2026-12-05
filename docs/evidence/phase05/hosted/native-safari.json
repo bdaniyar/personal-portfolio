@@ -1,0 +1,21 @@
+{
+  "date": "2026-12-05",
+  "timezone": "Asia/Almaty",
+  "browser": "Actual Safari 27.2 on macOS; native app control, not bundled WebKit",
+  "url": "https://bdaniyar.freedev.app/#education",
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "scope": "Limited hosted desktop smoke in a newly opened task window.",
+  "observed": [
+    "HTTPS portfolio opened at the education fragment without a certificate warning.",
+    "EN identity, education and professional content present.",
+    "KK selection changed actual text/title; education fragment remained.",
+    "Theme changed to light; KK, light theme and education fragment persisted after reload.",
+    "Native screenshot visually inspected: Kazakh education/learning glyphs readable and heading below header.",
+    "RU selection changed actual content; wide Sections menu opened and exposed five localized links."
+  ],
+  "notRun": [
+    "Hosted native keyboard sequence after menu opening: automation input failed and session reset; no successful result inferred.",
+    "Measured geometry, Safari console/network, physical mobile and independent peer testing."
+  ],
+  "controlLimitation": "Native input returned input_required failure; subsequent binding was lost. Task window closure could not be verified. No raw inventory or unrelated tabs published."
+}

@@ -1,0 +1,71 @@
+{
+  "date": "2026-12-05T09:24:14.282Z",
+  "url": "https://bdaniyar.freedev.app/",
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "method": "Actual visible project/contact anchors clicked on hosted portfolio; no messages, email or sign-in.",
+  "destinations": [
+    {
+      "selector": ".project-card a[href=\"https://github.com/bdaniyar/hotel-booking-api\"]",
+      "label": "GitHub Repository",
+      "href": "https://github.com/bdaniyar/hotel-booking-api",
+      "finalURL": "https://github.com/bdaniyar/hotel-booking-api",
+      "status": 200,
+      "title": "GitHub - bdaniyar/hotel-booking-api · GitHub",
+      "expectedDestination": true,
+      "statusLabel": "PASS"
+    },
+    {
+      "selector": ".project-card a[href=\"https://github.com/bdaniyar/interview-trainer\"]",
+      "label": "GitHub Repository",
+      "href": "https://github.com/bdaniyar/interview-trainer",
+      "finalURL": "https://github.com/bdaniyar/interview-trainer",
+      "status": 200,
+      "title": "GitHub - bdaniyar/interview-trainer: Pythoria — interactive Python Backend interview trainer built with FastAPI, React, and PostgreSQL. Features isolated Docker sandboxes, SQL transaction labs, Monaco editor, and automated pytest grading. · GitHub",
+      "expectedDestination": true,
+      "statusLabel": "PASS"
+    },
+    {
+      "selector": ".project-card a[href=\"https://github.com/bdaniyar/oqyai\"]",
+      "label": "GitHub Repository",
+      "href": "https://github.com/bdaniyar/oqyai",
+      "finalURL": "https://github.com/bdaniyar/oqyai",
+      "status": 200,
+      "title": "GitHub - bdaniyar/oqyai: Órleu Hack 2026 — Adaptive AI Learning Platform · GitHub",
+      "expectedDestination": true,
+      "statusLabel": "PASS"
+    },
+    {
+      "selector": ".contact-card[href=\"https://github.com/bdaniyar\"]",
+      "label": "GitHub\n@bdaniyar",
+      "href": "https://github.com/bdaniyar",
+      "finalURL": "https://github.com/bdaniyar",
+      "status": 200,
+      "title": "bdaniyar (Daniyar) · GitHub",
+      "expectedDestination": true,
+      "statusLabel": "PASS"
+    },
+    {
+      "selector": ".contact-card[href=\"https://t.me/brdaniyar\"]",
+      "label": "Telegram\n@brdaniyar",
+      "href": "https://t.me/brdaniyar",
+      "error": "Timed out waiting for domcontentloaded after navigation to the approved Telegram URL; browser destination completion not established.",
+      "statusLabel": "INCOMPLETE"
+    },
+    {
+      "selector": ".contact-card[href=\"https://www.linkedin.com/in/bdaniyar/\"]",
+      "label": "LinkedIn\n@bdaniyar",
+      "href": "https://www.linkedin.com/in/bdaniyar/",
+      "finalURL": "https://www.linkedin.com/authwall",
+      "status": 999,
+      "title": "Зарегистрироваться | LinkedIn",
+      "expectedDestination": false,
+      "statusLabel": "EXTERNAL_RESTRICTION_OR_INCOMPLETE"
+    }
+  ],
+  "mailto": {
+    "href": "mailto:daniarboranov3@gmail.com",
+    "activated": false,
+    "reason": "Inspect only; no email sent."
+  },
+  "publicRedactions": "Removed dynamic LinkedIn authwall query parameters; no sign-in or message was performed."
+}

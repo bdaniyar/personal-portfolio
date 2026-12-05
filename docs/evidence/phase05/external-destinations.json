@@ -1,0 +1,48 @@
+{
+  "date": "2026-12-05",
+  "checks": [
+    {
+      "url": "https://github.com/bdaniyar/oqyai",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/oqyai",
+      "contentType": "text/html; charset=utf-8",
+      "scope": "Anonymous HTTPS reachability; not signed-in service/account verification."
+    },
+    {
+      "url": "https://github.com/bdaniyar",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar",
+      "contentType": "text/html; charset=utf-8",
+      "scope": "Anonymous HTTPS reachability; not signed-in service/account verification."
+    },
+    {
+      "url": "https://www.linkedin.com/in/bdaniyar/",
+      "status": 999,
+      "finalURL": "https://www.linkedin.com/in/bdaniyar",
+      "scope": "Service restriction retained unless a real public destination is observed."
+    },
+    {
+      "url": "https://t.me/brdaniyar",
+      "status": 200,
+      "finalURL": "https://t.me/brdaniyar",
+      "contentType": "text/html; charset=utf-8",
+      "scope": "Anonymous HTTPS reachability; not signed-in service/account verification."
+    },
+    {
+      "url": "https://github.com/bdaniyar/hotel-booking-api",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/hotel-booking-api",
+      "contentType": "text/html; charset=utf-8",
+      "scope": "Anonymous HTTPS reachability; not signed-in service/account verification."
+    },
+    {
+      "url": "https://github.com/bdaniyar/interview-trainer",
+      "status": 200,
+      "finalURL": "https://github.com/bdaniyar/interview-trainer",
+      "contentType": "text/html; charset=utf-8",
+      "scope": "Anonymous HTTPS reachability; not signed-in service/account verification."
+    }
+  ],
+  "mailto": "Approved local action only; no email or message sent.",
+  "completeTC06": "PENDING unless every real destination including LinkedIn is successfully verified."
+}

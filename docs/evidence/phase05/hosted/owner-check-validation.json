@@ -1,0 +1,27 @@
+{
+  "checkedAtUTC": "2026-12-05T09:43:03.243824+00:00",
+  "command": "npm run check:submission",
+  "exitCode": 0,
+  "logSHA256": "8638e31146a780c213f6b7fe696aa1a1ecb4f9dd29a22c638c9b79b32a3a36c6",
+  "CSV": {
+    "total": 48,
+    "PASS": 45,
+    "historicalFAIL": 3,
+    "allPriorBytesPreserved": true
+  },
+  "cases": {
+    "total": 23,
+    "PASS": 20,
+    "FAIL": 0,
+    "PENDING": 3
+  },
+  "criteria": {
+    "total": 19,
+    "PASS": 17,
+    "FAIL": 0,
+    "PENDING": 2
+  },
+  "ownerLinkedInReceipt": "docs/evidence/phase05/hosted/owner-linkedin-check.json",
+  "automatedLinkedIn999Retained": true,
+  "newPeerDeviceTeacherEvidence": false
+}

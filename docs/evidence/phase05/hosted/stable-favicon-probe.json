@@ -1,0 +1,73 @@
+{
+  "scope": "Fresh Chrome visit without automated page replacement; independent favicon/network diagnosis.",
+  "favicon": {
+    "status": 200,
+    "bytes": 307,
+    "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+  },
+  "requests": [
+    {
+      "url": "https://bdaniyar.freedev.app/",
+      "type": "document"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/aes.js",
+      "type": "script"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/?i=1",
+      "type": "document"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js",
+      "type": "script"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/assets/index-uKvyL59b.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/favicon.svg",
+      "type": "other"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/favicon.svg",
+      "type": "fetch"
+    }
+  ],
+  "responses": [
+    {
+      "url": "https://bdaniyar.freedev.app/",
+      "status": 200
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/aes.js",
+      "status": 200
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/?i=1",
+      "status": 200
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/assets/index-uKvyL59b.css",
+      "status": 200
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js",
+      "status": 200
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/favicon.svg",
+      "status": 200
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/favicon.svg",
+      "status": 200
+    }
+  ],
+  "failed": [],
+  "storage": [
+    "portfolio.locale",
+    "portfolio.theme"
+  ]
+}

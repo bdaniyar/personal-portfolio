@@ -1,0 +1,14 @@
+{
+  "number": 5,
+  "url": "https://github.com/bdaniyar/tsis01-24B031718/pull/5",
+  "head": "5a2c4d2bb34e9ade4a3f2514226ab606a8f28bc4",
+  "baseBefore": "7a23b43a79619e7d22a81bda456054fe7799e469",
+  "mergeable": true,
+  "mergeableState": "clean",
+  "statusCount": 0,
+  "checkRunCount": 0,
+  "mainProtected": false,
+  "mergeCommit": "a1adbabd8d401bd504b27db1b11af0dd7fdda59f",
+  "method": "merge",
+  "merged": true
+}

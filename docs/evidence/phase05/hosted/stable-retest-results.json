@@ -1,0 +1,433 @@
+{
+  "date": "2026-12-05T09:06:08.153Z",
+  "url": "https://bdaniyar.freedev.app/",
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "method": "Actual HTTPS browser contexts; no local server and no ignored certificate errors.",
+  "browsers": [
+    {
+      "name": "chrome",
+      "version": "158.0.8127.108",
+      "appLoaded": true,
+      "securityDetails": {
+        "issuer": "ZeroSSL ECC DV SSL CA 2",
+        "protocol": "TLS 1.3",
+        "subjectName": "freedev.app",
+        "validFrom": 1793750400,
+        "validTo": 1801612799
+      },
+      "staticFiles": [
+        {
+          "path": "THIRD_PARTY_NOTICES.txt",
+          "status": 200,
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 7048,
+          "sha256": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3"
+        },
+        {
+          "path": "assets/index-CJ-nvMuv.js",
+          "status": 200,
+          "contentType": "application/javascript",
+          "bytes": 346959,
+          "sha256": "ce7ac2059886e91de5bb840c24af01675d110cd86c99031b258349d0994cb524"
+        },
+        {
+          "path": "assets/index-uKvyL59b.css",
+          "status": 200,
+          "contentType": "text/css",
+          "bytes": 15002,
+          "sha256": "51ba3ad85554cfa0faa1d688b31df1478ac5db7768b182177f64c82b4380b74d"
+        },
+        {
+          "path": "favicon.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "bytes": 307,
+          "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+        },
+        {
+          "path": "index.html",
+          "status": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 683,
+          "sha256": "bafbd8e0a978900a97fb3bb0a11bc3268c22546dc9a9af3469fd8813e9ba2ad6"
+        }
+      ],
+      "navigationCancelledFavicons": [
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        },
+        {
+          "url": "https://bdaniyar.freedev.app/favicon.svg",
+          "failure": "net::ERR_ABORTED"
+        }
+      ],
+      "storage": {
+        "localKeys": [
+          "portfolio.locale",
+          "portfolio.theme"
+        ],
+        "sessionKeys": []
+      },
+      "cookies": [
+        {
+          "name": "__test",
+          "domain": "bdaniyar.freedev.app",
+          "secure": false,
+          "httpOnly": false,
+          "sameSite": "Lax"
+        }
+      ],
+      "scriptSources": [
+        "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js"
+      ],
+      "stableFavicon": {
+        "status": 200,
+        "bytes": 307,
+        "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+      },
+      "privacyNetwork": {
+        "requests": [
+          {
+            "url": "https://bdaniyar.freedev.app/",
+            "type": "document"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/aes.js",
+            "type": "script"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/?i=1",
+            "type": "document"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js",
+            "type": "script"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-uKvyL59b.css",
+            "type": "stylesheet"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/favicon.svg",
+            "type": "other"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/favicon.svg",
+            "type": "fetch"
+          }
+        ],
+        "responses": [
+          {
+            "url": "https://bdaniyar.freedev.app/",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/aes.js",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/?i=1",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-uKvyL59b.css",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/favicon.svg",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/favicon.svg",
+            "status": 200
+          }
+        ],
+        "failed": [],
+        "errors": [],
+        "consoleErrors": []
+      },
+      "externalRequests": [],
+      "providerReviewRequired": false
+    },
+    {
+      "name": "webkit",
+      "version": "27.2",
+      "appLoaded": true,
+      "securityDetails": {
+        "protocol": "TLS 1.3",
+        "subjectName": "freedev.app",
+        "validFrom": 1793750400,
+        "validTo": 1801612799
+      },
+      "staticFiles": [
+        {
+          "path": "THIRD_PARTY_NOTICES.txt",
+          "status": 200,
+          "contentType": "text/plain; charset=UTF-8",
+          "bytes": 7048,
+          "sha256": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3"
+        },
+        {
+          "path": "assets/index-CJ-nvMuv.js",
+          "status": 200,
+          "contentType": "application/javascript",
+          "bytes": 346959,
+          "sha256": "ce7ac2059886e91de5bb840c24af01675d110cd86c99031b258349d0994cb524"
+        },
+        {
+          "path": "assets/index-uKvyL59b.css",
+          "status": 200,
+          "contentType": "text/css",
+          "bytes": 15002,
+          "sha256": "51ba3ad85554cfa0faa1d688b31df1478ac5db7768b182177f64c82b4380b74d"
+        },
+        {
+          "path": "favicon.svg",
+          "status": 200,
+          "contentType": "image/svg+xml",
+          "bytes": 307,
+          "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+        },
+        {
+          "path": "index.html",
+          "status": 200,
+          "contentType": "text/html; charset=UTF-8",
+          "bytes": 683,
+          "sha256": "bafbd8e0a978900a97fb3bb0a11bc3268c22546dc9a9af3469fd8813e9ba2ad6"
+        }
+      ],
+      "navigationCancelledFavicons": [],
+      "storage": {
+        "localKeys": [
+          "portfolio.locale",
+          "portfolio.theme"
+        ],
+        "sessionKeys": []
+      },
+      "cookies": [
+        {
+          "name": "__test",
+          "domain": "bdaniyar.freedev.app",
+          "secure": false,
+          "httpOnly": false,
+          "sameSite": "None"
+        }
+      ],
+      "scriptSources": [
+        "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js"
+      ],
+      "stableFavicon": {
+        "status": 200,
+        "bytes": 307,
+        "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+      },
+      "privacyNetwork": {
+        "requests": [
+          {
+            "url": "https://bdaniyar.freedev.app/",
+            "type": "document"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/aes.js",
+            "type": "script"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/?i=1",
+            "type": "document"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js",
+            "type": "script"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-uKvyL59b.css",
+            "type": "stylesheet"
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/favicon.svg",
+            "type": "fetch"
+          }
+        ],
+        "responses": [
+          {
+            "url": "https://bdaniyar.freedev.app/",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/aes.js",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/?i=1",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-uKvyL59b.css",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/assets/index-CJ-nvMuv.js",
+            "status": 200
+          },
+          {
+            "url": "https://bdaniyar.freedev.app/favicon.svg",
+            "status": 200
+          }
+        ],
+        "failed": [],
+        "errors": [],
+        "consoleErrors": []
+      },
+      "externalRequests": [],
+      "providerReviewRequired": false
+    }
+  ],
+  "checks": [
+    {
+      "browser": "chrome",
+      "id": "HOST-01 HTTPS portfolio identity and exact static upload",
+      "status": "PASS",
+      "durationMs": 4982
+    },
+    {
+      "browser": "chrome",
+      "id": "HOST-02 all ten direct fragments and header clearance",
+      "status": "PASS",
+      "durationMs": 2331
+    },
+    {
+      "browser": "chrome",
+      "id": "HOST-03 KK RU EN, themes, markers, 320/375px and desktop",
+      "status": "PASS",
+      "durationMs": 1657
+    },
+    {
+      "browser": "chrome",
+      "id": "HOST-04 native menu traversal, focus exit, Escape and pointer navigation",
+      "status": "PASS",
+      "durationMs": 509
+    },
+    {
+      "browser": "chrome",
+      "id": "HOST-05 persistence and sampled hosted accessibility",
+      "status": "PASS",
+      "durationMs": 2332
+    },
+    {
+      "browser": "chrome",
+      "id": "HOST-07 denied storage keeps localized controls usable",
+      "status": "PASS",
+      "durationMs": 1700
+    },
+    {
+      "browser": "chrome",
+      "id": "HOST-06 actual network storage cookies and localized privacy",
+      "status": "PASS",
+      "durationMs": 2124
+    },
+    {
+      "browser": "webkit",
+      "id": "HOST-01 HTTPS portfolio identity and exact static upload",
+      "status": "PASS",
+      "durationMs": 2716
+    },
+    {
+      "browser": "webkit",
+      "id": "HOST-02 all ten direct fragments and header clearance",
+      "status": "PASS",
+      "durationMs": 2089
+    },
+    {
+      "browser": "webkit",
+      "id": "HOST-03 KK RU EN, themes, markers, 320/375px and desktop",
+      "status": "PASS",
+      "durationMs": 3027
+    },
+    {
+      "browser": "webkit",
+      "id": "HOST-04 native menu traversal, focus exit, Escape and pointer navigation",
+      "status": "PASS",
+      "durationMs": 566
+    },
+    {
+      "browser": "webkit",
+      "id": "HOST-05 persistence and sampled hosted accessibility",
+      "status": "PASS",
+      "durationMs": 2549
+    },
+    {
+      "browser": "webkit",
+      "id": "HOST-07 denied storage keeps localized controls usable",
+      "status": "PASS",
+      "durationMs": 1869
+    },
+    {
+      "browser": "webkit",
+      "id": "HOST-06 actual network storage cookies and localized privacy",
+      "status": "PASS",
+      "durationMs": 2304
+    }
+  ],
+  "complete": true
+}

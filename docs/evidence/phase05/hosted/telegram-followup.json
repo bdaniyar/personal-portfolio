@@ -1,0 +1,17 @@
+{
+  "date": "2026-12-05T09:37:26.445Z",
+  "source": "Single follow-up of incomplete Telegram navigation, using document commit plus rendered identity rather than waiting through an external-app redirect.",
+  "url": "https://bdaniyar.freedev.app/#contact",
+  "href": "https://t.me/brdaniyar",
+  "responses": [
+    {
+      "url": "https://t.me/brdaniyar",
+      "status": 200
+    }
+  ],
+  "finalURL": "https://t.me/brdaniyar",
+  "title": "Telegram: Contact @brdaniyar",
+  "approvedHandleVisible": true,
+  "publicContactActionsVisible": true,
+  "complete": true
+}

@@ -1,0 +1,49 @@
+{
+  "checkedAtUTC": "2026-12-05T09:35:22.540215+00:00",
+  "deployedSourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "steps": [
+    {
+      "name": "official-validation",
+      "command": [
+        "npm",
+        "run",
+        "check:submission"
+      ],
+      "exitCode": 0,
+      "logSHA256": "766c8595f8060f86b21a6bff4e372f8b4d9e6b2bf6b22e5b96475784974721e5"
+    },
+    {
+      "name": "hosted-runner-syntax",
+      "command": [
+        "node",
+        "--check",
+        "scripts/verify-hosted.mjs"
+      ],
+      "exitCode": 0,
+      "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "productionBuild": {
+    "command": "npm run build",
+    "exitCode": 0,
+    "logSHA256": "6a60f1e94edb6a035dac6e14fdfbf68ef8b260e87b627c8a09f2334d2be215c5",
+    "fiveLocalHashesMatchUploadedCandidate": true
+  },
+  "applicationAndBuildValidatorSourceUnchangedFromDeployedMain": true,
+  "historicalCSVPrefixUnchanged": true,
+  "executedCSVRecords": 46,
+  "PASS": 43,
+  "historicalFAIL": 3,
+  "requirementsSHA256": "dbc63b0b4012847f8793ab2542f56aabeb28efa6a071ea8ee8e78aa3e9144e4f",
+  "runnerHashScope": "Current verifier source; indentation cleanup after run-03 changes no behavior."
+}

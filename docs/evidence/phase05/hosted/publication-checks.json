@@ -1,0 +1,47 @@
+{
+  "checkedAtUTC": "2026-12-05T09:39:47.324237+00:00",
+  "steps": [
+    {
+      "name": "publication-validation",
+      "command": [
+        "npm",
+        "run",
+        "check:submission"
+      ],
+      "exitCode": 0,
+      "logSHA256": "293df163baafb85fbb6d6ed5ffbc63bcf10401e7dc30a5261088448b758d20a5"
+    },
+    {
+      "name": "publication-runner-syntax",
+      "command": [
+        "node",
+        "--check",
+        "scripts/verify-hosted.mjs"
+      ],
+      "exitCode": 0,
+      "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    {
+      "name": "publication-diff",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "logSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "executedCSVRecords": 47,
+  "PASS": 44,
+  "historicalFAIL": 3,
+  "everyPriorCSVBytePreserved": true,
+  "applicationBuildAndValidatorInputsUnchangedFromDeployedSource": true,
+  "allFiveLocalHashesMatchUploadedCandidate": true,
+  "deployedSourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "sourceAudit": "docs/evidence/phase05/hosted/source-audit.json",
+  "reviewPR": "https://github.com/bdaniyar/tsis01-24B031718/pull/7",
+  "reviewPRMerged": false,
+  "telegramFollowupVerified": true,
+  "remainingLinkLimitation": "LinkedIn999/sign-in wall"
+}

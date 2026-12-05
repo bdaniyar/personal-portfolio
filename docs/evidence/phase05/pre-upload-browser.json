@@ -1,0 +1,72 @@
+{
+  "date": "2026-12-05",
+  "url": "https://bdaniyar.freedev.app/?i=1",
+  "scope": "Pre-upload browser infrastructure observation only; owner confirms portfolio not uploaded.",
+  "browser": "158.0.8127.108",
+  "title": "Welcome to your InfinityFree website",
+  "headings": [
+    "\n                        \n                            \n                        \n                    ",
+    "\n                            Your domain\n                             is ready!\n                        "
+  ],
+  "hasPortfolioMarkers": 0,
+  "cookieMetadata": [
+    {
+      "name": "__test",
+      "domain": "bdaniyar.freedev.app",
+      "secure": false,
+      "httpOnly": false,
+      "sameSite": "Lax"
+    }
+  ],
+  "storageKeys": {
+    "local": [],
+    "session": []
+  },
+  "requests": [
+    {
+      "url": "https://bdaniyar.freedev.app/",
+      "type": "document"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/aes.js",
+      "type": "script"
+    },
+    {
+      "url": "https://bdaniyar.freedev.app/?i=1",
+      "type": "document"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Poppins:wght@600",
+      "type": "stylesheet"
+    },
+    {
+      "url": "https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400",
+      "type": "stylesheet"
+    },
+    {
+      "url": "https://vpassets.infinityfree.net/welcome2024/style.css",
+      "type": "stylesheet"
+    },
+    {
+      "url": "https://vpassets.infinityfree.net/welcome2024/logo-header.png",
+      "type": "image"
+    },
+    {
+      "url": "https://vpassets.infinityfree.net/welcome2024/hero-illustration.svg",
+      "type": "image"
+    },
+    {
+      "url": "https://vpassets.infinityfree.net/welcome2024/logo-footer.png",
+      "type": "image"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/poppins/v24/pxiByp8kv8JHgFVrLEj6Z1xlFd2JQEk.woff2",
+      "type": "font"
+    },
+    {
+      "url": "https://fonts.gstatic.com/s/plusjakartasans/v12/LDIbaomQNQcsA88c7O9yZ4KMCoOg4IA6-91aHEjcWuA_qU79TR_VMq2oRsWk.woff2",
+      "type": "font"
+    }
+  ],
+  "errors": []
+}

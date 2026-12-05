@@ -1,0 +1,34 @@
+{
+  "date": "2026-12-05T09:11:33.536Z",
+  "url": "https://bdaniyar.freedev.app/",
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "capture": "Actual HTTPS run-03; wait for theme color transitions before capture. 36 raw viewport screenshots retained privately.",
+  "review": "All three published screenshots visually inspected: readable EN/RU/KK glyphs and home controls, no clipped header or horizontal overflow at their recorded widths.",
+  "files": [
+    {
+      "path": "chrome-375-kk-dark.png",
+      "sha256": "20b8de0e9e50a2012dc69ba17f6c0a99b1edd6316de442d6dc9a8fb7d9759413",
+      "rawPrivateSHA256": "20b8de0e9e50a2012dc69ba17f6c0a99b1edd6316de442d6dc9a8fb7d9759413"
+    },
+    {
+      "path": "webkit-320-ru-light.png",
+      "sha256": "be02e221161e878d5aa6b050645d3485208f15075497435528d4b3f5520292e1",
+      "rawPrivateSHA256": "912ec0816b7e20ab0099ca6d02c0afca6291a9671959d5e05ab6d5c8ed3d9b7d"
+    },
+    {
+      "path": "chrome-1440-en-light.png",
+      "sha256": "5e3d67eb6839d0e0a0b1586468bc38310b8ea980f810e120bdafaed88a56401f",
+      "rawPrivateSHA256": "5e3d67eb6839d0e0a0b1586468bc38310b8ea980f810e120bdafaed88a56401f"
+    }
+  ],
+  "limitations": "Viewport screenshots at scroll home; not full-page or physical-device evidence. Run-02 transient theme captures retained privately and superseded for visual evidence.",
+  "metadataReview": {
+    "removed": [
+      {
+        "path": "webkit-320-ru-light.png",
+        "chunk": "eXIf"
+      }
+    ],
+    "method": "Removed only PNG metadata chunks from public copies; IDAT pixel data retained byte-for-byte. Untouched raw screenshots remain private."
+  }
+}

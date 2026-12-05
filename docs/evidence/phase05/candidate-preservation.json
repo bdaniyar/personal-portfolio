@@ -1,0 +1,29 @@
+{
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "oldApplicationCommit": "c60187c",
+  "reviewedPhase044Head": "5a2c4d2",
+  "runtimeDelta": "App system-theme subscription adds one reconciliation call; no new UI or dependency.",
+  "localeDelta": {
+    "en": [
+      "privacy.hosting"
+    ],
+    "ru": [
+      "privacy.hosting"
+    ],
+    "kk": [
+      "privacy.hosting"
+    ]
+  },
+  "requiredKeyCountPerLocale": 186,
+  "productionFileCount": 5,
+  "sourcePathsCheckedAgainstIntegratedCommit": 53,
+  "contentModelUnchanged": true,
+  "publicPortfolioDataUnchanged": true,
+  "CSSAndFaviconAndRuntimeNoticeUnchanged": true,
+  "requirementsSHA256": "dbc63b0b4012847f8793ab2542f56aabeb28efa6a071ea8ee8e78aa3e9144e4f",
+  "hostedVerifier": {
+    "path": "scripts/verify-hosted.mjs",
+    "sha256": "fc310d54a2217318f0fa21aa390ab0b6763ef25f13e86ba4f7cb96c991791802",
+    "role": "Separate Phase05 verification tool; not bundled in the five upload files; syntax/import/HTTPS guard checked; hosted execution NOT_RUN."
+  }
+}

@@ -1,0 +1,97 @@
+{
+  "privateOriginalSHA256": "d44b964def5e8adba96d7bd87c05351e3c0410c328f44c4b2036270a758100ea",
+  "stats": {
+    "startTime": "2026-12-05T07:54:51.688Z",
+    "duration": 10692.88,
+    "expected": 12,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 376,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 354,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 366,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 819,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 555,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 547,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 210,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 214,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 211,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 315,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 321,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 313,
+      "errors": []
+    }
+  ]
+}
