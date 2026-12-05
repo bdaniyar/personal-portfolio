@@ -14,10 +14,10 @@
   ],
   "has_auth": false,
   "known_limitations": [
-    "Public Codex project reference unavailable; teacher clarification and supervision checkpoints pending.",
-    "Independent peer, physical mobile devices and remaining browser matrix are not complete; teacher hosted observation pending.",
-    "Automated LinkedIn requests return999; owner confirmed successful manual opening. Browser/device specifics and HTTP status were not supplied.",
-    "HTTPS works; HTTP is also served without automatic HTTPS redirect or HSTS. Hosting uses a technical browser-check cookie without Secure/HttpOnly.",
-    "v1.0 is reserved for Phase 06; final PDFs, slides, reflection and form submission have not been created/performed."
+    "Owner reported successful physical mobile, independent participant and remaining compatibility checks. Exact environments, task details and timing were not supplied.",
+    "AC-18 is pending specific peer mobile task completion evidence. AC-19 is pending the teacher’s actual HTTPS observation. Supervision feedback has not been supplied.",
+    "Public Codex project reference unavailable. Teacher clarification on the private AI evidence channel is pending.",
+    "HTTPS works. HTTP also serves the site without an automatic redirect or HSTS. The provider sets a technical browser-check cookie without Secure/HttpOnly.",
+    "Hosted axe sampled six states with zero violations and six incomplete contrast checks. LinkedIn opened in the owner manual check after automated HTTP 999."
   ]
 }

@@ -31,3 +31,11 @@ The assignment requires at least six meaningful exchanges covering planning, imp
 Ten genuine exchanges now include all six mandatory categories and the additional Phase05 integration/deployment-verification exchange. AI-02 design, AI-04 content/compliance, AI-05 UI refinement and AI-10 deployment verification are additional genuine work, not substitutes for the six categories. The [Bolt.new prompt](prompts/PHASE_02_BOLT_INITIAL_DRAFT.md) remains an unsubmitted historical draft. The owner chose Codex on November 28,2026 for repository context, implementation control, testing and traceable Git history. Teacher confirmation of the separate platform/public-project reference and private raw-evidence handoff remains pending.
 
 Exact private prompts/responses and original conversations remain authoritative. Public copies disclose necessary redactions; no hidden reasoning or fabricated historical response is included. Final delivery copies are identified and must be compared with actual chat on receipt. Owner evaluations are still needed where marked; existing content publication approval is not inferred to approve every AI result.
+
+## Final package
+
+The [six-exchange PDF](../../submission/03_AI_Evidence.pdf) renders the existing public copies with their original model metadata, responses, evaluation notes and redaction labels. The final package also uses the owner’s [actual manual acceptance report](../phase-06/MANUAL_ACCEPTANCE.md). Exact original records remain in private storage for a teacher-approved handoff.
+
+## v1.0 owner approval
+
+On December 5, 2026, the owner approved the final package, reflection and engineering results for v1.0. Individual evaluations remain recorded per exchange, including pending entries where the owner supplied no specific evaluation. [Approval receipt](../phase-06/RELEASE_APPROVAL.md).

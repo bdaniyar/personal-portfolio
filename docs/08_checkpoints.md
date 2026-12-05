@@ -1,21 +1,11 @@
 # Supervision checkpoints
 
-## 01 Requirements
+Engineering evidence for all five course checkpoints is prepared. Teacher supervision and observations are tracked in the [register](planning/TEACHER_CHECKPOINTS.md).
 
-PENDING. [Register](planning/TEACHER_CHECKPOINTS.md)
-
-## 02 Design
-
-PENDING. Owner authorization allowed implementation while teacher feedback was outstanding.
-
-## 03 Prototype
-
-PENDING. [Prototype packet](phase-02/PROTOTYPE_REVIEW_PACKET.md)
-
-## 04 Quality
-
-PENDING teacher observation. Local regression and independent agentic review are recorded in [Phase 04.4](phase-04-4/REVIEW_REPORT.md); the human peer and remaining browser/device checks are incomplete. Engineering evidence does not create teacher approval.
-
-## 05 Launch
-
-PENDING. Deployment and final demonstration remain for Phases 05–06.
+| Checkpoint | Prepared engineering evidence | Teacher observation |
+| --- | --- | --- |
+| CP-01 Requirements | [Scope and requirements](01_requirements.md), [stories and criteria](requirements/USER_STORIES.md), [backlog](planning/PRODUCT_BACKLOG.md) and [public/private classification](privacy/PRIVACY_CLASSIFICATION.md). | Pending |
+| CP-02 Design | [Sitemap, wireframes, editable UML and trade-offs](03_design.md). | Pending |
+| CP-03 Prototype | [Original generation tag and first usable output](evidence/initial/README.md), [prototype review packet](phase-02/PROTOTYPE_REVIEW_PACKET.md). | Pending |
+| CP-04 Quality | [Testing](04_testing.md), [decision table](05_ai_review.md) and [owner manual verification](phase-06/MANUAL_ACCEPTANCE.md). | Pending |
+| CP-05 Launch | [Confirmed live HTTPS](06_deployment.md), [final checklist](phase-06/COMPLIANCE_CHECKLIST.md) and [reflection](07_reflection.md). | Pending |

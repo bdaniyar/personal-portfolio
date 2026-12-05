@@ -10,7 +10,7 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 
 - [Live portfolio](https://bdaniyar.freedev.app/)
 - [Actual hosted verification](docs/phase-05/HOSTED_VERIFICATION.md)
-- [Phase05 verification review PR#7](https://github.com/bdaniyar/tsis01-24B031718/pull/7)
+- [Merged Phase 05 verification PR #7](https://github.com/bdaniyar/tsis01-24B031718/pull/7)
 - [Repository](https://github.com/bdaniyar/tsis01-24B031718)
 - [Current Phase 05 integration and verified upload](docs/phase-05/INTEGRATION_AND_VERIFICATION.md)
 - [Exact InfinityFree upload files](docs/phase-05/UPLOAD_CHECKLIST.md)
@@ -26,7 +26,9 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 
 ## Scope
 
-A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Phase 04.2 fixes and real owner EN/RU/KK publication approval are recorded; both interface defects remain verified fixed. Phase 04.3 aligns menu state, centralizes static lookups and scopes Tailwind source scanning without changing approved presentation. Production builds and reproduces locally. Phase 04.4 preserves a genuine independent read-only review, implements verified corrections and records delegated decisions. The owner approved the engineering results; PRs #4/#5 and the focused deployment corrections #6 are merged. Finalmain ee6488f is verified. The owner uploaded the five-file candidate to https://bdaniyar.freedev.app/ on December5,2026. All remote hashes match source; actual hosted checks pass14/14. Acceptance is20/23 PASS with3pending cases and17/19 PASS with2pending criteria. Human peer, missing devices/browsers, teacher supervision and final submission remain pending.
+A static React and TypeScript portfolio with anchor navigation, KK/RU/EN content and light and dark themes. The five production files at the live HTTPS site match deployed source `ee6488f`. Hosted verification passes 14/14. All 23 acceptance cases pass, including three manual checks reported by the owner. Seventeen of 19 full criteria pass. AC-18 and AC-19 have executed technical subchecks and pending evidence documented in the [manual acceptance record](docs/phase-06/MANUAL_ACCEPTANCE.md).
+
+The owner approved the final submission package and reflection for [v1.0](https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0). The [checklist](docs/phase-06/COMPLIANCE_CHECKLIST.md) lists the Forms fields and the command for resolving the release SHA.
 
 ## How to run
 
@@ -69,8 +71,8 @@ The configured Chrome project uses installed Chrome. Install the other engines w
 | docs/design/, docs/diagrams/ | Detailed design, editable UML, sitemap and wireframes |
 | docs/evidence/ | Public-safe screenshots, redacted initial prompt and original source snapshot |
 | ai/ | Ten genuine exchanges covering all six required activity categories and actual deployment verification |
-| submission/ | Text hand-in drafts. Final PDFs and slides follow testing and deployment. |
+| submission/ | Five mandatory submission files and the handoff index. |
 
-The actual platform is OpenAI Codex. A shareable public project URL is unavailable and needs teacher clarification. The original source tag is `v0.1.0-initial-ai-generated`. The final `v1.0` tag is reserved for submission.
+The actual platform is OpenAI Codex. A shareable public project URL is unavailable and needs teacher clarification. The original source tag is `v0.1.0-initial-ai-generated`. Use `v1.0` as the academic submission tag.
 
 Use the [eight-task matrix](docs/phase-00/ASSIGNMENT_COMPLIANCE.md), [official update](docs/phase-03/COMPLIANCE_UPDATE.md), [roadmap](docs/ROADMAP.md) and [teacher checkpoints](docs/08_checkpoints.md) for outstanding work.

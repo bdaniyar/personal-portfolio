@@ -4,11 +4,11 @@ The PDF specifies five checkpoints (p. 49). The dates in the [iteration plan](IT
 
 | ID and checkpoint | Expected materials | Approval criteria | Planned phase | Actual date | Teacher feedback | Required changes | Evidence | Status |
 | --- | --- | --- | --- | --- | --- | --- | --- | --- |
-| CP-01 Requirements approval | Scope, requirements, stories and criteria, backlog, public/private content plan and forms applicability note | Mandatory scope and testable criteria are covered, and privacy and form applicability are reviewed | 00 | — | — | — | — | PENDING |
-| CP-02 Design approval | Sitemap, desktop/mobile wireframes, editable UML, architecture, language flow and design trade-offs | Design supports the requirements, three-language access and static deployment | 01 | — | — | — | — | PENDING |
-| CP-03 Prototype review | First usable local or hosted version, repository structure, risks and generation evidence | Prototype and file structure can be reviewed, main flows are visible and risks are documented | 02 | — | — | — | — | PENDING |
-| CP-04 Quality review | Traceability, executed tests, peer testing, defects, agentic review and corrections | Results can be traced to requirements, important findings were independently verified, and release blockers are resolved | 04 | — | — | — | — | PENDING |
-| CP-05 Launch review | HTTPS URL, release ID, hosted checks, package, reflection and brief demo | Site works publicly, evidence is traceable and the demonstration and hand-in are ready | 06 | — | — | — | — | PENDING |
+| CP-01 Requirements approval | Scope, requirements, stories and criteria, backlog, public/private content plan and forms applicability note | Mandatory scope and testable criteria are covered, and privacy and form applicability are reviewed | 00 | — | — | — | [Engineering evidence](../01_requirements.md) | PENDING |
+| CP-02 Design approval | Sitemap, desktop/mobile wireframes, editable UML, architecture, language flow and design trade-offs | Design supports the requirements, three-language access and static deployment | 01 | — | — | — | [Engineering evidence](../03_design.md) | PENDING |
+| CP-03 Prototype review | First usable local or hosted version, repository structure, risks and generation evidence | Prototype and file structure can be reviewed, main flows are visible and risks are documented | 02 | — | — | — | [Engineering evidence](../evidence/initial/README.md) | PENDING |
+| CP-04 Quality review | Traceability, executed tests, peer testing, defects, agentic review and corrections | Results can be traced to requirements, important findings were independently verified, and release blockers are resolved | 04 | — | — | — | [Engineering evidence](../04_testing.md) | PENDING |
+| CP-05 Launch review | HTTPS URL, release ID, hosted checks, package, reflection and brief demo | Site works publicly, evidence is traceable and the demonstration and hand-in are ready | 06 | — | — | — | [Engineering evidence](../06_deployment.md) | PENDING |
 
 On November 28, 2026 the owner authorized Phase 01 design while CP-01 and CP-02 were pending. The owner authorization is recorded separately from teacher feedback. [CP-01 and CP-02 review packet](../phase-01/DESIGN_REVIEW_PACKET.md)
 

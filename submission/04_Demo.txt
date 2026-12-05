@@ -1,8 +1,14 @@
 URL: https://bdaniyar.freedev.app/
-Commit: ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e
+Commit: v1.0
 Test credentials: not required
 Known limitations:
-Owner reported upload December 5, 2026 (Asia/Almaty); all five file hashes match source. Actual hosted Chrome/WebKit checks: 14/14 PASS.
-Physical devices, independent peer, remaining browser matrix and teacher observation are pending. Automated LinkedIn requests return999/sign-in wall; the owner confirmed successful manual opening. Telegram contact was successfully verified in a follow-up.
-HTTPS is valid; HTTP is also served without forced HTTPS/HSTS. Provider uses a technical browser-check cookie without Secure/HttpOnly. No app accounts or analytics.
-The commit above identifies the actual deployed candidate. Final v1.0 is reserved for the complete Phase 06 submission and has not been created.
+- The academic submission is published at https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0. The deployed application source is ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e.
+- The owner reports that physical mobile layout, independent usability and the remaining compatibility checks passed. Device and browser versions and individual task notes were not supplied. Full AC-18 and AC-19 evidence is tracked in docs/phase-06/MANUAL_ACCEPTANCE.md.
+- HTTPS works. HTTP also serves the site without a forced HTTPS redirect or HSTS. The host sets a technical browser-check cookie.
+- The public Codex project reference and private evidence handoff require teacher clarification.
+
+Demo:
+1. Open the HTTPS home page and visit Education.
+2. Select KK, RU and EN and verify the section remains in place.
+3. Open Projects, follow the featured repository, then return and switch theme.
+4. At a narrow width, use the compact menu to reach Contact or Privacy.

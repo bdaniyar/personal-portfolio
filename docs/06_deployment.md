@@ -8,6 +8,6 @@
 
 The provider uses a same-origin browser-check script and technical __test cookie; EN/RU/KK privacy text matches that behavior. App LocalStorage has only portfolio.locale and portfolio.theme; session storage is empty. HTTP also serves200 without automaticHTTPS redirect/HSTS, and the host cookie lacks Secure/HttpOnly. These hosting limits are recorded without exposing cookie values or account data.
 
-Current acceptance: **20 PASS/0 FAIL/3 PENDING of23; criteria17 PASS/0 FAIL/2 PENDING of19**. Human peer, physical devices, remaining browser matrix and teacher/platform-reference clarification remain incomplete. [Current limitations](implementation/KNOWN_LIMITATIONS.md), [peer task card](testing/PEER_TEST_PROTOCOL.md).
+The Phase 06 recheck again passed 14/14 hosted groups and matched the five deployed hashes per engine. The owner reported successful physical mobile, independent participant and remaining compatibility checks. [Current Phase 06 acceptance](phase-06/MANUAL_ACCEPTANCE.md) supersedes the Phase 05 acceptance snapshot.
 
-Metadata and demo/source text now use the real HTTPS URL and deployed source. Final v1.0, PDFs/slides/reflection and Microsoft Forms remain Phase06 work. The eventual tag must include the complete final submission, not only the deployed application source. No hosting credential belongs in Git or AI evidence.
+The [five submission files](../submission/README.md) reference the exact deployed application source and the separate academic release reference. The [v1.0 submission tree](https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0) identifies the complete academic package. [Checklist and Forms fields](phase-06/COMPLIANCE_CHECKLIST.md).

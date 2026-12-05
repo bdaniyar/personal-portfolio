@@ -1,5 +1,7 @@
 Repository: https://github.com/bdaniyar/tsis01-24B031718
-Deployed application source commit: ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e
+Vibe platform project: OpenAI Codex. The project session is private and a public project URL is unavailable. Teacher clarification on the private evidence handoff is pending.
 Live portfolio: https://bdaniyar.freedev.app/
-Vibe platform project: pending teacher clarification; OpenAI Codex session is private
-Final release: v1.0 reserved for Phase 06; not created yet
+Deployed application source: ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e
+Initial generation: v0.1.0-initial-ai-generated (dce9d3427d8a82069e1234a7e3356178fdd9f0ef)
+Complete academic submission: https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0
+Microsoft Forms commit SHA: git rev-parse v1.0^{commit}

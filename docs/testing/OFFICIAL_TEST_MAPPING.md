@@ -1,6 +1,6 @@
 # Acceptance test ID mapping
 
-T-01 through T-19 reserve criterion mappings. All19 are mapped;17 have current executed results (17PASS,0FAIL), including actual hosted AC-08/T-08. T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The two pending composite criteria (AC-18/19) remain absent from the official CSV. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
+T-01 through T-19 reserve criterion mappings. All 19 criteria have executed coverage. Seventeen full criteria pass, including actual hosted AC-08/T-08. T-14 remains the historical FAIL and T-24 is its successful native-platform retest. The pending composite criteria AC-18 and AC-19 have executed engineering subcheck rows in the CSV. Their overall status remains PENDING. Shared TC-04 evidence does not become three independent executions. Final release approval remains pending.
 
 | Official ID | Criterion | Original tests | Status |
 | --- | --- | --- | --- |
@@ -21,8 +21,8 @@ T-01 through T-19 reserve criterion mappings. All19 are mapped;17 have current e
 | T-15 | AC-15 | TC-14 | PASS · local candidate |
 | T-16; latest T-41 | AC-16 | TC-12, TC-13 and DEP-05 | PASS latest; historical T-40 FAIL retained |
 | T-17 | AC-17 | TC-15 | PASS · local candidate |
-| T-18 | AC-18 | TC-16, TC-17 | PENDING · absent from CSV |
-| T-19 | AC-19 | TC-18, TC-19, TC-20, TC-21 | PENDING · absent from CSV |
+| T-18 | AC-18 | TC-16, TC-17 | Performance subcheck PASS. Full criterion PENDING for peer mobile task evidence. |
+| T-19 | AC-19 | TC-18, TC-19, TC-20, TC-21 | Build and hosted subcheck PASS. Full criterion PENDING for teacher website observation. |
 
 T-20 through T-23 retain the actual Phase 04.1 supplemental executions. T-24 records the AC-14 retest; T-25 through T-30 record actual accessibility, production security, clean production build, owner approval, production performance and narrow production privacy checks. Empty ac_id for extras follows the official guide.
 
@@ -36,4 +36,4 @@ T-46 retains the initial hosted harness FAIL; T-47 records actual successful hos
 
 T-49 records the successful Telegram follow-up after the initial navigation timeout; T-50 records the owner's subsequent actual manual LinkedIn success, completing TC-06. Its automated999 remains historical and is not changed to200.
 
-The CSV has48 historical/executed records:45PASS and retained T-14/T-40/T-46 FAIL rows. This is not48 complete cases. The latest23-case plan has20PASS,0FAIL and3PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-05/INTEGRATION_AND_VERIFICATION.md).
+T-51 through T-53 are owner-reported manual checks. T-18 and T-19 are executed subchecks for their respective composite criteria. The CSV contains 53 rows (50 PASS and three historical FAIL). All 19 criterion IDs have executed coverage. Complete case status is 23 PASS. [Current manual evidence and criterion scope](../phase-06/MANUAL_ACCEPTANCE.md).

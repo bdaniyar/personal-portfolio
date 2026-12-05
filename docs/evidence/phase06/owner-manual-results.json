@@ -1,0 +1,28 @@
+{
+  "receivedDate": "2026-12-05",
+  "timezone": "Asia/Almaty",
+  "source": "Owner confirmation in the Phase 06 request",
+  "url": "https://bdaniyar.freedev.app/",
+  "cases": {
+    "TC-11": {
+      "result": "PASS",
+      "ownerStatement": "The deployed website was tested on a physical mobile device. Responsive layout and controls worked correctly."
+    },
+    "TC-17": {
+      "result": "PASS",
+      "ownerStatement": "An independent human participant tested the website. No issues were reported."
+    },
+    "TC-18": {
+      "result": "PASS",
+      "ownerStatement": "The remaining browser and device compatibility checks were performed successfully. No issues were reported."
+    }
+  },
+  "unsupplied": [
+    "device models",
+    "browser and OS versions",
+    "participant identity",
+    "task-by-task notes",
+    "exact timings",
+    "screenshots"
+  ]
+}
