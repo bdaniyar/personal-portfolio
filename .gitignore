@@ -33,3 +33,6 @@ tmp/
 
 # Local review build
 /dist-review/
+/frontend/dist-review/
+/frontend/dist/
+/src/RELEASE_PENDING.txt

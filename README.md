@@ -1,50 +1,60 @@
-# Personal portfolio
+# TSIS #01 personal website
 
-An original, three-language developer portfolio for KBTU’s Software Engineering TSIS #01. It will help recruiters assess Python backend work and give teachers and fellow students a clear view of the owner’s education, learning and interests.
+Boranov Daniyar’s professional portfolio for Python backend development and the KBTU Software Engineering assignment. The public content covers projects, education, selected coursework, skills, participation certificates, interests, plans and GitHub contact in kk, ru and en.
 
-**Current status:** The Phase 00 requirements and Phase 01 design are merged. Phase 02 provides a working local review build. Approved public content, complete translation review and product acceptance are pending.
+## Student
 
-## Run locally
+Confirmed submission metadata is in [submission.json](submission.json). Submission identifiers are excluded from the website. The owner authorized the existing repository rename, with Git history, PRs and the initial generation tag preserved.
 
-Use Node.js 20.19 or newer in the 20.x line, or 22.12 and newer. Use npm and the committed lockfile.
+## Links
+
+- [Repository](https://github.com/bdaniyar/tsis01-24B031718)
+- [Current Phase 03.1 review and actual checks](docs/phase-03-1/VERIFICATION_RESULTS.md)
+- [Historical Phase 03 checks](docs/phase-03/VERIFICATION_RESULTS.md)
+- [Full content for one owner review](docs/content/OWNER_REVIEW_DRAFT.md)
+- [Sources and licenses](LICENSES.md)
+
+## Scope
+
+A static React and TypeScript portfolio with light/dark themes, accessible anchor navigation, language buttons, local translations and two browser preferences. The December 4 official template and checker markers are integrated. Phase 03.1 uses neutral blue styling, concise balanced cards and four owner-authorized contacts. Owner-supplied facts and contributions are populated. Final translation review, comprehensive testing, peer review, hosting and submission remain pending.
+
+## How to run
+
+Use Node 22.12+ and npm.
 
 ```sh
-npm ci
+npm --prefix frontend ci
 npm run dev
 ```
 
-Open `http://127.0.0.1:5173/`. This local preview uses clearly labeled neutral content. To verify the static review files, run the following commands and open `http://127.0.0.1:4173/`.
+Open http://127.0.0.1:5173/. This is the consolidated content review.
 
-```sh
-npm run build:review
-npm run preview:review
-```
-
-| Command | Result |
+| Command | Behavior |
 | --- | --- |
-| `npm run typecheck` | Type-check the app, Vite configuration and smoke tests. |
-| `npm run test:smoke` | Build and test the static review over local HTTP. Install bundled Chromium with `npx playwright install chromium`, or run with `PLAYWRIGHT_CHANNEL=chrome` if Chrome is installed. |
-| `npm run dev -- --mode content` | Inspect approved content as it is added, without the neutral fixtures. |
-| `npm run build` | Check approval, required content, translations, links and public assets, then build `dist/` if all checks pass. It currently exits with the missing-content report. |
+| npm run typecheck | Check TypeScript and test sources. |
+| npm run build:review | Build local review files under frontend/dist-review/. |
+| npm run preview:review | Serve the review at http://127.0.0.1:4173/. |
+| PLAYWRIGHT_CHANNEL=chrome npm run test:smoke | Run retained Phase 02 flows, adapted to real language buttons and content. |
+| PLAYWRIGHT_CHANNEL=chrome npm run test:teacher | Run the new official marker and 375px compatibility suite. |
+| cd frontend && PLAYWRIGHT_CHANNEL=chrome npx playwright test | Run all 17 retained and refinement scenarios. |
+| npm run check:submission | Validate schemas, IDs, evidence paths and phase status. |
+| npm run build | Validate owner-approved content and final locale review, then promote static files to root src/. Incomplete approval blocks output. |
 
-The review files in `dist-review/` are ignored and intended for local use. The future production deployment will use the contents of `dist/` on an InfinityFree free subdomain over HTTPS. [Owner content editing guide](docs/implementation/CONTENT_EDITING_GUIDE.md)
+Playwright can use installed Chrome as above, or its Chromium installed through `cd frontend && npx playwright install chromium`.
 
-## Implementation and evidence
+## Repository map
 
-The prototype uses React 19.3.1, TypeScript 5.9.3, Vite 8.4.0, Tailwind CSS 4.3.5, i18next 27.2.10 and react-i18next 18.0.3. Playwright 1.65.1 runs browser smoke checks. One page contains the ten stable section anchors from the design. It supports keyboard navigation, localized EN/RU/KK content and metadata, and two themes. Browser storage can hold only language and theme preferences.
-
-The owner chose OpenAI Codex for the first generated version and engineering. Teacher confirmation of the separate platform indication is pending. The tag `v0.1.0-initial-ai-generated` identifies the first usable version. Raw AI materials and prototype screenshots stay local. [Generation review](docs/implementation/INITIAL_GENERATION_REVIEW.md) · [Verification](docs/phase-02/VERIFICATION_RESULTS.md)
-
-## Documentation
-
-| Topic | Documents |
+| Path | Purpose |
 | --- | --- |
-| Scope and seven phases | [Project overview](docs/PROJECT_OVERVIEW.md), [roadmap](docs/ROADMAP.md) |
-| Requirements and verification | [Requirements](docs/requirements/REQUIREMENTS.md), [user stories](docs/requirements/USER_STORIES.md), [traceability matrix](docs/requirements/TRACEABILITY_MATRIX.md), [test plan](docs/testing/TEST_PLAN.md) |
-| Phase 01 design review | [Review packet](docs/phase-01/DESIGN_REVIEW_PACKET.md), [Task 03 coverage](docs/phase-01/ASSIGNMENT_COMPLIANCE.md), [Phase 01 summary](docs/phase-01/PHASE_01_SUMMARY.md) |
-| Architecture and design | [Architecture](docs/design/ARCHITECTURE.md), [design system](docs/design/DESIGN_SYSTEM.md), [design traceability and ADRs](docs/design/DESIGN_TRACEABILITY.md) |
-| Visuals and UML | [Desktop wireframe](docs/design/wireframes/desktop.svg), [mobile wireframe](docs/design/wireframes/mobile.svg), [desktop concept](docs/design/concepts/desktop.svg), [mobile concept](docs/design/concepts/mobile.svg), [sitemap](docs/diagrams/rendered/sitemap.svg), [sequence](docs/diagrams/rendered/sequence.svg), [components](docs/diagrams/rendered/components.svg) |
-| Phase 02 prototype review | [Review packet](docs/phase-02/PROTOTYPE_REVIEW_PACKET.md), [implementation](docs/implementation/IMPLEMENTATION_OVERVIEW.md), [component map](docs/implementation/COMPONENT_MAP.md), [limitations](docs/implementation/KNOWN_LIMITATIONS.md), [Phase 02 summary](docs/phase-02/PHASE_02_SUMMARY.md) |
-| Work and supervision | [Product backlog](docs/planning/PRODUCT_BACKLOG.md), [iteration plan](docs/planning/ITERATION_PLAN.md), [teacher checkpoints](docs/planning/TEACHER_CHECKPOINTS.md), [change log](docs/planning/CHANGE_LOG.md) |
-| Content and privacy | [Content inventory](docs/content/CONTENT_INVENTORY.md), [asset inventory](docs/content/ASSET_INVENTORY.md), [owner checklist](docs/content/OWNER_INPUT_REQUIRED.md), [classification](docs/privacy/PRIVACY_CLASSIFICATION.md), [risk assessment](docs/privacy/ETHICAL_RISK_ASSESSMENT.md), [privacy statement](docs/privacy/PRIVACY_STATEMENT.md) |
-| Evidence and instructions | [AI use register](docs/ai-evidence/AI_USE_REGISTER.md), [agentic review log](docs/ai-evidence/AGENTIC_REVIEW_LOG.md), [assignment compliance](docs/phase-00/ASSIGNMENT_COMPLIANCE.md), [Phase 00 summary](docs/phase-00/PHASE_00_SUMMARY.md), [repository instructions](AGENTS.md), [historical Bolt.new draft](docs/ai-evidence/prompts/PHASE_02_BOLT_INITIAL_DRAFT.md) |
+| frontend/ | Editable application, public assets, package lock and browser tests |
+| src/ | Final static upload layout. Production entry pending approval. |
+| docs/01_requirements.md through docs/08_checkpoints.md | Official working sources |
+| docs/requirements.csv, docs/tests.csv | Exact machine-readable schemas |
+| docs/design/, docs/diagrams/ | Detailed design, editable UML, sitemap and wireframes |
+| docs/evidence/ | Public-safe screenshots, redacted initial prompt and original source snapshot |
+| ai/ | Recovered real exchanges and explicitly pending future exchange templates |
+| submission/ | Text hand-in drafts. Final PDFs and slides follow testing and deployment. |
+
+The actual platform is OpenAI Codex. A shareable public project URL is unavailable and needs teacher clarification. The original source tag is `v0.1.0-initial-ai-generated`. The final `v1.0` tag is reserved for submission.
+
+Use the [eight-task matrix](docs/phase-00/ASSIGNMENT_COMPLIANCE.md), [official update](docs/phase-03/COMPLIANCE_UPDATE.md), [roadmap](docs/ROADMAP.md) and [teacher checkpoints](docs/08_checkpoints.md) for outstanding work.

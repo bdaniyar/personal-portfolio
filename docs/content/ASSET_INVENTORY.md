@@ -19,7 +19,7 @@ Phase 01 adds editable design illustrations, wireframes and diagrams. The portfo
 | --- | --- | --- | --- | --- |
 | AS-09 | [Original line illustration and controls](../design/concepts/desktop.svg), with a [mobile example](../design/concepts/mobile.svg) | Created for this project. No third-party asset source or project license assumed. | Decorative concept art and simple theme icon. Preserve project ownership and confirm reuse in the site during Phase 02. | Used in design SVGs. Phase 02 adapted the linework and icons into original React SVGs. |
 | AS-10 | [Mermaid](https://github.com/mermaid-js/mermaid/blob/develop/LICENSE) and [PlantUML](https://plantuml.com/license) | Mermaid MIT. Preinstalled PlantUML 1.2026.3 build identifies itself as the GPL source distribution. | Render project-authored diagram sources. Retain notices if redistributing tool code. Only diagram source and output are included here. | Mermaid 11.12.2 browser bundle used from a temporary directory. PlantUML available locally. No site dependency. |
-| AS-11 | [Original favicon](../../public/favicon.svg) | Created for this project | Local site icon using the original wordmark mark. No third-party source or credit. | Implemented in Phase 02. |
+| AS-11 | [Original favicon](../../frontend/public/favicon.svg) | Created for this project | Local site icon using the original wordmark mark. No third-party source or credit. | Implemented in Phase 02. |
 
 The upstream license files below were reviewed for the principal planned packages. Phase 02 versions and usage are recorded in the [implementation overview](../implementation/IMPLEMENTATION_OVERVIEW.md). Review the selected distribution and transitive dependencies before release. Retain required notices for redistributed files and include actual license information in the source hand-in.
 
@@ -34,3 +34,13 @@ The upstream license files below were reviewed for the principal planned package
 | [Vitest](https://github.com/vitest-dev/vitest/blob/main/LICENSE) and [React Testing Library](https://github.com/testing-library/react-testing-library/blob/main/LICENSE) | MIT | Test utilities and interactions in development. Retain notices if redistributed. | Planned test tools |
 | [Playwright](https://github.com/microsoft/playwright/blob/main/LICENSE) | Apache-2.0 | Browser tests outside the deployed bundle. Retain required license and notices if redistributed. | Planned test tool |
 | [axe-core](https://github.com/dequelabs/axe-core/blob/develop/LICENSE) | MPL-2.0 | Accessibility scans in development. Keep the license and comply with applicable file-level notices if redistributed. | Planned test tool |
+
+## Phase 03 current asset record
+
+The [root licenses table](../../LICENSES.md) records installed packages and original assets. The site distributes the actual license notices for its six runtime libraries. No photo, certificate scan, third-party icon package or downloadable font is used. Historical planned entries above are not claims of installed dependencies.
+
+## Phase 03.1 asset update
+
+Abstract circuit art is removed from runtime code and styles. Original inline hotel, code, book, community, award, service and Sun/Moon symbols replace it. Service names and explicit destination labels identify each contact; no third-party logo file or icon package is copied. Historical SVG concepts and initial screenshots are preserved as evidence. No dependency or font source changed.
+
+The current favicon is an original neutral BD monogram. The old green circuit favicon remains only in historical source/evidence.

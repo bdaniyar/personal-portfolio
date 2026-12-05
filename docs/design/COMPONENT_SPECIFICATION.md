@@ -1,6 +1,6 @@
 # Component specification
 
-A small set of React components will render the sections from approved typed data. The tree is a plan for Phase 02.
+The tree below is the historical Phase 01 plan for Phase 02. The [current component map](../implementation/COMPONENT_MAP.md) and [ADR-006](decisions/ADR-006-owner-ui-refinement.md) describe implemented Phase 03.1 files and responsibilities.
 
 ```text
 index.html
@@ -37,3 +37,11 @@ src/
 | Preference helper | Read and write allowlisted settings and handle blocked storage. | LocalStorage and system theme preference. |
 
 The published content files contain stable IDs, optional relationships and approved non-language values. On render, each section resolves translation keys through i18next and passes text and typed values to its components. Keep document metadata and locale controls bound to the same active locale. Missing optional links or dates remove only those fields. Empty required sections fail the release-content check. See the [content model](CONTENT_MODEL.md), [sequence diagram](../diagrams/sequence.mmd) and [structural UML](../diagrams/components.puml).
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.
+
+## Phase 03.1 current composition
+
+App renders the ten stable anchor destinations; Privacy is now a visible section within SiteFooter. SiteHeader owns the three language buttons and next-theme action. ProfessionalSections renders a typography-led hero, equal project cards and six skill cards. BackgroundSections renders selected coursework grouped by status, two event/certificate cards, interests/plans and four safe contact actions. CircuitArt is removed entirely from current source. The historical component names in the table above are design evidence, not a claim that every planned file was created.

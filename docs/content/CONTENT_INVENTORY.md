@@ -29,3 +29,11 @@ This is a working inventory. `OWNER_INPUT_REQUIRED` means the owner must supply 
 On November 28, 2026, public GitHub responses confirmed the GitHub profile and the Hotel Booking API and Pythoria repositories. The README files support the narrow summaries above. They do not establish production readiness, test results, personal contribution or consent for portfolio use. The restricted project was kept out of verification and public links. Verify all approved destinations again before launch.
 
 Use the [owner checklist](OWNER_INPUT_REQUIRED.md) to request information and the [asset inventory](ASSET_INVENTORY.md) to document visual materials and their licenses.
+
+## December 4 owner update
+
+The historical rows above record Phase 00 inputs. Confirmed facts and permitted projects are now captured in the [current source register](PHASE_03_SOURCE_REGISTER.md) and [consolidated three-language preview](OWNER_REVIEW_DRAFT.md). The owner supplied the exact name, major, previous school, hobbies, participation certificates, learning states, contributions, status, GitHub and project publication direction. New drafts contain real content. Final translation review is still pending. No private project URLs or certificates are published.
+
+## Phase 03.1 current display and contact update
+
+The owner’s actual UI feedback requests neutral styling, shorter copy, six learning entries and joined event cards. CT-01–CT-19 and all requirement IDs are preserved. The selected learning portfolio and current subject labels remain factual; the wider inventory is in [coursework](COURSEWORK_INVENTORY.md). Achievements and activities remain separate records joined once per event. The owner explicitly authorizes GitHub, LinkedIn, Telegram and daniarboranov3@gmail.com as public professional contacts. OqyAI now links to the public personal repository, replacing the displayed demo link. [Current destinations and reachability](EXTERNAL_LINK_INVENTORY.md). Final full translation review is still pending. The text attachment states that eight screenshots informed the feedback; no image files were included with this turn, so no claim is made to inspecting those original captures. Actual before screenshots were captured from the reviewed application. This is owner feedback, not an independent peer test.

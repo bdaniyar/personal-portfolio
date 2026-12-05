@@ -1,6 +1,6 @@
 # Design traceability matrix
 
-This matrix preserves the Phase 00 links between requirements, stories, acceptance criteria and tests. Tests listed together for a shared criterion remain linked. The design responses are proposed. All 23 product tests remain `NOT_RUN` in the [test plan](../testing/TEST_PLAN.md).
+This matrix preserves the Phase 00 links between requirements, stories, acceptance criteria and tests. Tests listed together for a shared criterion remain linked. The design responses are proposed. TC-10 has a local PASS; the other 22 complete acceptance tests remain `NOT_RUN` in the [test plan](../testing/TEST_PLAN.md).
 
 | Requirement | User stories | Acceptance criteria | Planned components | Design response | Design evidence | ADRs | Existing planned tests |
 | --- | --- | --- | --- | --- | --- | --- | --- |
@@ -32,3 +32,11 @@ This matrix preserves the Phase 00 links between requirements, stories, acceptan
 | NFR-12 | US-03 | AC-06 | Original illustrations, approved content and asset register | Record sources and retain license notices. Phase 04 inspects generated implementation. | [Asset inventory](../content/ASSET_INVENTORY.md), [Content contracts](CONTENT_MODEL.md) | [ADR-003](decisions/ADR-003-content-localization.md), [ADR-005](decisions/ADR-005-visual-design.md) | TC-06, TC-19, TC-23 |
 
 See the [baseline requirements](../requirements/REQUIREMENTS.md) and [product verification matrix](../requirements/TRACEABILITY_MATRIX.md).
+
+## December 4 implementation update
+
+The official guide supersedes the language-select design with visible pressed-state KK/RU/EN buttons and adds real content-region markers. Editable code now lives in frontend/src/. The validated root src/ will hold the static upload. The [change record](../phase-03/COMPLIANCE_UPDATE.md) explains the new controls, paths and release checks. Historical wireframes and ADRs remain design evidence.
+
+## Phase 03.1 owner-feedback refinement
+
+[ADR-006](decisions/ADR-006-owner-ui-refinement.md) and the [current design system](DESIGN_SYSTEM.md) supersede the historical component layout and color choices above. All requirement, story and criterion IDs remain. New local regression probes cover equal card rows, selected content, approved contact destinations, action-based theme controls and direct-fragment clearance in all six viewport sizes. Full Phase 04 acceptance remains pending.

@@ -12,4 +12,4 @@ The assignment’s pages are recorded in the [baseline compliance matrix](../pha
 | Platform indication and source reference | 43, 47–48 | Codex was the selected coding assistant. The GitHub history and local Codex session reference are available. | Teacher confirmation for the platform indication is PENDING. |
 | CP-03 · Prototype review | 49 | [Prototype review packet](PROTOTYPE_REVIEW_PACKET.md) | Materials ready. Teacher review PENDING. |
 
-The Phase 01 design was merged through [PR #2](https://github.com/bdaniyar/personal-portfolio/pull/2) with a regular merge commit. Phase 02 authorization came from the owner. The checkpoint register records teacher supervision separately.
+The Phase 01 design was merged through [PR #2](https://github.com/bdaniyar/tsis01-24B031718/pull/2) with a regular merge commit. Phase 02 authorization came from the owner. The checkpoint register records teacher supervision separately.

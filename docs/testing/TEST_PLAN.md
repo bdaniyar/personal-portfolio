@@ -1,6 +1,6 @@
 # Planned tests
 
-The PDF requires at least 12 executed tests, automated checks where suitable and manual user testing with at least one other person (T6, pp. 28–29). This is the plan. All product tests are `NOT_RUN`. The [traceability matrix](../requirements/TRACEABILITY_MATRIX.md) maps every criterion to one or more tests.
+The PDF requires at least 12 executed tests, automated checks where suitable and manual user testing with at least one other person (T6, pp. 28–29). This is the plan. TC-10 was executed on the Phase 03 local review build. The other 22 product tests are `NOT_RUN`. The [traceability matrix](../requirements/TRACEABILITY_MATRIX.md) maps every criterion to one or more tests.
 
 Run local checks on the tagged or identifiable production candidate. Record the commit, date, actual environment, input or fixture, observed result and evidence. Use the designated locale, viewport and browser combinations rather than generalizing from one run. Automated accessibility checks supplement manual checks, including keyboard, contrast and image alternatives.
 
@@ -15,7 +15,7 @@ Run local checks on the tagged or identifiable production candidate. Record the 
 | TC-07 | English switch · Playwright. Switch from another locale across each main page or essential section. | Content, labels, error copy when present, metadata, title and `lang=en` update while location is preserved. | 04 | NOT_RUN |
 | TC-08 | Russian switch · Playwright and text review on each main page or essential section. | Content, labels, error copy when present, metadata, title and `lang=ru` update with readable Cyrillic and preserved location. | 04 | NOT_RUN |
 | TC-09 | Kazakh switch · Playwright and text review on each main page or essential section. | Content, labels, error copy when present, metadata, title and `lang=kk` update with readable Kazakh glyphs and preserved location. | 04 | NOT_RUN |
-| TC-10 | Locale persistence · Playwright. Select Russian, reload and revisit in the same browser profile. | Russian persists and the page language matches. | 04 | NOT_RUN |
+| TC-10 | Locale persistence · Playwright. Select Russian, reload and revisit in the same browser profile. | Russian persists and the page language matches. | 03 local / 04 final | PASS · local review only; [evidence](../phase-03/VERIFICATION_RESULTS.md) |
 | TC-11 | Mobile and tablet · Playwright and device check at 320, 390 and 768 CSS px. Use navigation and language controls. | Content fits without unintended horizontal scroll, controls are usable and main sections remain reachable. | 04 | NOT_RUN |
 | TC-12 | Accessibility · Run axe-core on representative states in each locale and both themes if shipped. Manually inspect landmarks, headings, skip path, keyboard focus, names, alt text and contrast. | Zero unresolved automated violations in audited states. Keyboard operation, alt text and text contrast meet NFR-02. | 04 | NOT_RUN |
 | TC-13 | Theme · Playwright and keyboard. Select light and dark, reload and check text contrast in both. | The control is labeled and operable. The choice persists with storage and both themes meet the contrast target. | 04 | NOT_RUN |
@@ -39,3 +39,7 @@ The planned private evidence root is `.private/test-evidence/`. Each test gets a
 ## Prototype checks
 
 Phase 02 smoke tests use a local review build and neutral fixtures. Their results are recorded separately, and all 23 acceptance entries remain `NOT_RUN` until their complete criteria are verified. [Phase 02 verification](../phase-02/VERIFICATION_RESULTS.md)
+
+## Phase 03 local execution
+
+TC-10 / T-13 passed on December 4 in the real-content local review. The other smoke and teacher-marker probes are compatibility evidence, with narrower coverage than the complete acceptance criteria. Final production acceptance, peer testing and hosted checks remain pending. [Current verification](../phase-03/VERIFICATION_RESULTS.md).

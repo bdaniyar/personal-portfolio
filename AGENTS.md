@@ -24,3 +24,7 @@ Phase 00 covers requirements, planning and privacy. Phase 01 covers design and U
 ## Acceptance
 
 Complete the requested phase deliverables and verify them against their criteria. A release needs all approved required content in three languages, keyboard and responsive usability, a successful static build, working HTTPS and assets, executed and traceable tests, actual review evidence and the required submission files. Keep optional features clearly identified. Record unresolved items and current evidence without inferring approval or success.
+
+## December 4 official template
+
+Editable application code and its npm lockfile now live under frontend/. Root npm scripts forward development, typecheck and browser commands. Root src/ is reserved for validated static upload files. Use npm run build for production promotion. The official schemas and browser markers are documented in [the update](docs/phase-03/COMPLIANCE_UPDATE.md). Keep submission identifiers only in required metadata and repository references. Preserve the original generation tag and historical AI records.

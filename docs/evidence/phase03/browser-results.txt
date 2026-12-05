@@ -1,0 +1,14 @@
+Actual final Playwright run, 2026-12-04
+Command (frontend/): env -u NO_COLOR PLAYWRIGHT_CHANNEL=chrome npx playwright test --reporter=line
+
+[1/10] tests/portfolio.smoke.spec.ts:9:1 › the static review renders, opens a direct fragment, and navigates each section
+[2/10] tests/portfolio.smoke.spec.ts:42:1 › the small mobile menu supports skip, keyboard navigation, dismissal and heading focus
+[3/10] tests/portfolio.smoke.spec.ts:67:1 › all three languages update text and metadata, preserve the section and persist
+[4/10] tests/portfolio.smoke.spec.ts:99:1 › theme follows the system, remembers an explicit choice, and respects reduced motion
+[5/10] tests/portfolio.smoke.spec.ts:117:1 › invalid stored preference values use supported defaults
+[6/10] tests/portfolio.smoke.spec.ts:130:1 › blocked storage keeps language and theme controls usable and localizes the status
+[7/10] tests/portfolio.smoke.spec.ts:149:1 › content and controls fit from 320px to large desktop in every locale
+[8/10] tests/teacher.spec.ts:9:3 › official markers, local assets and languages at 375px
+[9/10] tests/teacher.spec.ts:9:3 › official markers, local assets and languages at 1440px
+[10/10] tests/teacher.spec.ts:56:1 › 375px menu marker opens visible navigation and escapes to its trigger
+10 passed (10.4s)

@@ -8,7 +8,7 @@ Environment: November 28, 2026 in Almaty. Node.js 22.22.0, npm 10.9.4 and Google
 | `npm run typecheck` | Passed. No standalone lint configuration is present. |
 | `npm run build:review` | Passed. Vite emitted `dist-review/index.html`, bundled CSS and JS, and the local favicon. |
 | `npm run preview:review -- --port 4173 --strictPort` and `curl -fsS http://127.0.0.1:4173/` | The loopback static server returned HTTP 200. The entry had UTF-8, English initial HTML, hashed root asset paths and review no-index metadata. |
-| `env -u NO_COLOR PLAYWRIGHT_CHANNEL=chrome npm run test:smoke -- --repeat-each=3` | Seven scenarios passed three times, 21 executions in total. Source is in [portfolio.smoke.spec.ts](../../tests/portfolio.smoke.spec.ts). |
+| `env -u NO_COLOR PLAYWRIGHT_CHANNEL=chrome npm run test:smoke -- --repeat-each=3` | Seven scenarios passed three times, 21 executions in total. Source is in [portfolio.smoke.spec.ts](../../frontend/tests/portfolio.smoke.spec.ts). |
 | `npm run dev -- --mode content --port 5174 --strictPort` | Chrome opened the loopback public-source editing mode. Fixture content and the fixture notice were absent. |
 | `npm run build` | Expected rejection with exit 1 from the release gate. Owner content and three-language review are missing. No `dist/index.html` was produced. |
 | `node --input-type=module` checks | The release validator rejected fixture copy, pending approvals, missing or blank locale keys and an HTTP destination. A Chrome check read 36 live CSS text, link, focus and control color pairings across both themes. Each met its design threshold. |

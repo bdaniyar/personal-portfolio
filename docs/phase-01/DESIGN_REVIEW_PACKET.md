@@ -1,6 +1,6 @@
 # Design review packet
 
-**For CP-01 and CP-02.** The owner authorized Phase 01 on November 28, 2026 while teacher feedback and some profile details were still outstanding. PR #1 records the merged baseline. Both teacher checkpoints remain **PENDING**. Actual feedback belongs in the [checkpoint register](../planning/TEACHER_CHECKPOINTS.md) and resulting changes in the [change log](../planning/CHANGE_LOG.md). [Phase 00 PR](https://github.com/bdaniyar/personal-portfolio/pull/1)
+**For CP-01 and CP-02.** The owner authorized Phase 01 on November 28, 2026 while teacher feedback and some profile details were still outstanding. PR #1 records the merged baseline. Both teacher checkpoints remain **PENDING**. Actual feedback belongs in the [checkpoint register](../planning/TEACHER_CHECKPOINTS.md) and resulting changes in the [change log](../planning/CHANGE_LOG.md). [Phase 00 PR](https://github.com/bdaniyar/tsis01-24B031718/pull/1)
 
 ## CP-01 · Requirements and privacy
 

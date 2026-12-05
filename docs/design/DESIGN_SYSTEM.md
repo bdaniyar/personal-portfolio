@@ -1,75 +1,58 @@
-# Design system
+# Current visual system — Phase 03.1
 
-Use warm paper and dark charcoal surfaces with one green accent. A strong project grid and a simple education timeline carry the visual identity. Use a small original line illustration for the optional hero visual. The site works with text-only project cards and without a portrait.
+The owner requested a neutral developer portfolio with a restrained blue accent. Typography carries the hero; there is no portrait, abstract illustration, fake terminal or fictional metric. Full-width headings introduce balanced grids. No new package, font download or image asset is required.
 
-- Wireframes record layout, focus and order at [1440 CSS px](wireframes/desktop.svg) and [390 CSS px](wireframes/mobile.svg).
-- The [desktop concept](concepts/desktop.svg) shows dark mode. The [mobile concept](concepts/mobile.svg) shows light mode. Both themes are intended for every viewport.
+The [Phase 01 design](history/DESIGN_SYSTEM_PHASE_01.md), original wireframes and concepts are historical evidence. [ADR-006](decisions/ADR-006-owner-ui-refinement.md) records the owner-requested change; it is not teacher approval.
 
-## Color tokens
+## Tokens
 
-Implement the palette as CSS custom properties. Use theme selectors to change values while retaining component roles.
-
-| Token | Light | Dark | Use |
-| --- | --- | --- | --- |
-| `--page` | `#F5F4EF` | `#141C1A` | Page and content margins |
-| `--surface` | `#EEEDE6` | `#1B2723` | Secondary sections and illustration panel |
-| `--elevated` | `#FFFEFA` | `#23332D` | Cards and expanded navigation |
-| `--text` | `#182521` | `#F2F5F1` | Headings and main text |
-| `--text-secondary` | `#365049` | `#CDD9D2` | Supporting copy |
-| `--text-muted` | `#495B54` | `#A8B9AE` | Captions and metadata |
-| `--accent`, `--link` | `#236047` | `#9DE0B7` | Primary fill and underlined links |
-| `--accent-hover`, `--link-hover` | `#194D38` | `#C0F0CD` | Primary hover and link hover |
-| `--accent-active` | `#143E2E` | `#7CCEA0` | Primary pressed fill |
-| `--on-accent` | `#FFFFFF` | `#14251C` | Text and icons on primary fill |
-| `--border` | `#D0D7CF` | `#405349` | Decorative dividers and card outlines |
-| `--control-border` | `#677870` | `#788D80` | Boundaries that identify controls |
-| `--focus` | `#005B73` | `#F0CE81` | Offset focus ring over a neutral surface |
-| `--success` | `#226042` | `#A3DFAD` | Success text if needed |
-| `--warning` | `#775017` | `#F1CA84` | Warning text if needed |
-| `--error` | `#9A3935` | `#FFB1A6` | Error text if needed |
-
-### Design contrast results
-
-Calculated using WCAG relative luminance and unrounded ratios. Neutral backgrounds are page, surface and elevated. Each column gives the weakest pairing in that theme. Information uses meaningful text or symbols in addition to color.
-
-| Pairings | Minimum target | Light | Dark |
-| --- | --- | --- | --- |
-| Primary text on neutral backgrounds | 4.5:1 | 13.50:1 | 12.07:1 |
-| Secondary and muted text on neutral backgrounds | 4.5:1 | 6.15:1 | 6.45:1 |
-| Link normal and hover text on neutral backgrounds | 4.5:1 | 6.31:1 | 8.71:1 |
-| Primary button text on normal, hover and pressed fill | 4.5:1 | 7.41:1 | 8.54:1 |
-| Primary fill against neutral backgrounds | 3:1 | 6.31:1 | 8.71:1 |
-| Control boundary against neutral backgrounds | 3:1 | 3.98:1 | 3.74:1 |
-| Focus indicator against neutral backgrounds | 3:1 | 6.52:1 | 8.75:1 |
-| Success, warning and error text on neutral backgrounds | 4.5:1 | 5.94:1 | 7.64:1 |
-
-The subtle card border is decorative. Use the control border or filled button for essential boundaries. Place the focus outline 3 px outside the control over a neutral background. Actual rendered contrast, forced colors, text sizing and focus visibility will be tested in Phase 04. [W3C WCAG 2.2](https://www.w3.org/TR/WCAG22/)
-
-## Typography and layout
-
-Use `system-ui, -apple-system, "Segoe UI", "Noto Sans", Arial, sans-serif`. This stack uses fonts available on the device and sends no font request. Use the fallback stack for Latin, Cyrillic and `Ә Ғ Қ Ң Ө Ұ Ү Һ І ә ғ қ ң ө ұ ү һ і`. If a tested platform has missing glyphs, review a locally hosted licensed font with exact coverage before adoption. See the [asset inventory](../content/ASSET_INVENTORY.md).
-
-| Role | Size and line height | Weight |
+| Token | Light | Dark |
 | --- | --- | --- |
-| H1 | Fluid 2.5–4.5 rem, 1.08 | 700 |
-| H2 | Fluid 1.875–3 rem, 1.12 | 700 |
-| H3 | 1.125–1.5 rem, 1.25 | 650 with available system weight |
-| Intro | 1.125–1.25 rem, 1.55 | 400 |
-| Body | 1 rem, 1.6 | 400 |
-| Small navigation and captions | 0.875 rem, 1.45 | 500 or 600 |
+| Page | #FAFAFA | #101113 |
+| Surface | #F4F4F5 | #191A1E |
+| Elevated | #FFFFFF | #202126 |
+| Main text | #18181B | #F4F4F5 |
+| Secondary text | #52525B | #B7B7C0 |
+| Muted text | #62626C | #A1A1AA |
+| Accent | #285DC4 | #8CB5FF |
+| Accent hover | #204DA5 | #B1CDFF |
+| Accent pressed | #193E88 | #75A5FF |
+| On accent | #FFFFFF | #101113 |
+| Decorative border | #E4E4E7 | #303037 |
+| Control boundary | #71717A | #85858F |
+| Focus ring | #285DC4 | #8CB5FF |
 
-Use an 8 px spacing rhythm with 4, 8, 12, 16, 24, 32, 48, 64 and 96 px steps. Main width is at most 1200 px, with about 64 characters per prose line. Use 16 px outer gutters at 320 px, 20 px at 390 px, and 24–48 px on wider viewports. Use 1 px borders, 8 px control radii and 12 px card radii. Leave rows free to grow under translation and zoom.
+The requested starting secondary dark text was lightened slightly to retain comfortable contrast across card surfaces. Decorative borders do not carry information alone. Interactive contacts have an explicit boundary and underlined service label. Focus uses a two-pixel outline with a four-pixel offset. Active navigation has an underline as well as color.
 
-| Viewport | Layout |
-| --- | --- |
-| 320–639 CSS px | Single column, stacked hero actions, compact header and disclosure. Wrap long labels and allow a second header row when needed. |
-| 640–1023 CSS px | Compact disclosure, roomier gutters, two-column card rows where card content fits. |
-| 1024–1279 CSS px | Split hero and responsive project grid. Keep the compact header menu. |
-| 1280 CSS px and above | Wider header with primary links and Sections disclosure. Project grid uses a featured card and narrower supporting card. |
+## Calculated contrast
 
-## Components and states
+Minimum WCAG relative-luminance ratios across the three neutral backgrounds, or all primary-button fills. These token calculations are not a complete accessibility audit. [Unrounded results](../evidence/phase03-1/contrast.json).
 
-- Primary actions use the accent fill and on-accent text. Secondary actions have neutral fill and control border. Links are underlined and increase underline thickness when hovered or active. All controls can wrap and have visible focus. Apply the 44 × 44 CSS px standalone target.
-- Project cards use 24–32 px padding and plain text labels. A featured card has more space for project details. Keep whole cards free of nested clickable surfaces and provide explicit link targets. Skill groups and timeline entries use simple dividers and adapt to content height.
-- Mark the current navigation location with an underline or bar and `aria-current`. Icons are 16–20 px within appropriately sized controls. Use original shapes or text by default.
-- Use 120 ms for hover and focus color, up to 180 ms for simple disclosure transitions, and `cubic-bezier(0.2, 0.6, 0.35, 1)` for optional easing. Avoid entrance motion on essential content. Turn off smooth scrolling and non-essential transitions when reduced motion is requested.
+| Pairing | Light | Dark | Target |
+| --- | --- | --- | --- |
+| Main text | 16.12 | 14.62 | 4.5 |
+| Secondary and muted text | 5.49 | 6.27 | 4.5 |
+| Links and hover | 5.53 | 7.78 | 4.5 |
+| Button text | 6.08 | 7.72 | 4.5 |
+| Control boundary | 4.40 | 4.40 | 3 |
+| Focus indicator | 5.53 | 7.78 | 3 |
+
+## Type and spacing
+
+Use the existing system font stack, including Cyrillic and Kazakh fallback. Body text is 16px with 1.6 line height. Ordinary labels and tags are 14px. H1 scales from 40px to 80px; section headings from 28px to 36px. The footer privacy heading is 16px. Normal word wrapping preserves Russian words; only destination strings such as email may wrap anywhere.
+
+The common content width is 1120px. Gutters range from 16px to 48px. Sections use 40–64px vertical padding, cards 19–28px, and grid gaps about 18px. Controls retain 44px touch targets. Borders and 8–12px radii establish hierarchy without shadows, gradients or visual effects.
+
+## Layout and behavior
+
+- Hero: one typography-led column, short introduction, location, two actions and three core technologies. Fits within the first desktop screen.
+- Projects: equal-width two-column grid from 640px, one column below. Each card contains a meaningful original symbol, title, status, summary, contribution, three highlights and key tags. Links sit at the bottom; the private project has a plain status. Hotel Booking API stays first with a subtle optional featured label.
+- Skills: six cards, three columns at 1024px, two at 640px, one below. Rows stretch to their content; there are no fixed card heights. Python is first. Two concise project evidence links replace repetitive links on individual skills.
+- Education: two academic entries. Learning: four previously studied topics and two current subjects, grouped under shared status headings and displayed in a compact two-column grid.
+- Activities: exactly two event cards. Participation and its certificate are separate typed records joined in the visible card.
+- Interests: hobbies, professional interests, career plans and further learning form a 2×2 desktop arrangement. The plans marker wraps the two actual future-plan cards.
+- Contacts: four native links, with an original service symbol, label and destination. Two columns on tablets, four on wide desktop, one on small mobile.
+- Privacy: visible footer block at the unchanged anchor, above footer navigation. It retains the hosting and external-service disclosures.
+- Theme action: a Sun means switch to light; a Moon means switch to dark. A localized accessible name and title describe the next action. System preference, explicit choice, persistence and blocked-storage fallback remain.
+
+The sticky header publishes its measured height to CSS. Native anchors and direct fragments use that height plus 24px of scroll margin. Language changes preserve section position and focused language button. Reduced motion removes non-essential transitions.
