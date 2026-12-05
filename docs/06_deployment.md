@@ -10,4 +10,4 @@ The provider uses a same-origin browser-check script and technical __test cookie
 
 The Phase 06 recheck again passed 14/14 hosted groups and matched the five deployed hashes per engine. The owner reported successful physical mobile, independent participant and remaining compatibility checks. [Current Phase 06 acceptance](phase-06/MANUAL_ACCEPTANCE.md) supersedes the Phase 05 acceptance snapshot.
 
-The [five submission files](../submission/README.md) reference the exact deployed application source and the separate academic release reference. The reviewed package will receive `v1.0`. [Checklist and Forms fields](phase-06/COMPLIANCE_CHECKLIST.md).
+The [five submission files](../submission/README.md) reference the exact deployed application source and the separate academic release reference. The [v1.0 submission tree](https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0) identifies the complete academic package. [Checklist and Forms fields](phase-06/COMPLIANCE_CHECKLIST.md).

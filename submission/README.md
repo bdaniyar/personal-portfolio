@@ -1,4 +1,4 @@
-# TSIS #01 submission files
+# TSIS #01 submission files · v1.0
 
 - [01_Report.pdf](01_Report.pdf)
 - [02_Source.txt](02_Source.txt)
@@ -6,4 +6,4 @@
 - [04_Demo.txt](04_Demo.txt)
 - [05_presentation.pptx](05_presentation.pptx)
 
-[Final checklist, review and Forms fields](../docs/phase-06/COMPLIANCE_CHECKLIST.md).
+[Final checklist and Forms fields](../docs/phase-06/COMPLIANCE_CHECKLIST.md).

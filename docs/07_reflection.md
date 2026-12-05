@@ -1,7 +1,5 @@
 # Reflection
 
-Draft for owner review.
-
 When I started, I wanted a portfolio that showed my direction as a Python backend developer and met the TSIS requirements. The first Codex version gave me a working page with sections, language switching and themes. I kept that version under its original tag. This made the later changes easier to explain because I could compare them with the real starting point.
 
 I used requirements and user stories to decide what mattered first. A visitor should find my education, understand what I did on a project and reach a professional contact quickly. The sitemap helped me group the content. The language sequence diagram helped me think about the whole action, including keeping the current section and changing the document language. A static React site was enough for these goals. It let me publish on a free host and keep the runtime simple.

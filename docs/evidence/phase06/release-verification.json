@@ -1,0 +1,145 @@
+{
+  "verifiedAtUtc": "2026-12-05T10:19:33.288277+00:00",
+  "integratedMain": "f713143df98d0dcb6da078b9ba906fbd19df6640",
+  "mergedPR7": {
+    "reviewedHead": "8baa111b8e0923ea3e88f72371d01831665c2abb",
+    "method": "normal merge",
+    "deployedSource": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+    "configuredCheckRunsBeforeMerge": 0,
+    "configuredStatusContextsBeforeMerge": 0,
+    "visibleRepository": "public"
+  },
+  "originalGenerationTag": "dce9d3427d8a82069e1234a7e3356178fdd9f0ef",
+  "releaseTag": "v1.0",
+  "ownerReviewedHead": "2b4b4b37ae5c1a7cb9ca3242fa8df8a0a304f62f",
+  "ownerApprovalReceipt": "docs/phase-06/RELEASE_APPROVAL.md",
+  "hostedReleaseHashCheck": {
+    "date": "2026-12-05T10:18:42.089Z",
+    "url": "https://bdaniyar.freedev.app/",
+    "source": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+    "files": [
+      {
+        "path": "THIRD_PARTY_NOTICES.txt",
+        "status": 200,
+        "bytes": 7048,
+        "mime": "text/plain; charset=UTF-8",
+        "sha256": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3"
+      },
+      {
+        "path": "assets/index-CJ-nvMuv.js",
+        "status": 200,
+        "bytes": 346959,
+        "mime": "application/javascript",
+        "sha256": "ce7ac2059886e91de5bb840c24af01675d110cd86c99031b258349d0994cb524"
+      },
+      {
+        "path": "assets/index-uKvyL59b.css",
+        "status": 200,
+        "bytes": 15002,
+        "mime": "text/css",
+        "sha256": "51ba3ad85554cfa0faa1d688b31df1478ac5db7768b182177f64c82b4380b74d"
+      },
+      {
+        "path": "favicon.svg",
+        "status": 200,
+        "bytes": 307,
+        "mime": "image/svg+xml",
+        "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+      },
+      {
+        "path": "index.html",
+        "status": 200,
+        "bytes": 683,
+        "mime": "text/html; charset=UTF-8",
+        "sha256": "bafbd8e0a978900a97fb3bb0a11bc3268c22546dc9a9af3469fd8813e9ba2ad6"
+      }
+    ]
+  },
+  "deployedSource": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "siteURL": "https://bdaniyar.freedev.app/",
+  "productionSourceAndOutputUnchanged": true,
+  "freshHosted": {
+    "result": "14/14 PASS",
+    "remoteFilesMatchedPerEngine": 5,
+    "evidence": "docs/evidence/phase06/hosted-recheck.json"
+  },
+  "typecheck": "PASS",
+  "productionBuild": "PASS",
+  "requirementsRecords": 59,
+  "requirementsSHA256": "dbc63b0b4012847f8793ab2542f56aabeb28efa6a071ea8ee8e78aa3e9144e4f",
+  "testCSV": {
+    "records": 53,
+    "PASS": 50,
+    "historicalFAIL": 3,
+    "executedCriterionIds": 19,
+    "previousBytesPreserved": true
+  },
+  "cases": {
+    "PASS": 23,
+    "FAIL": 0,
+    "PENDING": 0
+  },
+  "criteria": {
+    "PASS": 17,
+    "FAIL": 0,
+    "PENDING": 2
+  },
+  "approvedReflectionWords": 480,
+  "package": {
+    "01_Report.pdf": {
+      "bytes": 1535404,
+      "sha256": "5af91c82ebb3258b6256518944cd2e961ef4979400c563514765aa2f5eabe4eb",
+      "pages": 11,
+      "textExtraction": "PASS",
+      "renderedPages": 11
+    },
+    "02_Source.txt": {
+      "bytes": 580,
+      "sha256": "acb41418810e9dd919297ecdac3000c87db7dba0538ff668edabaa9b0f8293c4"
+    },
+    "03_AI_Evidence.pdf": {
+      "bytes": 316222,
+      "sha256": "1d4d25ff608a52189d95ceae1dd272d7eb3d94a58c2486b356a81ab14364a54d",
+      "pages": 70,
+      "textExtraction": "PASS",
+      "renderedPages": 70
+    },
+    "04_Demo.txt": {
+      "bytes": 1044,
+      "sha256": "f00d69b58fc55cf556b3c5f06a12a6543d2b60615d61017007aaa42587fada0a"
+    },
+    "05_presentation.pptx": {
+      "bytes": 252981,
+      "sha256": "c9b669a7918acd7f8fa8c6e94d8c1e6e1d804e7f4d1b5de0dcf85583dd75837e",
+      "slides": 10,
+      "renderedSlides": 10,
+      "allSlidesHaveNativeEditableText": true,
+      "notesSlides": 10,
+      "artifactToolImport": "PASS",
+      "impressRender": "PASS"
+    }
+  },
+  "pdfHyperlinksChecked": 40,
+  "visualReview": "All 91 pages and slides were rendered. Each render was compared with the previous inspected render. Changed pages and slides were inspected visually. PPTX text and diagram shapes remain editable.",
+  "privacy": "Bounded extracted-PDF and presentation text checks passed. Privacy-redacted public transcripts only.",
+  "commands": [
+    {
+      "command": [
+        "npm",
+        "run",
+        "check:submission"
+      ],
+      "exitCode": 0,
+      "stdoutSHA256": "419489dfcc309b3b1a432d5ed71684b45d36f714cc6f2eb10bc5a1c9475db2a6"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ]
+}

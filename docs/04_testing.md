@@ -4,7 +4,7 @@
 
 [Actual hosted HTTPS verification](phase-05/HOSTED_VERIFICATION.md) now passes **14/14 groups**. All five uploaded files match size/SHA/MIME in both engines. Hosted navigation, locale/metadata, theme/persistence, native engine keyboard/menu focus,320/375/1440px layouts, markers, blocked storage and actual privacy/network checks pass. Six hosted axe samples have zero violations and six contrast incompletes. Initial favicon-cancellation harness failure and successful stable retests are retained; no app change/reupload was needed.
 
-Actual Safari27.2 has limited local and hosted desktop smoke observations. Fresh local Lighthouse median100/901.2592ms is not a hosted measurement. npm full/runtime audits report0 vulnerabilities. [Phase04.4](phase-04-4/REVIEW_REPORT.md) and earlier results remain historical. All59 baseline records and old CSV bytes are preserved;48 executed CSV records contain45PASS and3historicalFAIL.
+Actual Safari27.2 has limited local and hosted desktop smoke observations. Fresh local Lighthouse median100/901.2592ms is not a hosted measurement. npm full/runtime audits report0 vulnerabilities. [Phase04.4](phase-04-4/REVIEW_REPORT.md) and earlier results remain historical. All 59 baseline records and the earlier CSV history are preserved. The Phase 05 snapshot contained 48 executed records with 45 PASS and three historical FAIL entries.
 
 Phase 06 acceptance is **23 PASS out of 23**. The owner reports successful physical mobile, independent participant and remaining compatibility checks. Detailed task notes and test environments were not supplied. TC-06 also retains the owner’s manual LinkedIn success and the earlier automated HTTP 999 response.
 

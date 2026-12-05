@@ -28,7 +28,7 @@ Confirmed submission metadata is in [submission.json](submission.json). Submissi
 
 A static React and TypeScript portfolio with anchor navigation, KK/RU/EN content and light and dark themes. The five production files at the live HTTPS site match deployed source `ee6488f`. Hosted verification passes 14/14. All 23 acceptance cases pass, including three manual checks reported by the owner. Seventeen of 19 full criteria pass. AC-18 and AC-19 have executed technical subchecks and pending evidence documented in the [manual acceptance record](docs/phase-06/MANUAL_ACCEPTANCE.md).
 
-The [final submission package](submission/README.md) was prepared on the Phase 06 review branch after merging PR #7. The [checklist](docs/phase-06/COMPLIANCE_CHECKLIST.md) includes the exact Forms values already known and the steps to resolve the final `v1.0` SHA after review.
+The owner approved the final submission package and reflection for [v1.0](https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0). The [checklist](docs/phase-06/COMPLIANCE_CHECKLIST.md) lists the Forms fields and the command for resolving the release SHA.
 
 ## How to run
 
@@ -73,6 +73,6 @@ The configured Chrome project uses installed Chrome. Install the other engines w
 | ai/ | Ten genuine exchanges covering all six required activity categories and actual deployment verification |
 | submission/ | Five mandatory submission files and the handoff index. |
 
-The actual platform is OpenAI Codex. A shareable public project URL is unavailable and needs teacher clarification. The original source tag is `v0.1.0-initial-ai-generated`. The final `v1.0` tag is reserved for submission.
+The actual platform is OpenAI Codex. A shareable public project URL is unavailable and needs teacher clarification. The original source tag is `v0.1.0-initial-ai-generated`. Use `v1.0` as the academic submission tag.
 
 Use the [eight-task matrix](docs/phase-00/ASSIGNMENT_COMPLIANCE.md), [official update](docs/phase-03/COMPLIANCE_UPDATE.md), [roadmap](docs/ROADMAP.md) and [teacher checkpoints](docs/08_checkpoints.md) for outstanding work.

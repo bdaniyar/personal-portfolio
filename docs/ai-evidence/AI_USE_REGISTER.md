@@ -35,3 +35,7 @@ Exact private prompts/responses and original conversations remain authoritative.
 ## Final package
 
 The [six-exchange PDF](../../submission/03_AI_Evidence.pdf) renders the existing public copies with their original model metadata, responses, evaluation notes and redaction labels. The final package also uses the owner’s [actual manual acceptance report](../phase-06/MANUAL_ACCEPTANCE.md). Exact original records remain in private storage for a teacher-approved handoff.
+
+## v1.0 owner approval
+
+On December 5, 2026, the owner approved the final package, reflection and engineering results for v1.0. Individual evaluations remain recorded per exchange, including pending entries where the owner supplied no specific evaluation. [Approval receipt](../phase-06/RELEASE_APPROVAL.md).

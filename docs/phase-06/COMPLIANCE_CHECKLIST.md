@@ -11,24 +11,20 @@ Course sources inspected: original 54-page Lesson 14 assignment (T1–T8 on pp. 
 | T5. Complete KK/RU/EN, metadata, UTF-8, mobile layout and accessible controls | Verified | Three owner-approved catalogs, 186 keys each. Hosted layout and glyph evidence, [official browser markers](../phase-03/COMPLIANCE_UPDATE.md) and [hosted results](../phase-05/HOSTED_VERIFICATION.md). |
 | T6. At least 12 tests, all 19 criterion IDs covered, tested release and independent manual session | Executed coverage complete. Composite criteria tracked below. | [Executed CSV](../tests.csv), [traceability](../requirements/TRACEABILITY_MATRIX.md), [manual receipt](MANUAL_ACCEPTANCE.md). Processing forms and authentication are outside the portfolio scope. Contact links and control recovery are verified. |
 | T7. Six genuine exchanges, verified review decisions, record of AI use and student evaluation | Six activity types and decisions recorded. Some individual evaluations and the raw evidence channel are open. | [AI evidence PDF](../../submission/03_AI_Evidence.pdf), [AI register](../ai-evidence/AI_USE_REGISTER.md), [review decisions](../05_ai_review.md). Four accepted, one corrected, two rejected. |
-| T8. Hosted InfinityFree upload, release identity, post-upload verification, screenshots, reflection and demonstration | Engineering and package ready for review. Tag and Forms outstanding. | [Live site](https://bdaniyar.freedev.app/), [launch evidence](../06_deployment.md), [reflection](../07_reflection.md), [Demo.txt](../../submission/04_Demo.txt). |
+| T8. Hosted InfinityFree upload, release identity, post-upload verification, screenshots, reflection and demonstration | Engineering verified. Owner approved the package for v1.0. Forms submission remains the owner’s action. | [Live site](https://bdaniyar.freedev.app/), [launch evidence](../06_deployment.md), [reflection](../07_reflection.md), [Demo.txt](../../submission/04_Demo.txt). |
 | Five supervision checkpoints | Engineering evidence prepared. Teacher observations remain pending. | [Checkpoint evidence](../08_checkpoints.md), [register](../planning/TEACHER_CHECKPOINTS.md) |
-| Public repository, exact JSON/CSV headers, UTF-8, no credentials in recorded scans | Verified | [Public repository](https://github.com/bdaniyar/tsis01-24B031718), [metadata](../../submission.json), [verification](../evidence/phase06/verification.json) |
-| Five mandatory files with exact case and extensions | Ready for review | [Report](../../submission/01_Report.pdf), [Source](../../submission/02_Source.txt), [AI evidence](../../submission/03_AI_Evidence.pdf), [Demo](../../submission/04_Demo.txt), [PowerPoint](../../submission/05_presentation.pptx) |
+| Public repository, exact JSON/CSV headers, UTF-8, no credentials in recorded scans | Verified | [Public repository](https://github.com/bdaniyar/tsis01-24B031718), [metadata](../../submission.json), [release verification](../evidence/phase06/release-verification.json) |
+| Five mandatory files with exact case and extensions | Owner approved | [Report](../../submission/01_Report.pdf), [Source](../../submission/02_Source.txt), [AI evidence](../../submission/03_AI_Evidence.pdf), [Demo](../../submission/04_Demo.txt), [PowerPoint](../../submission/05_presentation.pptx) |
 
 The case plan has **23 PASS of 23**. Criteria have **17 PASS and 2 PENDING of 19**. T-18 and T-19 cover executed subchecks for AC-18 and AC-19. Open criterion evidence is described in the [manual acceptance record](MANUAL_ACCEPTANCE.md). The updated guide specifies the exact five files and a 400–600-word reflection. Neither supplied course PDF specifies a numeric report page limit or a fixed slide count.
 
 ## Release and Microsoft Forms
 
-The deployed source is `ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e`. The submitted tag must identify the full reviewed package. Record the final candidate from the final PR head. If a normal merge is used and the reviewed tree is identical, the merge commit can identify the full reviewed package. Use the exact reviewed submission commit as the tag target.
+The deployed source is `ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e`. The [v1.0 tree](https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0) identifies the complete owner-approved academic package. The full Forms SHA resolves from the tag. [Owner approval](RELEASE_APPROVAL.md).
 
 ```sh
-git fetch origin
-git show --no-patch <reviewed-full-submission-sha>
-git tag v1.0 <reviewed-full-submission-sha>
-git push origin refs/tags/v1.0
-git rev-parse v1.0^{commit}
-git ls-remote origin refs/tags/v1.0
+git fetch origin tag v1.0
+git rev-parse 'v1.0^{commit}'
 ```
 
 | Microsoft Forms field | Value |
@@ -38,8 +34,8 @@ git ls-remote origin refs/tags/v1.0
 | Group | Thu, 14 - 17 |
 | Website URL | https://bdaniyar.freedev.app/ |
 | Repository URL | https://github.com/bdaniyar/tsis01-24B031718 |
-| Full 40-character commit SHA of v1.0 | Use the output of `git rev-parse v1.0^{commit}` after creating the reviewed tag. |
+| Full 40-character commit SHA of v1.0 | Use the 40-character output of `git rev-parse v1.0^{commit}`. |
 | Vibe-coding platform | OpenAI Codex |
 | Test login | Leave blank if optional. Site has no authentication. |
 
-The owner reviews the first-person reflection and final package, then submits one Forms response through the Teams assignment. The public Codex project reference and private raw evidence channel require teacher clarification. Ask the teacher to confirm how to report the contact-link scope in any form-testing field that applies. Preserve the original generation tag.
+The owner has approved the reflection and final package. Submit one Forms response through the Teams assignment. The public Codex project reference and private raw evidence channel require teacher clarification. Ask the teacher to confirm how to report the contact-link scope in any form-testing field that applies. Preserve the original generation tag.

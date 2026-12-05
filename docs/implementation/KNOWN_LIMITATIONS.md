@@ -11,4 +11,4 @@
 - Portrait/project-media references and MediaFrame are optional dormant capabilities. No approved content image is missing. Integration/real image-failure tests remain deferred until an approved asset exists; favicon failure coverage does not exercise MediaFrame.onError.
 - The owner reported an independent participant session with no issues. Specific mobile tasks are still needed to complete AC-18. AC-19 requires actual teacher website observation. [Manual acceptance](../phase-06/MANUAL_ACCEPTANCE.md).
 - Public Codex project-reference/private-evidence handoff, form applicability and all five teacher supervision checkpoints remain unresolved. No private session URL or invented teacher feedback is substituted.
-- The final package is prepared for review. The final v1.0 tag and form submission remain pending. The final tag must identify the complete submission commit. Local Lighthouse100/901.2592ms is not a hosted performance measurement.
+- The owner approved the final v1.0 package. Submission through the course form remains the owner’s action. The local Lighthouse median was 100 with LCP of 901.2592 ms.

@@ -2,7 +2,7 @@ URL: https://bdaniyar.freedev.app/
 Commit: v1.0
 Test credentials: not required
 Known limitations:
-- v1.0 refers to the reviewed academic submission. The deployed application source is ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e.
+- The academic submission is published at https://github.com/bdaniyar/tsis01-24B031718/tree/v1.0. The deployed application source is ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e.
 - The owner reports that physical mobile layout, independent usability and the remaining compatibility checks passed. Device and browser versions and individual task notes were not supplied. Full AC-18 and AC-19 evidence is tracked in docs/phase-06/MANUAL_ACCEPTANCE.md.
 - HTTPS works. HTTP also serves the site without a forced HTTPS redirect or HSTS. The host sets a technical browser-check cookie.
 - The public Codex project reference and private evidence handoff require teacher clarification.
