@@ -1,0 +1,106 @@
+{
+  "verifiedAtUtc": "2026-12-05T10:06:49.540853+00:00",
+  "integratedMain": "f713143df98d0dcb6da078b9ba906fbd19df6640",
+  "mergedPR7": {
+    "reviewedHead": "8baa111b8e0923ea3e88f72371d01831665c2abb",
+    "method": "normal merge",
+    "deployedSource": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+    "configuredCheckRunsBeforeMerge": 0,
+    "configuredStatusContextsBeforeMerge": 0,
+    "visibleRepository": "public"
+  },
+  "originalGenerationTag": "dce9d3427d8a82069e1234a7e3356178fdd9f0ef",
+  "finalTagState": "Reserved pending owner review",
+  "deployedSource": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "siteURL": "https://bdaniyar.freedev.app/",
+  "productionSourceAndOutputUnchanged": true,
+  "freshHosted": {
+    "result": "14/14 PASS",
+    "remoteFilesMatchedPerEngine": 5,
+    "evidence": "docs/evidence/phase06/hosted-recheck.json"
+  },
+  "typecheck": "PASS",
+  "productionBuild": "PASS",
+  "requirementsRecords": 59,
+  "requirementsSHA256": "dbc63b0b4012847f8793ab2542f56aabeb28efa6a071ea8ee8e78aa3e9144e4f",
+  "testCSV": {
+    "records": 53,
+    "PASS": 50,
+    "historicalFAIL": 3,
+    "executedCriterionIds": 19,
+    "previousBytesPreserved": true
+  },
+  "cases": {
+    "PASS": 23,
+    "FAIL": 0,
+    "PENDING": 0
+  },
+  "criteria": {
+    "PASS": 17,
+    "FAIL": 0,
+    "PENDING": 2
+  },
+  "reflectionWordsExcludingHeadingAndDraftLabel": 480,
+  "package": {
+    "01_Report.pdf": {
+      "bytes": 1535879,
+      "sha256": "93ececf3f6deaab36680f20cf8855a6c1a67722d56585c0f58b7519809a259dc",
+      "pages": 11,
+      "textExtraction": "PASS",
+      "renderedPages": 11
+    },
+    "02_Source.txt": {
+      "bytes": 584,
+      "sha256": "1c8ce2c6d24fc44d0119abcb61e40914480a03d92673cd63a8984b4e755b784f"
+    },
+    "03_AI_Evidence.pdf": {
+      "bytes": 316363,
+      "sha256": "d1a02c727bf62ddd4d394b2d6c9d165fe212bd225f406d2c7f25cd79f763a4a4",
+      "pages": 70,
+      "textExtraction": "PASS",
+      "renderedPages": 70
+    },
+    "04_Demo.txt": {
+      "bytes": 997,
+      "sha256": "1a58a5330ec7ee1c1f25234b5a104cab1492e02aecfbba11d39b2e9b9efb8870"
+    },
+    "05_presentation.pptx": {
+      "bytes": 253079,
+      "sha256": "fba8617ca3dc1cd34e6657e6022f20fe6a2fd10a58ced255ce03242c8a53403b",
+      "slides": 10,
+      "renderedSlides": 10,
+      "allSlidesHaveNativeEditableText": true,
+      "notesSlides": 10,
+      "artifactToolImport": "PASS",
+      "impressRender": "PASS"
+    }
+  },
+  "pdfHyperlinksChecked": 39,
+  "visualReview": "All report pages, AI evidence pages and slides rendered and inspected. The report has enlarged design excerpts and a separate sequence drawing. PPTX text and diagram shapes remain editable.",
+  "privacy": "Bounded extracted-PDF and presentation text checks passed. Privacy-redacted public transcripts only.",
+  "commands": [
+    {
+      "command": [
+        "npm",
+        "run",
+        "check:submission"
+      ],
+      "exitCode": 0,
+      "stdoutSHA256": "419489dfcc309b3b1a432d5ed71684b45d36f714cc6f2eb10bc5a1c9475db2a6"
+    },
+    {
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "stdoutSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "checkerUnitTests": {
+    "result": "4/4 PASS",
+    "command": "python3 -m unittest discover -s scripts/tests -v"
+  },
+  "boundedSourceAudit": "docs/evidence/phase06/source-audit.json"
+}

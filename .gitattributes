@@ -1,0 +1,3 @@
+# Preserve the validated submission files byte for byte.
+submission/*.pdf binary
+submission/*.pptx binary

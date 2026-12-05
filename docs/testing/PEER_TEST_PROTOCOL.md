@@ -1,6 +1,6 @@
 # Independent peer test protocol
 
-Status: NOT_RUN. The owner’s earlier layout feedback is not this test. No participant, date, task outcome or success is invented.
+Status: the owner reported a completed independent session without issues in Phase 06. The task card below remains the planned protocol. The owner supplied no task-level notes or participant environment. [Actual owner report](../phase-06/MANUAL_ACCEPTANCE.md).
 
 Use one real independent participant and the actual uploaded public portfolio at https://bdaniyar.freedev.app/. The live portfolio and all five production-file hashes were verified on December5,2026. Use deployed source ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e and the [verified build manifest](../evidence/phase05/upload-package.json). Obtain consent for brief anonymous notes; no account credentials, recording, personal email or identity is needed in public evidence. Use a participant code and keep raw observations private. The facilitator must observe without completing tasks for the participant.
 
@@ -44,4 +44,4 @@ Defects and actual retest if needed:
 Owner adjudication of TC-17/AC-18:
 ```
 
-Status remains NOT_RUN until real observations are supplied. Owner self-testing and the earlier AI review do not substitute for this participant. A genuine physical mobile session can also support the remaining responsive/device portions; do not infer it from emulated width.
+The owner report supports TC-17. The specific mobile tasks needed for AC-18 still require explicit confirmation.
