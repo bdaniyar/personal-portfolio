@@ -1,0 +1,50 @@
+{
+  "privateOriginalSHA256": "59f8a502b09c367c6f8bae191d1fc7e4df6de796bfb005ad1138f7cc055c06f1",
+  "stats": {
+    "startTime": "2026-12-05T07:51:54.824Z",
+    "duration": 14937.455,
+    "expected": 4,
+    "skipped": 0,
+    "unexpected": 1,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "failed",
+      "durationMs": 6001,
+      "errors": [
+        "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('html')\nExpected: \"dark\"\nReceived: \"light\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('html') with timeout 5000ms\n  - waiting for locator('html')\n    14 × locator resolved to <html lang=\"en\" data-theme=\"light\">…</html>\n       - unexpected value \"light\"\n\n\n  205 |   await page.goto('/')\n  206 |   await page.emulateMedia({ colorScheme: 'dark' })\n> 207 |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')\n      |                                      ^\n  208 |   const observations = []\n  209 |   for (const theme of ['light', 'dark']) {\n  210 |     const control = page.getByTestId('theme')\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 571,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 645,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 563,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 587,
+      "errors": []
+    }
+  ]
+}

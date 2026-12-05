@@ -1,0 +1,31 @@
+{
+  "privateOriginalSHA256": "72cf718a779c6c13f9b9bb07eee43d616a1cdb16675e3e6f4d7d7e89b0bb8269",
+  "stats": {
+    "startTime": "2026-12-05T07:53:58.546Z",
+    "duration": 14401.164999999999,
+    "expected": 0,
+    "skipped": 0,
+    "unexpected": 2,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "chrome",
+      "status": "failed",
+      "durationMs": 5308,
+      "errors": [
+        "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('html')\nExpected: \"dark\"\nReceived: \"light\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('html') with timeout 5000ms\n  - waiting for locator('html')\n    14 × locator resolved to <html lang=\"en\" data-theme=\"light\">…</html>\n       - unexpected value \"light\"\n\n\n  21 |   expect(await page.evaluate(() => localStorage.getItem('portfolio.theme'))).toBeNull()\n  22 |   await testInfo.attach('mount-theme-snapshot', { body: JSON.stringify({ systemDark: true, theme: await page.locator('html').getAttribute('data-theme'), explicitChoice: null }), contentType: 'application/json' })\n> 23 |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')\n     |                                      ^\n  24 |   // Reconciliation must never replace a real saved visitor choice.\n  25 |   await page.evaluate(() => localStorage.setItem('portfolio.theme', 'light'))\n  26 |   await page.reload()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "webkit",
+      "status": "failed",
+      "durationMs": 5690,
+      "errors": [
+        "Error: expect(locator).toHaveAttribute(expected) failed\n\nLocator:  locator('html')\nExpected: \"dark\"\nReceived: \"light\"\nTimeout:  5000ms\n\nCall log:\n  - Expect \"toHaveAttribute\" locator('html') with timeout 5000ms\n  - waiting for locator('html')\n    14 × locator resolved to <html lang=\"en\" data-theme=\"light\">…</html>\n       - unexpected value \"light\"\n\n\n  21 |   expect(await page.evaluate(() => localStorage.getItem('portfolio.theme'))).toBeNull()\n  22 |   await testInfo.attach('mount-theme-snapshot', { body: JSON.stringify({ systemDark: true, theme: await page.locator('html').getAttribute('data-theme'), explicitChoice: null }), contentType: 'application/json' })\n> 23 |   await expect(page.locator('html')).toHaveAttribute('data-theme', 'dark')\n     |                                      ^\n  24 |   // Reconciliation must never replace a real saved visitor choice.\n  25 |   await page.evaluate(() => localStorage.setItem('portfolio.theme', 'light'))\n  26 |   await page.reload()\n    at [REDACTED_LOCAL_PATH]"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,163 @@
+{
+  "date": "2026-12-05",
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "reviewedQualityHead": "5a2c4d2bb34e9ade4a3f2514226ab606a8f28bc4",
+  "repairHead": "88059743d28af9f1ceb3da56ba03e4baf032275b",
+  "wholeTreeEqualToRepairHead": true,
+  "verificationMethod": "Fresh locked installation and actual commands on the final integrated main; earlier failed run retained separately.",
+  "steps": [
+    {
+      "check": "install",
+      "command": [
+        "npm",
+        "--prefix",
+        "frontend",
+        "ci"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "f9127428bd83dd5c99781e6225a39767cca9d8912a35fd1fbe59e70a70806359"
+    },
+    {
+      "check": "typecheck",
+      "command": [
+        "npm",
+        "run",
+        "typecheck"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "902efbd18c936ff1cc54d1948a11f6cb88948ca06787cf69bec6dbd28e7aba07"
+    },
+    {
+      "check": "build",
+      "command": [
+        "npm",
+        "run",
+        "build"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "fee1a10b88dfb3378c34466b73eeaa578ec49cf1d588f5e98f85e9276623b9f7"
+    },
+    {
+      "check": "submission-check",
+      "command": [
+        "npm",
+        "run",
+        "check:submission"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "e581cd2cb24ec39fdf8344f44760252fb8a64dc75b85903913f70947718be11a"
+    },
+    {
+      "check": "python-checkers",
+      "command": [
+        "python3",
+        "-m",
+        "unittest",
+        "discover",
+        "-s",
+        "scripts/tests",
+        "-v"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "e91ee758258cef4b475a92ef5eeec87ad9df3cf0939692894025f5777eed67e1"
+    },
+    {
+      "check": "review",
+      "command": [
+        "npm",
+        "run",
+        "test:quality",
+        "--",
+        "--project=chrome",
+        "--project=webkit",
+        "--reporter=line,json"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "2062abc3c9fd18c3b5d83d9e9307d821d374bc873bf90df1dcb1634037fdf424"
+    },
+    {
+      "check": "production",
+      "command": [
+        "npm",
+        "run",
+        "test:quality",
+        "--",
+        "--project=chrome",
+        "--project=webkit",
+        "--grep",
+        "official markers|375px menu|DEF-041|COMP-041|RF-043|IR-044|DEP-05|TC-13|TC-23|release contracts",
+        "--reporter=line,json"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "90bb34e3502fbea185fba4cad1f7fd742c29f06b5c834876de5e4a736df3b88a"
+    },
+    {
+      "check": "npm-audit-all",
+      "command": [
+        "npm",
+        "audit",
+        "--json"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "331c22e5cdbda4778a329f6a8530c71cae3fe7e1dfb5530cd4e2dfeb42885265"
+    },
+    {
+      "check": "npm-audit-runtime",
+      "command": [
+        "npm",
+        "audit",
+        "--omit=dev",
+        "--json"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "331c22e5cdbda4778a329f6a8530c71cae3fe7e1dfb5530cd4e2dfeb42885265"
+    },
+    {
+      "check": "source-audit",
+      "command": [
+        "python3",
+        "scripts/audit-source.py",
+        "--output",
+        "[PHASE05_PUBLIC_EVIDENCE]/source-audit.json"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "deb867b4b29576729b9fda75d2dcf2a2fa720d3cdc7a87724fceb0daab99030d"
+    },
+    {
+      "check": "diff-check",
+      "command": [
+        "git",
+        "diff",
+        "--check"
+      ],
+      "exitCode": 0,
+      "privateLogSHA256": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    }
+  ],
+  "productionArtifactsMatchTrackedIntegratedOutput": true,
+  "productionArtifactsMatchPhase044": false,
+  "intentionalChangesFromPhase044": "One runtime theme-subscription reconciliation and three privacy.hosting strings; JS filename/hash and HTML reference change. CSS, favicon and runtime notice are byte-identical.",
+  "productionFiles": {
+    "index.html": {
+      "bytes": 683,
+      "sha256": "bafbd8e0a978900a97fb3bb0a11bc3268c22546dc9a9af3469fd8813e9ba2ad6"
+    },
+    "THIRD_PARTY_NOTICES.txt": {
+      "bytes": 7048,
+      "sha256": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3"
+    },
+    "favicon.svg": {
+      "bytes": 307,
+      "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+    },
+    "assets/index-CJ-nvMuv.js": {
+      "bytes": 346959,
+      "sha256": "ce7ac2059886e91de5bb840c24af01675d110cd86c99031b258349d0994cb524"
+    },
+    "assets/index-uKvyL59b.css": {
+      "bytes": 15002,
+      "sha256": "51ba3ad85554cfa0faa1d688b31df1478ac5db7768b182177f64c82b4380b74d"
+    }
+  },
+  "checkoutCleanAfterChecks": true
+}

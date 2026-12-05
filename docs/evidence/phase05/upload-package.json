@@ -1,0 +1,50 @@
+{
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "targetURL": "https://bdaniyar.freedev.app/",
+  "status": "READY_FOR_OWNER_UPLOAD_NOT_DEPLOYED",
+  "files": {
+    "THIRD_PARTY_NOTICES.txt": {
+      "local": "src/THIRD_PARTY_NOTICES.txt",
+      "remote": "htdocs/THIRD_PARTY_NOTICES.txt",
+      "bytes": 7048,
+      "sha256": "e81f0b93641f6999e9e3a73d43e43f7dcc15883d33f4d59cb8d25cafa23a51b3"
+    },
+    "assets/index-CJ-nvMuv.js": {
+      "local": "src/assets/index-CJ-nvMuv.js",
+      "remote": "htdocs/assets/index-CJ-nvMuv.js",
+      "bytes": 346959,
+      "sha256": "ce7ac2059886e91de5bb840c24af01675d110cd86c99031b258349d0994cb524"
+    },
+    "assets/index-uKvyL59b.css": {
+      "local": "src/assets/index-uKvyL59b.css",
+      "remote": "htdocs/assets/index-uKvyL59b.css",
+      "bytes": 15002,
+      "sha256": "51ba3ad85554cfa0faa1d688b31df1478ac5db7768b182177f64c82b4380b74d"
+    },
+    "favicon.svg": {
+      "local": "src/favicon.svg",
+      "remote": "htdocs/favicon.svg",
+      "bytes": 307,
+      "sha256": "b19acf8cae531bfcfb5d0ae900ebab00f716cbbd0e7a0718bf20df4a3966e460"
+    },
+    "index.html": {
+      "local": "src/index.html",
+      "remote": "htdocs/index.html",
+      "bytes": 683,
+      "sha256": "bafbd8e0a978900a97fb3bb0a11bc3268c22546dc9a9af3469fd8813e9ba2ad6"
+    }
+  },
+  "archive": {
+    "local": "dist/InfinityFree-htdocs.zip",
+    "bytes": 111967,
+    "sha256": "9a7186a59b66287f0aa258ccf77c5e9e76e23a9b154c28bd63aca9c4674f7eae",
+    "entries": [
+      "THIRD_PARTY_NOTICES.txt",
+      "assets/index-CJ-nvMuv.js",
+      "assets/index-uKvyL59b.css",
+      "favicon.svg",
+      "index.html"
+    ],
+    "metadata": "Deterministic archive metadata; archive timestamp is not an upload/deployment date."
+  }
+}

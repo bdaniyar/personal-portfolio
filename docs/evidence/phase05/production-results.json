@@ -1,0 +1,251 @@
+{
+  "privateOriginalSHA256": "c7107d264fd94ba76bc3aaaa7a343d1cd5dbb0d0317ec9cf5c05e69b5e07e701",
+  "stats": {
+    "startTime": "2026-12-05T08:02:32.978Z",
+    "duration": 42896.001,
+    "expected": 34,
+    "skipped": 0,
+    "unexpected": 0,
+    "flaky": 0
+  },
+  "tests": [
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 425,
+      "errors": []
+    },
+    {
+      "title": "TC-13 theme contrast, keyboard action, system changes and persistence",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 642,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 326,
+      "errors": []
+    },
+    {
+      "title": "TC-23 local privacy, two allowed preferences and no third-party app request",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 413,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 4,
+      "errors": []
+    },
+    {
+      "title": "release contracts reject review data, unsafe links and incomplete public approval",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 3,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1428,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-01 enlarged text keeps header tools visible and navigation usable",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1449,
+      "errors": []
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 385,
+      "errors": []
+    },
+    {
+      "title": "COMP-041-01 native platform keyboard traverses skip, preferences and menu without forced focus",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 488,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 3660,
+      "errors": []
+    },
+    {
+      "title": "DEF-041-02 actual Home anchor meets 44px target at all supported widths",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 4014,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 221,
+      "errors": []
+    },
+    {
+      "title": "DEP-05 reconciles a system-theme change between the initial snapshot and subscription",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 318,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across text size changes",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1779,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across text size changes",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 2308,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across viewport changes",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1738,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across viewport changes",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 2118,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across container size changes",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1823,
+      "errors": []
+    },
+    {
+      "title": "RF-043-01 open menus follow rendered navigation mode across container size changes",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 2126,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 375px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1686,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 375px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 2000,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 1440px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1539,
+      "errors": []
+    },
+    {
+      "title": "IR-044-01 keyboard leaving the disclosure closes its overlay at 1440px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1828,
+      "errors": []
+    },
+    {
+      "title": "IR-044-02 every supported learning status renders exactly once in an isolated fixture",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 145,
+      "errors": []
+    },
+    {
+      "title": "IR-044-02 every supported learning status renders exactly once in an isolated fixture",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 237,
+      "errors": []
+    },
+    {
+      "title": "IR-044-05 impossible calendar dates fail the gate and never normalize into another date",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 17,
+      "errors": []
+    },
+    {
+      "title": "IR-044-05 impossible calendar dates fail the gate and never normalize into another date",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 17,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1001,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 375px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1109,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 1035,
+      "errors": []
+    },
+    {
+      "title": "official markers, local assets and languages at 1440px",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 1163,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "browser": "chrome",
+      "status": "passed",
+      "durationMs": 258,
+      "errors": []
+    },
+    {
+      "title": "375px menu marker opens visible navigation and escapes to its trigger",
+      "browser": "webkit",
+      "status": "passed",
+      "durationMs": 332,
+      "errors": []
+    }
+  ]
+}

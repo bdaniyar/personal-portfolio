@@ -1,0 +1,36 @@
+{
+  "browserName": "chromium",
+  "platform": "darwin",
+  "tab": "Tab",
+  "reverse": "Shift+Tab",
+  "observations": [
+    {
+      "selector": ".skip-link",
+      "key": "Tab"
+    },
+    {
+      "selector": ".wordmark",
+      "key": "Tab"
+    },
+    {
+      "selector": "[data-testid=lang-en]",
+      "key": "Tab"
+    },
+    {
+      "selector": "[data-testid=lang-ru]",
+      "key": "Tab"
+    },
+    {
+      "selector": "[data-testid=lang-kk]",
+      "key": "Tab"
+    },
+    {
+      "selector": "[data-testid=theme]",
+      "key": "Tab"
+    },
+    {
+      "selector": "[data-testid=menu]",
+      "key": "Tab"
+    }
+  ]
+}

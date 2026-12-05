@@ -1,0 +1,24 @@
+{
+  "date": "2026-12-05",
+  "sourceCommit": "ee6488f0fe0ac4ba5d38f12224630ff5c9531e3e",
+  "browser": "Actual Safari application",
+  "version": "27.2",
+  "method": "Native app UI through cua_repl; owned separate window; actual static root src served on127.0.0.1:4174; no WebKit emulation substituted.",
+  "observed": [
+    "Direct /#education opened the actual portfolio in EN with the heading clear of the sticky header.",
+    "RU and KK controls updated the displayed university/major, translated labels and title while retaining #education.",
+    "Kazakh glyphs and the desktop layout were visually inspected in a native Safari screenshot.",
+    "Theme changed to light; reload retained KK, light theme and #education.",
+    "Space activated EN while retaining focus on the language button.",
+    "Native Option+Tab traversed all five expanded wide-menu links; leaving the last link focused EN and closed the panel.",
+    "Reverse Option+Shift+Tab, Space and Escape restored focus to the collapsed Sections trigger.",
+    "The owned QA window was closed; no unrelated tab was changed."
+  ],
+  "limits": [
+    "Local desktop smoke only; actual hosted Safari check remains NOT_RUN.",
+    "No Safari console/network automation or measured viewport geometry was collected.",
+    "No actual Safari mobile/physical phone, Edge, Firefox or independent human peer claim.",
+    "Initial native typeText address entry failed; pasting and verifying the address before Return reached the intended page.",
+    "No public screenshot or accessibility tree containing unrelated browser tabs/account data is published."
+  ]
+}

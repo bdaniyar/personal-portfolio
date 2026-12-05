@@ -1,0 +1,38 @@
+{
+  "checkedAtUTC": "2026-12-05T07:49:36.727097+00:00",
+  "url": "https://bdaniyar.freedev.app/",
+  "deploymentState": "OWNER_CONFIRMED_NOT_UPLOADED",
+  "scope": "Pre-upload reachability only; not hosted portfolio acceptance.",
+  "tls": {
+    "verified": true,
+    "protocol": "TLSv1.3",
+    "issuer": [
+      [
+        [
+          "countryName",
+          "AT"
+        ]
+      ],
+      [
+        [
+          "organizationName",
+          "ZeroSSL GmbH"
+        ]
+      ],
+      [
+        [
+          "commonName",
+          "ZeroSSL ECC DV SSL CA 2"
+        ]
+      ]
+    ],
+    "notBefore": "Nov  4 00:00:00 2026 GMT",
+    "notAfter": "Feb  2 23:59:59 2027 GMT"
+  },
+  "http": {
+    "status": 200,
+    "finalURL": "https://bdaniyar.freedev.app/",
+    "contentType": "text/html",
+    "bytesRead": 847
+  }
+}
