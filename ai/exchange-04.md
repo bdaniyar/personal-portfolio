@@ -352,9 +352,15 @@ Production-сборка воспроизводится из чистого check
 
 Header container query, actual Home target minimum, platform keyboard regression helper, owner publication receipt, production build/artifact output and updated evidence/statuses.
 
-## Confirmed root causes and corrections
+## Problems found
+
+### Confirmed root causes and corrections
 
 Media-query rem used the initial font size while enlarged navigation used the current root font. Container query now selects compact navigation appropriately. The mobile anchor had only a height minimum and inherited its 32px icon width; a real 44px anchor and compact gap fix it. Native Option+Tab resolves the macOS WebKit test path without tabindex/global-key/focus workarounds. Incorrect mouse-focus assumptions were corrected while retaining keyboard requirements.
+
+## Changes made
+
+The recorded corrections are summarized above and verified in the linked Phase 04.2 report. This metadata heading was added during Phase 04.4 for the official template; the exact prompt, actual response and historical observations are unchanged.
 
 ## Verification sources
 

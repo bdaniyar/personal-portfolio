@@ -1,9 +1,11 @@
 # Known limitations
 
-- Owner-authorized facts and contributions are now populated in EN/RU/KK. The consolidated translations await the owner’s one final content review. Automated consistency checking is not a human or native-speaker review.
-- Review output contains an explicit review notice and stays under frontend/dist-review/. The production gate rejects missing final locale approval. Root src/ has no deployable index until that gate passes.
-- The browser updates title, description and HTML lang. Initial HTML metadata is English, so crawlers that do not run JavaScript see English. There are no separate locale URLs or social metadata variants.
-- Actual Phase 03 checks use Chrome on macOS with desktop and emulated mobile viewports. Peer testing, real mobile devices, broader browsers, a full accessibility and security review, performance and hosted HTTPS checks remain open.
-- OqyAI is a hackathon prototype linking to the owner’s public source repository. LinkedIn returned 999 in browser checks; GitHub browser navigation timed out while independent HTTPS returned 200. StudyHub remains a private project in active development without a public source link.
-- Teacher confirmation of the Codex platform reference, private raw AI evidence handoff and form-test applicability remains pending. All five supervision checkpoints remain pending.
-- Final PDFs, slides, deployment and v1.0 belong to later phases. [Current results](../phase-03-1/VERIFICATION_RESULTS.md) and [remaining review](../content/OWNER_INPUT_REQUIRED.md).
+- Current EN/RU/KK content has actual [owner publication approval](../content/PUBLICATION_APPROVAL.md). No separate native-speaker review is claimed. Evaluation of the AI engineering output is distinct and still pending.
+- Validated production output exists at root src/ and reproduces from clean source. Review output remains local under frontend/dist-review/. Neither has been deployed. [Current review and verification](../phase-04-4/REVIEW_REPORT.md), [Phase 05 handoff](../phase-04-4/DEPLOYMENT_HANDOFF.md).
+- Runtime updates title, description and HTML lang. Initial HTML metadata is English; crawlers without JavaScript see English. No separate locale URLs or social metadata variants exist.
+- Chrome and bundled WebKit automation use desktop/emulated viewports. They do not establish actual Safari/Edge, Firefox or physical iOS/Android compatibility. Firefox cannot launch in this environment; identical retries are not useful. Independent participant and hosted HTTPS/privacy checks remain NOT_RUN.
+- LinkedIn returned HTTP 999 on its exact approved URL. The link remains authorized; successful human destination verification is still required. StudyHub stays private and unlinked; OqyAI links to the public personal repository.
+- Portrait/project-media references and MediaFrame are retained optional capabilities. Sections do not currently render those references; no current approved image is missing. Integration and genuine image-failure tests are deferred until an approved asset is introduced. Existing favicon failure coverage does not exercise MediaFrame.onError.
+- Six menu-open axe samples have incomplete contrast checks on occluded hero text. Zero violations in sampled states is not complete automatic contrast coverage or a WCAG certification.
+- Teacher platform/public project URL clarification, private raw evidence handoff, form applicability and all five real supervision checkpoints remain pending. AI review does not replace the required independent human usability session.
+- Final PDFs, presentation, reflection, hosted checks and v1.0 belong to Phases 05–06. The [current test plan](../testing/TEST_PLAN.md) records the exact remaining acceptance scope.

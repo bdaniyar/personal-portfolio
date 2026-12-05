@@ -18,7 +18,7 @@ Free InfinityFree subdomain and HTTPS. Deadline December 6, 2026, 23:59 UTC+5. F
 
 ## Risks
 
-Final translation review, supervision, comprehensive quality checks and hosting remain pending. Owner facts, contributions and coursework states are supplied. [Risk assessment](privacy/ETHICAL_RISK_ASSESSMENT.md)
+Current EN/RU/KK publication is owner approved and local testing/independent agentic review are recorded. Human peer testing, missing browser/device portions, supervision, hosting and final submission remain pending. Owner facts, contributions and coursework states are supplied. [Risk assessment](privacy/ETHICAL_RISK_ASSESSMENT.md)
 
 ## Exclusions
 

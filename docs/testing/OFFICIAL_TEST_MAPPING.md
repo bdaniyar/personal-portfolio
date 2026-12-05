@@ -28,4 +28,6 @@ T-20 through T-23 retain the actual Phase 04.1 supplemental executions. T-24 rec
 
 T-31–33 add actual Phase 04.3 menu-mode, render/content-preservation and clean-production regression evidence.
 
-The CSV has 30 historical/executed records: 29 PASS and the retained historical T-14 FAIL. This is not 27 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-3/REFACTORING_REPORT.md).
+T-34–39 append genuine Phase 04.4 focus/status/date/binary-checker/final-regression/performance executions.
+
+The CSV has 36 historical/executed records: 35 PASS and the retained historical T-14 FAIL. This is not 36 complete cases. The latest 23-case plan has 17 PASS, 0 FAIL and 6 PENDING. The original 59 baseline records and every reserved ID are unchanged. [Current results](../phase-04-4/REVIEW_REPORT.md).

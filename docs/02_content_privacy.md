@@ -10,7 +10,7 @@ The name, school, major, hobbies and participation text are owner supplied. Subm
 
 ## Permissions
 
-GitHub publication was confirmed during this exchange. Only the four requested projects are included. OqyAI links to its verified public personal repository. Its private team repository and the private StudyHub repository are not linked. The owner authorized the facts and public summaries; final translation review still controls release.
+GitHub publication was confirmed during this exchange. Only the four requested projects are included. OqyAI links to its verified public personal repository. Its private team repository and the private StudyHub repository are not linked. The owner authorized the facts and public summaries; current EN/RU/KK publication has [actual owner approval](content/PUBLICATION_APPROVAL.md). No separate native-speaker review is claimed.
 
 ## Risk assessment: oversharing, copyright, false claims, bias, account security
 
